@@ -1,0 +1,18 @@
+{
+  "timezone": "America/New_York",
+  "retail_markets": {"eBay": "US", "Amazon": "US", "Temu": "US", "Shopee": "SG", "AliExpress": "US"},
+  "supply_market": "CN",
+  "min_gross_multiple": 20,
+  "max_quote_age_days": 8,
+  "min_history_weeks": 8,
+  "min_independent_suppliers": 3,
+  "max_weekly_price_cv": 0.25,
+  "max_weekly_demand_cv": 0.35,
+  "max_weekly_traffic_cv": 0.35,
+  "min_demand_recent_ratio": 0.8,
+  "min_traffic_recent_ratio": 0.8,
+  "min_category_products": 3,
+  "openai_model": "gpt-6.2-astra",
+  "max_products_per_refresh": 40,
+  "max_web_tool_calls_per_product": 8
+}

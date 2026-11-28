@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Evidence-backed cross-border price research across five retail marketplaces and 1688.">
+  <meta name="theme-color" content="#087e80">
+  <title>SpreadScout — Cross-border price intelligence</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+  <header><a class="brand" href="./"><img src="favicon.svg" width="30" height="30" alt="">SpreadScout<span> / Price intelligence</span></a><div class="header-links"><a href="https://github.com/VioletGo9133/spreadscout/blob/main/reports/latest.md" target="_blank" rel="noopener noreferrer">Daily brief ↗</a><a href="https://github.com/VioletGo9133/spreadscout" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></header>
+  <main>
+    <div class="eyebrow">GLOBAL RETAIL → CHINA SUPPLY</div>
+    <div class="hero"><div><h1>Find the spread.<br><span>Verify the opportunity.</span></h1>
+    <p class="intro">Compare eBay, Amazon, Temu, Shopee and AliExpress against 1688 supply leads. Track evidence, landed costs and demand stability in one place.</p>
+    </div><div class="hero-note"><span class="eyebrow">THE OPPORTUNITY FILTER</span><strong>20×</strong><span>Verified price spread</span><small>+ positive contribution<br>+ stable demand & traffic<br>+ independent suppliers</small></div></div>
+    <div class="runline" id="runline"></div>
+    <section class="stats" id="stats" aria-label="Database summary"></section>
+    <div id="platform-strip" class="platform-strip" aria-label="Marketplace coverage"></div>
+    <div class="notice"><b>Research leads, clearly labeled.</b> A displayed price spread is not a verified opportunity. Open a product to check pack sizes, source dates, supplier MOQ and missing evidence.</div>
+    <nav class="tabs" aria-label="Data views">
+      <button class="active" data-view="opportunities">Price spreads</button><button data-view="products">All products</button><button data-view="observations">Price observations</button><button data-view="categories">Category stability</button><button data-view="coverage">Coverage</button>
+    </nav>
+    <section class="panel">
+      <div class="controls"><label class="search"><span class="sr">Search</span><input id="search" placeholder="Search products, sources or evidence…" type="search"></label>
+        <select id="category" aria-label="Filter category"><option value="">All categories</option></select>
+        <select id="platform" aria-label="Filter platform"><option value="">All platforms</option></select>
+        <button id="download" class="download">Export CSV ↓</button>
+      </div>
+      <div class="table-meta"><span id="count" role="status"></span><label id="research-control"><input id="research" type="checkbox" checked> Include unverified research leads</label></div>
+      <div id="table-wrap" class="table-wrap" tabindex="0"></div>
+    </section>
+    <div class="method-grid"><div><span class="step">01 / MATCH</span><h3>Compare the same thing.</h3><p>Material, dimensions, variants and pack quantities must match before a spread is verified.</p></div><div><span class="step">02 / COST</span><h3>Count the full cost.</h3><p>Shipping, fees, taxes, ads and returns determine contribution. Missing values stay unknown.</p></div><div><span class="step">03 / VALIDATE</span><h3>Build a reliable history.</h3><p>Eight comparable weeks of sales and traffic, plus three verified suppliers, qualify an observed trend.</p></div></div>
+    <footer><div>Weekly research · Daily reports · America/New_York<br>US retail markets · Shopee Singapore · China supply</div><div><a href="data.json" download="spreadscout-database.json">Download full database ↓</a><a href="https://github.com/VioletGo9133/spreadscout/blob/main/docs/METHODOLOGY.md" target="_blank" rel="noopener noreferrer">Read methodology ↗</a></div></footer>
+  </main>
+  <dialog id="product-dialog" aria-labelledby="product-title"><div class="dialog-top"><span class="eyebrow">PRODUCT RESEARCH</span><button id="close-dialog" aria-label="Close product details">✕</button></div><div id="product-content"></div></dialog>
+  <noscript><p class="notice">Enable JavaScript to browse the tables, or download <a href="data.json">the complete database</a>.</p></noscript>
+</body>
+</html>

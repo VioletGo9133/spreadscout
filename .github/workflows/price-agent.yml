@@ -1,0 +1,56 @@
+name: Price Agent
+
+on:
+  schedule:
+    - cron: '0 7 * * *'
+      timezone: America/New_York
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Refresh researches all configured products; render uses saved data.'
+        type: choice
+        options: [auto, render, refresh]
+        default: auto
+
+concurrency:
+  group: price-agent-database
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  database:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.12'
+      - name: Validate comparison and evidence logic
+        run: python -m unittest discover -s tests -v
+      - name: Collect on Sunday and build daily digest
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+          MAX_PRODUCTS: ${{ vars.MAX_PRODUCTS || '40' }}
+          AGENT_MODE: ${{ inputs.mode || 'auto' }}
+        run: python -m price_agent --mode "$AGENT_MODE"
+      - name: Save database, dashboard and report history
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/database.json data/analysis.json data/prices.sqlite data/*.csv reports/ site/data.json site/data.js
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update price database and daily digest'
+            git push
+          fi
+      - name: Deliver to configured destinations
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DIGEST_ISSUE_NUMBER: ${{ vars.DIGEST_ISSUE_NUMBER }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m price_agent.notify
