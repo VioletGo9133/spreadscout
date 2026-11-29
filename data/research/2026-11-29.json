@@ -1,0 +1,3020 @@
+{
+  "as_of": "2026-11-29",
+  "timezone": "America/New_York",
+  "mode": "authorized_public_source_weekly_research",
+  "canonical_head": "091cc5ef13a76882860e23a81e978884cb35ca52",
+  "search_attempts": [
+    {
+      "product_id": "P001",
+      "product": "Sewing clips",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/b/Sewing-Clips/3115/bn_96632950",
+        "https://www.ebay.com/shop/fabric-clips?_nkw=fabric+clips",
+        "https://www.ebay.com/b/Unbranded-Quilting-Clips/19161/bn_80984077"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P001",
+      "product": "Sewing clips",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P001",
+      "product": "Sewing clips",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/multicolor-sewing-clips-fabric-quilting-clips-multipurpose-clips-sewing-plastic-fabric-clip-supplies-crafting-tools-office-clips-sewing-clips-clamps-crochet-and-knitting-all-purpose-clips-quilting-binding-clips-fabric-clips-paper-clips-g-606361886758522.html",
+        "https://www.temu.com/48pcs-sewing-clips-with-stainless-steel-spring--in-multiple-colors-suitable-for--bookbinding-and-craft-projects-g-605716349825696.html",
+        "https://www.temu.com/versatile-plastic-craft-clips-colorful-sewing-clips-for-crocheting-knitting-safety-clothing-color-binding-and-paper-crafting-durable--and-reusable-g-601099688531518.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P001",
+      "product": "Sewing clips",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P001",
+      "product": "Sewing clips",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/list/sewing%20accessories",
+        "https://shopee.sg/100pcs-Sewing-Cloth-Clips-Sewing-Cloth-Clips-for-Plastic-Sewing-Crafts-i.264996476.46718969355",
+        "https://shopee.sg/list/sewing"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P001",
+      "product": "Sewing clips",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P002",
+      "product": "Crochet stitch markers",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/itm/235585948682",
+        "https://www.ebay.com/shop/stitch-markers?_nkw=stitch+markers",
+        "https://www.ebay.com/shop/knitting-stitch-markers?_nkw=knitting+stitch+markers"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P002",
+      "product": "Crochet stitch markers",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P002",
+      "product": "Crochet stitch markers",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/1pc-crochet-stitch-marker-chain-with-numbers-0-8-locking-charm-for-knitting-sewing-accessories-g-601099565822525.html",
+        "https://www.temu.com/ge-en/knitting-machines-5020106848210-s.html",
+        "https://www.temu.com/cl-en/crocheting-s.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P002",
+      "product": "Crochet stitch markers",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P002",
+      "product": "Crochet stitch markers",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/list/sewing",
+        "https://shopee.sg/HVVKED-Stitch-Marker-Crochet-Knitting-with-Numbers-Crochet-Kit-i.980626601.56252130197",
+        "https://shopee.sg/%28SG-STOCK%29-Crochet-Hook-Crochet-DIY-Tool-Stitch-Markers-Needles%28min-3-pcs-per-order%29Aluminium-Silicone-Crochet-Hook-i.313736286.12775829883"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P002",
+      "product": "Crochet stitch markers",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P003",
+      "product": "Sewing measuring tape",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/b/Sewing-Measuring-Tools/183292/bn_55163986",
+        "https://www.ebay.com/b/Sewing-Measuring-Tapes/183295/bn_55161924",
+        "https://www.ebay.com/b/White-Sewing-Measuring-Tapes/183295/bn_105899340"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P003",
+      "product": "Sewing measuring tape",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P003",
+      "product": "Sewing measuring tape",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/measure-tools-s.html",
+        "https://www.temu.com/1pc--retractable-soft-tape-measure-150cm-60inch-dual-scale-metric-imperial-sewing-measuring-tape-for-body-waist-chest-measurement-mini-flexible-cloth-ruler-suitable-for-clothing-making-and-crafts-g-607343890818128.html",
+        "https://www.temu.com/measuring-tape-stick-on-5040103709367-s.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P003",
+      "product": "Sewing measuring tape",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P003",
+      "product": "Sewing measuring tape",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/list/measuring%20tape",
+        "https://shopee.sg/list/marking/tool",
+        "https://shopee.sg/list/sewing%20materials"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P003",
+      "product": "Sewing measuring tape",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P004",
+      "product": "Needle threader",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/b/Needle-Threaders/183283/bn_55160714",
+        "https://www.ebay.com/b/Sewing-Multipurpose-Needles-Needle-Threaders/183283/bn_72700779",
+        "https://www.ebay.com/b/sewing-machine-needle-threader/bn_7024894798"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P004",
+      "product": "Needle threader",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P004",
+      "product": "Needle threader",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/needle-threader-tool-for-sewing-machine-5060007184464-s.html",
+        "https://www.temu.com/sowing-tools-5020013619448-s.html",
+        "https://www.temu.com/50pcs-easy-thread-needle-threader-set-assorted-colors-manual-sewing-tool-for-quilting-crafts-g-601099827453065.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P004",
+      "product": "Needle threader",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P004",
+      "product": "Needle threader",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/-SG-ready-stock-Needle-Threader-%28Set-of-3%29-i.265521599.27873685603?extraParams=%7B%22display_model_id%22%3A176922964585%2C%22model_selection_logic%22%3A3%7D",
+        "https://shopee.sg/list/needle/threader",
+        "https://shopee.sg/jaysolution95.sg"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P004",
+      "product": "Needle threader",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P005",
+      "product": "Bobbin clips",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/shop/bobbin-clips?_nkw=bobbin+clips",
+        "https://www.ebay.com/itm/407023748334?chn=ps&google_free_listing_action=view_item&mkcid=28&mkevt=1",
+        "https://www.ebay.com/itm/407239250499"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P005",
+      "product": "Bobbin clips",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P005",
+      "product": "Bobbin clips",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/cl-en/embroidery-thread-bobbin-5030034194383-s.html",
+        "https://www.temu.com/co-en/bobbin-thread-holder-thread-spool-huggers-bobbin-clamps--thread-spools-from-unwinding-peel-sewing-accessories-thread-clips-holder-holder-bobbin-holders-quilting-supplies-products-holder-plastic-clips-thread-holders-sewing-bobbin-clips-g-605933916781144.html",
+        "https://www.temu.com/50pcs-sewing-bobbin-clips-plastic-bobbins-thread-spool-holder-clamps-for-sewing-machine-embroidery-quilting-accessories-g-601099517978883.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P005",
+      "product": "Bobbin clips",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P005",
+      "product": "Bobbin clips",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/10-30pcs-2.64inches-Sewing-Bobbin-Clips-Mixed-Color-Long-Thread-Clip-Spool-Storage-Holder-Platisc-Sewing-Clips-Tools-i.600857802.21438806036",
+        "https://shopee.sg/list/cable%20clip",
+        "https://shopee.sg/list/sewing%20accessories"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P005",
+      "product": "Bobbin clips",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P006",
+      "product": "Silicone cable ties",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/shop/silicone-cable-tie?_nkw=silicone+cable+tie",
+        "https://www.ebay.com/b/rubber-twist-ties/bn_7024851828",
+        "https://www.ebay.com/sch/i.html?_nkw=silicone+cable+ties&_sop=12"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P006",
+      "product": "Silicone cable ties",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P006",
+      "product": "Silicone cable ties",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/silicone-strap-s.html",
+        "https://www.temu.com/silicone-strap-5020199138967-s.html?page=5",
+        "https://www.temu.com/18-white-silicone-cable-straps--flexible-rubber-ties-ideal-for-arranging-wires-and-data-cables-storage-solutions-for-home-office-and-school-easy-cable-organization-g-606455839224758.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P006",
+      "product": "Silicone cable ties",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P006",
+      "product": "Silicone cable ties",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/list/cable%20ties",
+        "https://shopee.sg/1-5Pcs-Silicone-Cable-Ties-Computer-Cable-Ties-Cord-Cable-Manager-Reusable-Fastening-Ties-For-Earphone-Charger-Wire-Organizer-Straps-Data-Line-Winder-i.1336903569.28008413924?extraParams=%7B%22display_model_id%22%3A119240287724%2C%22model_selection_logic%22%3A3%7D",
+        "https://shopee.sg/St.kunkka-5-2Pcs-Multifunctional-Silicone-Cable-Ties-Various-Types-of-Line-Holders-Color-12-15-18-23cm-Soft-Rubber-Cable-Ties-for-Desktop-Storage-i.284376698.28314289982?extraParams=%7B%22display_model_id%22%3A223331278786%7D"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P006",
+      "product": "Silicone cable ties",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P007",
+      "product": "Reusable cable ties",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/b/reusable-cable-ties/bn_7024781137",
+        "https://www.ebay.com/b/Reusable-Zip-Ties/57007/bn_7023238058",
+        "https://www.ebay.com/shop/releasable-zip-ties?_nkw=releasable+zip+ties"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P007",
+      "product": "Reusable cable ties",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P007",
+      "product": "Reusable cable ties",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/reusable-fasteners-s.html",
+        "https://www.temu.com/reusable-cable-ties-5030009584810-s.html?page=2",
+        "https://www.temu.com/cable-tie-black-5030182604642-s.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P007",
+      "product": "Reusable cable ties",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P007",
+      "product": "Reusable cable ties",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/list/cable%20ties/reusable",
+        "https://shopee.sg/list/cable%20ties",
+        "https://shopee.sg/list/Velcro/cable%20tie"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P007",
+      "product": "Reusable cable ties",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P008",
+      "product": "Adhesive cable clips",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/b/Adhesive-Wire-Clips/67858/bn_7023230946",
+        "https://www.ebay.com/b/Cable-Wire-Clips/67858/bn_7023272028",
+        "https://www.ebay.com/b/Wire-Clips/67858/bn_7023253035"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P008",
+      "product": "Adhesive cable clips",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P008",
+      "product": "Adhesive cable clips",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/cable-clips-5020107880936-s.html",
+        "https://www.temu.com/stick-clip-s.html",
+        "https://www.temu.com/ul/kuiper/un2.html?search_key=sticker+bl&subj=un-search-web2app"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P008",
+      "product": "Adhesive cable clips",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P008",
+      "product": "Adhesive cable clips",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/list/cable%20holder",
+        "https://shopee.sg/list/cable%20clips",
+        "https://shopee.sg/list/cable%20holder/clips"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P008",
+      "product": "Adhesive cable clips",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P009",
+      "product": "Cable management sleeve",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/b/Computer-Cable-Cable-Sleeves/67858/bn_7116574015",
+        "https://www.ebay.com/b/Black-Computer-Cable-Cable-Sleeving-Kits/67858/bn_84068718",
+        "https://www.ebay.com/itm/158306029079"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P009",
+      "product": "Cable management sleeve",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P009",
+      "product": "Cable management sleeve",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/white-gray-cable-protection-sleeve-10-16-22-28-32mm-2m--cable-management-wire-winder-with-clip-for-tidy-desktop-suitable-for-protecting-car-charging-cables-g-601099635146858.html",
+        "https://www.temu.com/desk-cord-management-5030140529446-s.html",
+        "https://www.temu.com/---5030007722571-s.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P009",
+      "product": "Cable management sleeve",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P009",
+      "product": "Cable management sleeve",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/list/cable%20hider",
+        "https://shopee.sg/Cable-Management-Sleeve-Cable-Protection-Wire-Protector-PC-TV-Cable-Split-Braided-Cable-Sleeve-i.1252651662.40100847633",
+        "https://shopee.sg/Cable-wrap-cable-management-sleeve-300cm-i.267791543.46211921675?extraParams=%7B%7D"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P009",
+      "product": "Cable management sleeve",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P010",
+      "product": "Cable labels",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/b/Cable-Labels/67858/bn_7023268050",
+        "https://www.ebay.com/shop/cable-tags?_nkw=cable+tags",
+        "https://www.ebay.com/shop/cable-tag?_nkw=cable+tag"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P010",
+      "product": "Cable labels",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P010",
+      "product": "Cable labels",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/cable-labels-5020096610654-s.html",
+        "https://www.temu.com/40pcs-multi-color--plastic-cable-labels-suitable-for-electrical-electronic-computer-industrial-wire-marking-tags-with--markers-for-organized-wiring-systems-wire-markers-for-office-workshop-factory-use-g-605650264397271.html",
+        "https://www.temu.com/40pcs-multi-color-cable-labels--surface-plastic-wire-marking-labels-for-electrical-electronic-computer-and-industrial-cable-management-g-601105533335046.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P010",
+      "product": "Cable labels",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P010",
+      "product": "Cable labels",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/list/Cable/labels",
+        "https://shopee.sg/list/cable%20label",
+        "https://shopee.sg/list/Sticker/Label"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P010",
+      "product": "Cable labels",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P011",
+      "product": "Felt furniture pads",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/b/Furniture-Felt-Pads/34386/bn_7023248436",
+        "https://www.ebay.com/b/Fabric-Floor-Protector-Furniture-Parts/179690/bn_90006408",
+        "https://www.ebay.com/b/Floor-Protector-Furniture-Parts/179690/bn_77267950"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P011",
+      "product": "Felt furniture pads",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P011",
+      "product": "Felt furniture pads",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/1-roll-heavy-duty-felt-furniture-pad-with--backed-felt-strip-roll-2-sizes--suitable-for-protecting-hardwood-floors-chairs-and-wall-protectors-2-36-inch-157-48-inch-g-601104330451210.html",
+        "https://www.temu.com/felt-furniture-pads-80pcs-of-hardwood-floor-furniture-pads-cuttable-felt-chair-cushions-furniture-leg-protectors-to-prevent-floor-scratches-self--felt-pads-black-g-601099578913041.html",
+        "https://www.temu.com/heavy-furniture-floor-protectors-5040118615009-s.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P011",
+      "product": "Felt furniture pads",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P011",
+      "product": "Felt furniture pads",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/Self-Adhesive-Felt-Furniture-Pads--Round-Floor-Protector--Anti-Scratch-Chair-Leg-Pads--Non-Slip-Table--Furniture-Feet-i.272414733.55569158166",
+        "https://shopee.sg/Self-Adhesive-Felt-Furniture-Pads-Round-Floor-Protector-Anti-Scratch-Chair-Leg-Pads-Non-Slip-Table-Furniture-Feet-i.272414733.55569158166?extraParams=%7B%22display_model_id%22%3A386607034923%2C%22model_selection_logic%22%3A3%7D",
+        "https://shopee.sg/NAIERDI-Felt-Furniture-Pads-2-Pieces-Self-Adhesive-Mat-Furniture-Leg-Wood-Floor-Protectors-Square-Slip-Mats-for-Chair-Legs-Feet-i.860408681.20945581263?extraParams=%7B%22display_model_id%22%3A182304163699%2C%22model_selection_logic%22%3A3%7D"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P011",
+      "product": "Felt furniture pads",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P012",
+      "product": "Silicone chair leg covers",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/shop/chair-leg-covers?_nkw=chair+leg+covers",
+        "https://www.ebay.com/b/Chair-Leg-Covers/34386/bn_7023224626",
+        "https://www.ebay.com/shop/chair-leg-caps?_nkw=chair+leg+caps"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P012",
+      "product": "Silicone chair leg covers",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P012",
+      "product": "Silicone chair leg covers",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/40-60pcs-silicone-chair-leg-caps-thickened-anti-slip-noise-reduction-furniture-leg-floor-protectors-anti-scratch-wear-resistant-furniture--covers-for-hardwood-floor--chair-sofa-g-607308859964601.html",
+        "https://www.temu.com/chair-feet-5020009422397-s.html",
+        "https://www.temu.com/chair-leg-protectors-silicone-s.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P012",
+      "product": "Silicone chair leg covers",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P012",
+      "product": "Silicone chair leg covers",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/Silicone-Chair-Leg-Caps-Floor-Protectors-Transparent-Hollow-Furniture-Feet-Covers-for-Tables-Chairs-10mm-50mm-Round-Non-Slip-Scratch-Prevention-Rubber-i.1594801647.43618070912?extraParams=%7B%7D",
+        "https://shopee.sg/-SG-Seller-Silicone-Furniture-Table-Chair-Leg-Floor-Feet-Cap-Cover-Foot-Protection-Bottom-Cover-Stock-in-SG-i.348511712.9073887052",
+        "https://shopee.sg/list/cover/chair%20leg"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P012",
+      "product": "Silicone chair leg covers",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P013",
+      "product": "Magnetic curtain tiebacks",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/b/Magnetic-Tiebacks/103458/bn_7023263152",
+        "https://www.ebay.com/shop/curtain-ties?_nkw=curtain+ties",
+        "https://www.ebay.com/itm/225755549193"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P013",
+      "product": "Magnetic curtain tiebacks",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P013",
+      "product": "Magnetic curtain tiebacks",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/window-curtain-tiebacks-s.html",
+        "https://www.temu.com/2pcs-1pc-strap-and-1pc-picture-hanging-hook-magnetic-curtain-tiebacks-punch-free-curtain-holder-decorative-rope-pearl-ball-window-holdbacks-with-magnets-for-bath-curtains-classic-and-fashion-bathroom-additions-g-606619651917758.html",
+        "https://www.temu.com/modern-tiebacks-5020053299032-s.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P013",
+      "product": "Magnetic curtain tiebacks",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P013",
+      "product": "Magnetic curtain tiebacks",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/list/curtain%20tieback",
+        "https://shopee.sg/list/curtain%20tie%20backs",
+        "https://shopee.sg/list/Curtain"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P013",
+      "product": "Magnetic curtain tiebacks",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P014",
+      "product": "Drawer dividers",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/shop/drawer-dividers?_nkw=drawer+dividers",
+        "https://www.ebay.com/b/adjustable-drawer-dividers/bn_7024764763",
+        "https://www.ebay.com/shop/kitchen-drawer-dividers?_nkw=kitchen+drawer+dividers"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P014",
+      "product": "Drawer dividers",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P014",
+      "product": "Drawer dividers",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/adjustable-4-inch-high-extendable-11-6-to-17-drawer-dividers-white-plastic-organizer-for-dresser-kitchen-bedroom-office-closet-storage--multi-purpose-storage-solution-closet-organization-modern-drawer-organizer-durable-plastic-material-drawer-organizers-and-storage-g-601100149864876.html",
+        "https://www.temu.com/drawer-organisers-s.html",
+        "https://www.temu.com/adjustable-drawer-dividers-8-pack-expandable-from-12-2-to-21-4-clear-plastic-organizers-for-kitchen-clothing-office-storage-plastic-storage-drawers-drawer-storage-organizer-g-601099575121883.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P014",
+      "product": "Drawer dividers",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P014",
+      "product": "Drawer dividers",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/Extendable-Drawer-Partition-Adjustable-Drawer-Dividers-Organiser-Storage-Separator-Home-Office-DIY-i.17824459.20975533544?extraParams=%7B%22display_model_id%22%3A231181033043%2C%22model_selection_logic%22%3A3%7D",
+        "https://shopee.sg/list/dividers/drawer",
+        "https://shopee.sg/list/drawer%20divider"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P014",
+      "product": "Drawer dividers",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P015",
+      "product": "Rubber door stopper",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/shop/door-stopper?_nkw=door+stopper",
+        "https://www.ebay.com/shop/rubber-door-stopper?_nkw=rubber+door+stopper",
+        "https://www.ebay.com/b/Wedge-Rubber-Contemporary-Doorstops/36022/bn_42885517"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P015",
+      "product": "Rubber door stopper",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P015",
+      "product": "Rubber door stopper",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/door-stoppers-5020091542859-s.html",
+        "https://www.temu.com/2pcs-adjustable-soft-rubber-door-seals-waterproof-windproof-noise-reduction-insect-proof-with-reusable--suitable-for-all-types-of-doors-energy-saving-soundproofing-home-additions-durable-door-seal-strips-g-601105592553749.html",
+        "https://www.temu.com/heavy-duty-rubber-door-stoppers-non-slip-anti-slip-base-multi-functional-door-stall-noise-reducer-suitable-for-home-office-use-prevents-door-movement-g-605672880064701.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P015",
+      "product": "Rubber door stopper",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P015",
+      "product": "Rubber door stopper",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/list/door%20silencer",
+        "https://shopee.sg/Upgraded-Improved-Grip-and-Adjustable-Height-Large-Rubber-Door-Stopper-i.234799693.5350363626?extraParams=%7B%22display_model_id%22%3A166291632408%2C%22model_selection_logic%22%3A3%7D",
+        "https://shopee.sg/list/door%20handle%20stopper"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P015",
+      "product": "Rubber door stopper",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P016",
+      "product": "Dog bath brush dispenser",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/itm/177942726588",
+        "https://www.ebay.com/itm/366441512789",
+        "https://www.ebay.com/itm/366441513580"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P016",
+      "product": "Dog bath brush dispenser",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P016",
+      "product": "Dog bath brush dispenser",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/silicone-pet-bath-brush-with-shampoo-dispenser-soft-massage-shower-brush-for-dogs-and-cats-gentle-wet-and-dry-grooming-brush-for-short-long-hair-pets-blue-silicone-wet-dry-g-610037741242796.html",
+        "https://www.temu.com/pet-bath-brush-with-shampoo-dispenser-soft-silicone--grooming-scrubber-1-press-massage-tool-for-clean-universal--hair-care-bathing-pink-or-gray-kit--g-610465358911081.html",
+        "https://www.temu.com/1pc--pet-grooming-brush-with-soap-dispenser-and-1pc--in-1-shampoo-dispenser-and-massage-brush-soft-silicone-bristles-pet-bathing-and-massage-brush-for-dogs-and-cats-suitable-for--types--g-607002340224187.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P016",
+      "product": "Dog bath brush dispenser",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P016",
+      "product": "Dog bath brush dispenser",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/Electric-Pet-Shampoo-Dispenser-with-Bath-Brush-Electric-Foam-Sprayer-for-Dog-Cat-Bath-i.1380285547.42554299060?extraParams=%7B%22display_model_id%22%3A280365418024%2C%22model_selection_logic%22%3A3%7D",
+        "https://shopee.sg/%E3%80%90COD%E3%80%912-in-1-Pet-Bath-Brush-with-Built-in-Shampoo-Dispenser-%E2%80%93-Soft-Silicone-Grooming-Gentle-Massage-Tool-for-Dogs-Cats-Puppies-and-All-Pets-%E2%80%93-Ideal-Shower-Comb-for-Easy-Bath-i.141027947.40032998390",
+        "https://shopee.sg/Pet-Silicone-Bath-Brush-Cat-Dog-Shampoo-Dispenser-Shower-Massage-Brush-Comb-Berus-Sikat-Mandi-Kucing-%E5%AE%A0%E7%89%A9-%E6%B4%97%E6%BE%A1%E5%88%B7-%E6%B2%90%E6%B5%B4%E5%88%B7-i.969091249.17593594265?extraParams=%7B%22display_model_id%22%3A184063645001%2C%22model_selection_logic%22%3A3%7D"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P016",
+      "product": "Dog bath brush dispenser",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P017",
+      "product": "Pet flea comb",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/b/Dog-Grooming-Flea-Combs/46305/bn_80990740",
+        "https://www.ebay.com/shop/cat-flea-comb?_nkw=cat+flea+comb",
+        "https://www.ebay.com/itm/147572261400"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P017",
+      "product": "Pet flea comb",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P017",
+      "product": "Pet flea comb",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/cat-comb-5020161945461-s.html",
+        "https://www.temu.com/professional-pet-flea-comb-set-suitable-for-dogs-cats-and-small-pets-fine-tooth-stainless-steel-grooming-comb-for-removing-fleas--and-loose-hair-g-606655219628013.html",
+        "https://www.temu.com/4pcs-pet-flea-and--comb-suitable-for-small-medium-and-large-pets-dog-grooming-comb-cat-grooming-comb-g-601101226766607.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P017",
+      "product": "Pet flea comb",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P017",
+      "product": "Pet flea comb",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/pawdyhouse",
+        "https://shopee.sg/Pet-Flea-Comb-%7C-Fine-Tooth-Grooming-Comb-for-small-pets-%7C-Remove-Fleas--Dirt--Loose-Fur-i.45577640.52162567599",
+        "https://shopee.sg/Pet-Flea-Comb-Tick-Comb-for-Dogs-and-Cats-Colour-Random-i.682272292.20676755353?extraParams=%7B%22display_model_id%22%3A316678090753%2C%22model_selection_logic%22%3A3%7D"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P017",
+      "product": "Pet flea comb",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P018",
+      "product": "Stainless steel pet comb",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/p/1200139807",
+        "https://www.ebay.com/b/Dog-Grooming-Combs/46305/bn_7747992",
+        "https://www.ebay.com/itm/187701939320"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P018",
+      "product": "Stainless steel pet comb",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P018",
+      "product": "Stainless steel pet comb",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/1pc-stainless-steel-pet-dematting-comb-double-sided-needle-comb-grooming-tool-suitable-for-cats-and-dogs--hair-removal-brush-for-easy--mat-and-floating-hair-removal-premium-durable-stainless-steel-construction-g-607219202548885.html",
+        "https://www.temu.com/1pc-pet-grooming-comb-gentle-facial-cleaning-tear-stain-remover--teeth-safe-for-sensitive-areas-ideal-for-cats-small-dogs--fluffy-breeds-compact-face-brush-for-home-or-dog-grooming-supplies-g-601101556880818.html",
+        "https://www.temu.com/dog-comb-brush-5030106928904-s.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P018",
+      "product": "Stainless steel pet comb",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P018",
+      "product": "Stainless steel pet comb",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/-SG-Stock-Pet-Stainless-Steel-Grooming-Comb-Dogs-Cats-Hair-Brush-Tool-Dematting-i.64433876.25862418312",
+        "https://shopee.sg/search?category=11012453&keyword=dematting+comb&subcategory=11027618",
+        "https://shopee.sg/Pet-Dematting-Comb-Stainless-Steel-Pet-Grooming-Comb-for-Dogs-Cats-Pro-Grooming-Tool-Stainless-Comb-Hair-Brush-i.262358656.3492016636?extraParams=%7B%7D"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P018",
+      "product": "Stainless steel pet comb",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P019",
+      "product": "Pet grooming glove",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/b/Dog-Grooming-Gloves/46305/bn_87906471",
+        "https://www.ebay.com/itm/225795183015",
+        "https://www.ebay.com/itm/920073150904"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P019",
+      "product": "Pet grooming glove",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P019",
+      "product": "Pet grooming glove",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/dog-gloves-5020108004909-s.html",
+        "https://www.temu.com/1pc-pet-grooming-glove-quick-mess-fur-removal-glove-with--five-finger-grip-non-slip-blue-silicone-gloves-for-dogs-cats-gentle-hair-brush-for-long-short-coats-easy-to-clean-mess-free-ideal-for-home-or-professional-grooming-dog-brush-for-shedding-and-grooming-cat-fur-cleaner-fivefinger-design-g-601100957206396.html",
+        "https://www.temu.com/pet-hair-remover-5030261100362-s.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P019",
+      "product": "Pet grooming glove",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P019",
+      "product": "Pet grooming glove",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/%E3%80%90SG-Seller%E3%80%91-Pet-Grooming-Glove-%E2%80%93-Deshedding--Bathing-Tool-for-Dogs--Cats--Effectively-Removes-Loose-Fur--Hairballs-i.1105592339.46507288393",
+        "https://shopee.sg/Pet-Grooming-Gloves-%7C-Deshedding-Glove-for-Easy--Mess-Free-Grooming-%7C-Grooming-Mitt-for-Dogs--Cats--Rabbits--Horses-with-Long-Short-Curly-Hair-%7C-Pet-Hair-Gloves-for-Pet-Hair-Remov-i.1220572540.25790391768",
+        "https://shopee.sg/Pet-Grooming-Gloves-Deshedding-Glove-for-Easy-Mess-Free-Grooming-Grooming-Mitt-for-Dogs-Cats-Rabbits-Horses-with-Long-Short-Curly-Hair-Pet-Hair-Gloves-for-Pet-Hair-Remov-i.1220572540.25790391768?extraParams=%7B%22display_model_id%22%3A257452132542%2C%22model_selection_logic%22%3A3%7D"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P019",
+      "product": "Pet grooming glove",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P020",
+      "product": "Pet waste bag dispenser",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/itm/146917205738",
+        "https://www.ebay.com/itm/267788502174",
+        "https://www.ebay.com/itm/187040956896"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P020",
+      "product": "Pet waste bag dispenser",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P020",
+      "product": "Pet waste bag dispenser",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/dog-waste-container-5030288712312-s.html",
+        "https://www.temu.com/1-portable-pet-waste-bag-dispenser-with-clip-durable-polyester-holder-for-dogs-cats-pastel-colors-metal-carabiner-for-easy--to-leash-or-bag-ideal-for-animal-waste--portable-pet-bag-dispenser--accessory-durable-polyester-ba-g-601100921846865.html",
+        "https://www.temu.com/pet-waste-bag-coffee-cup-portable-dispenser-sturdy-leakproof-plastic-material-with-leash-clip-designed-for-dog-owners-sturdy-plastic-material-odor-resistant-suitable-for-daily--and--perfect-gift-for-dog-lovers-g-606227669028488.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P020",
+      "product": "Pet waste bag dispenser",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P020",
+      "product": "Pet waste bag dispenser",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/Ginger-And-Bear-Fringe-Pet-Studio-Gingham-Canvas-Dog-Waste-Bag-Dispenser-i.223323014.15954694300",
+        "https://shopee.sg/Pet-Waste-Bags-Collect-Dog-Poop-And-Cat-Biodegradable-Poop-Bag-Poop-Bag-Dispenser-i.1557745661.24545635481?extraParams=%7B%22display_model_id%22%3A49568490031%2C%22model_selection_logic%22%3A3%7D",
+        "https://shopee.sg/mixshop-Poop-Bag-Dispenser-Pet-Poop-bag-Dog-Poop-bag-Holder-Refill-Trash-Bag-small-plastic-bag-i.286076538.18583784654"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P020",
+      "product": "Pet waste bag dispenser",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P021",
+      "product": "Drain hair catcher",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/b/Drain-Hair-Catcher/19783/bn_7023322604",
+        "https://www.ebay.com/itm/358376616458",
+        "https://www.ebay.com/itm/820048533809"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P021",
+      "product": "Drain hair catcher",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P021",
+      "product": "Drain hair catcher",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/drain-hair-catcher-bathtub-shower-drain-cover-universal-fit-for-kitchen-sink-bathroom-sink-prevents-hair-clogs-no-electricity-needed--gift-for-christmas-halloween-valentine-s-birthday-party-new-year-g-606258321056283.html",
+        "https://www.temu.com/1pc-drain-hair-catcher-bath-kitchen-sink-strainer-fine-mesh-filter-easy-clean-drain-cover-anti-clogging-hair-stopper--durable-shower-mat-household-plumbing-accessory-simple-filter-flexible-mesh-home-cleaning-supplies-g-601101161817323.html",
+        "https://www.temu.com/anti-clogging-drain-hair-catcher-plastic-bathroom-drain-strainer-kitchen-sink-filter-insect-prevention-drain-cover-for-bathroom-bathroom-accessorie-g-601101356892675.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P021",
+      "product": "Drain hair catcher",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P021",
+      "product": "Drain hair catcher",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/list/Strainer/toilet",
+        "https://shopee.sg/Drain-Hair-Catcher-Bathroom-Shower-Sink-Stopper-Drain-Cover-Hair-Trap-Filter-Sticker-Kitchen-Anti-Blocking-Strainer-i.1592756431.40980675441?extraParams=%7B%22display_model_id%22%3A345886539613%2C%22model_selection_logic%22%3A3%7D",
+        "https://shopee.sg/Drain-Hair-Catcher-Square-Silicone-Shower-Drain-Hair-Catcher-Stable-Hair-Drain-Catcher-Bathtubr-with-Suction-Cup-Easy-to-Install-Bathroom-Kitchen-Sink-Drain-Strainer-i.498018387.19190263936"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P021",
+      "product": "Drain hair catcher",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P022",
+      "product": "Disposable drain hair catcher",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/itm/365295545197",
+        "https://www.ebay.com/itm/398346482465?chn=ps&google_free_listing_action=view_item&mkcid=28&mkevt=1",
+        "https://www.ebay.com/itm/227520693244"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P022",
+      "product": "Disposable drain hair catcher",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P022",
+      "product": "Disposable drain hair catcher",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/shower-drain-filter-for-hair-5050220782299-s.html",
+        "https://www.temu.com/drain-filter-shower-5030048975591-s.html",
+        "https://www.temu.com/1-roll-5m--shower-drain-hair-catcher-self--floor-drain-stickers-disposable-mesh-sink-strainer-filter-for-bathroom-g-601099534975906.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P022",
+      "product": "Disposable drain hair catcher",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P022",
+      "product": "Disposable drain hair catcher",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/30-50-100Pcs-Disposable-Hair-Drain-Catcher-Mesh-Anti-blocking-Filter-Floor-Drains-Sticker-Shower-Cover-Kitchen-Bathroom-Sink-Strainer-Stopper-i.164767854.24885607463",
+        "https://shopee.sg/20Pcs-Disposable-Floor-Drain-Stickers-Sewer-Anti-blocking-Filter-Sink-Drains-Strainer-Hair-Catcher-Sewer-Cover-Bathroom-Kitchen-Accessories-i.164768716.13212049548?extraParams=%7B%22display_model_id%22%3A120541468237%2C%22model_selection_logic%22%3A3%7D",
+        "https://shopee.sg/50Pcs-Disposable-Hair-Drain-Catcher-Mesh-Anti-blocking-Filter-Floor-Drains-Sticker-Shower-Cover-Kitchen-Bathroom-Sink-Strainer-Stopper-S_Way-i.885004460.25090802011"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P022",
+      "product": "Disposable drain hair catcher",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P023",
+      "product": "Grout cleaning brush",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/itm/820113595604",
+        "https://www.ebay.com/b/tile-cleaning-tool/bn_7024781161",
+        "https://www.ebay.com/itm/227523083947"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P023",
+      "product": "Grout cleaning brush",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P023",
+      "product": "Grout cleaning brush",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/1pc-heavy-duty-deep--brush-non-electric-scrub-brush-with-sharp-bristles-for-bathroom-kitchen-commercial-cleaning-tight--cleaner-for-tile-bathtub-floors-ideal-for-home-office-restaurant-use-bathroom-cleaning-brush-ergonomic-handle-nonelectric-cleaner-sturdy-handle-g-601101555804351.html",
+        "https://www.temu.com/grout-cleaner-tool-5030052955613-s.html",
+        "https://www.temu.com/grout-and-tile-cleaner-5040076723961-s.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P023",
+      "product": "Grout cleaning brush",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P023",
+      "product": "Grout cleaning brush",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/list/floor%20brush",
+        "https://shopee.sg/list/cleaning%20tool",
+        "https://shopee.sg/list/brush"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P023",
+      "product": "Grout cleaning brush",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P024",
+      "product": "Toothbrush travel cover",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/b/Electric-Toothbrush-Cases/31770/bn_93442354",
+        "https://www.ebay.com/itm/307190326545",
+        "https://www.ebay.com/b/White-Electric-Toothbrush-Case-Electric-Toothbrushes/31770/bn_93709257"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P024",
+      "product": "Toothbrush travel cover",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P024",
+      "product": "Toothbrush travel cover",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/-1pc-toothbrush-head-protective-cover-portable-travel-case-for-clean-oral-care-g-605971900423854.html",
+        "https://www.temu.com/toothbrush-cover-5020242717677-s.html",
+        "https://www.temu.com/portable-electric-toothbrush-travel-case-durable-plastic-protective-cover-with-multiple-compartments--for-outdoor-travel-use--closure-travel-toothbrush-case-sleek---feature-g-601099520565442.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P024",
+      "product": "Toothbrush travel cover",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P024",
+      "product": "Toothbrush travel cover",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/1pc-Travel-toothbrush-cover-Portable-dustproof-toothbrush-case-toothbrush-head-protector-%E7%89%99%E5%88%B7%E7%9B%96-i.660991004.28617485184",
+        "https://shopee.sg/Toothbrush-Cover-Travel-Toothbrush-Head-Covers-Toothbrush-Protector-Cap-Brush-Pod-Case-Protective-Portable-Plastic-Clip-i.1054380474.27106741516",
+        "https://shopee.sg/list/case/travel"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P024",
+      "product": "Toothbrush travel cover",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P025",
+      "product": "Soap saver bag",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/itm/144796426978",
+        "https://www.ebay.com/itm/284872560668",
+        "https://www.ebay.com/shop/soap-saver-bag?_nkw=soap+saver+bag"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P025",
+      "product": "Soap saver bag",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P025",
+      "product": "Soap saver bag",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/bath-bubble-maker-5030110555024-s.html?page=5",
+        "https://www.temu.com/3pcs-exfoliating-soap-saver-pouches-with-hanging-loop-dual-sided-body-scrubber-sponge-holder-for-bath-or-shower-black-gray-beige-rough--material-for-deep-cleansing-blood-circulation-exfoliating-bath-gloves-g-601100054583458.html",
+        "https://www.temu.com/20pcs-20-bags-exfoliating-soap-saver-bags-heavy-duty-mesh-soap-pouches-with-drawstring-closure-beads-reusable-shower-travel-organizer-for-bar-soap-loofahs-brushes-bathroom-storage-rustic-bead-decoration--fabric-portable-design-durable-construction-skincare-routine-g-601101683643759.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P025",
+      "product": "Soap saver bag",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P025",
+      "product": "Soap saver bag",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/list/soap%20saver%20bag",
+        "https://shopee.sg/list/soap%20bar%20holder",
+        "https://shopee.sg/Soap-Foaming-Mesh-Net-Bag-%E2%80%93-Exfoliating-Reusable-Eco-Friendly-Soap-Saver-Pouch-with-Drawstring-i.132408662.18489854184"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P025",
+      "product": "Soap saver bag",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P026",
+      "product": "Satin scrunchies",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/b/Satin-Black-Hair-Scrunchies-for-Women/45220/bn_108665529",
+        "https://www.ebay.com/b/Satin-Hair-Accessories-for-Women/45220/bn_5338890",
+        "https://www.ebay.com/b/Satin-Hair-Hair-Ties-for-Women/45220/bn_7115662059"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P026",
+      "product": "Satin scrunchies",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P026",
+      "product": "Satin scrunchies",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/satin-hair-scrunchies-6pcs-12pcs-set-with-retro-headbands--hair-ties-hair-accessories-bundle-for-women-g-601100517548931.html",
+        "https://www.temu.com/hair-accessory-scrunchies-5030032048637-s.html",
+        "https://www.temu.com/silk-scrunchies-5020072371517-s.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P026",
+      "product": "Satin scrunchies",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P026",
+      "product": "Satin scrunchies",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/Satin-Hair-Scrunchies-i.254601098.22488078372?extraParams=%7B%22display_model_id%22%3A217204879714%2C%22model_selection_logic%22%3A3%7D",
+        "https://shopee.sg/list/hair%20scrunchies",
+        "https://shopee.sg/list/Hair/scrunchie"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P026",
+      "product": "Satin scrunchies",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P027",
+      "product": "Hair claw clips",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/b/All-Types-Hair-Hair-Claws-Accessories/82591/bn_77137586",
+        "https://www.ebay.com/b/Rubber-Hair-Hair-Claws-for-Women/45220/bn_6633476",
+        "https://www.ebay.com/b/Adult-Hair-Hair-Claws-Accessories/82591/bn_8587750"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P027",
+      "product": "Hair claw clips",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P027",
+      "product": "Hair claw clips",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/-minimalist-hair-claw-matte-claw-clips-aesthetic-accessories-for-women-g-6017592186137884.html",
+        "https://www.temu.com/single-piece-non-slip--hair-claw-clips-suitable-for-women-multi-color-retro-hair-clamps-with--for-thin-thick-hair-for-ponytails-buns-braids-g-601101876570807.html",
+        "https://www.temu.com/2--shaped-hair-claw-clips-fresh-and-sweet-headwear-suitable-for-daily-use-going-out-makeup-wearing-and-as-a-decorative-gift-for-ladies-and-girls-g-601099778690922.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P027",
+      "product": "Hair claw clips",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P027",
+      "product": "Hair claw clips",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/list/hair%20claw/clip",
+        "https://shopee.sg/list/accessory",
+        "https://shopee.sg/list/hair%20accessory"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P027",
+      "product": "Hair claw clips",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P028",
+      "product": "No crease hair clips",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/itm/336503545088",
+        "https://www.ebay.com/itm/227211727866",
+        "https://www.ebay.com/itm/226535764942"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P028",
+      "product": "No crease hair clips",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P028",
+      "product": "No crease hair clips",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/30pcs-random-color-simple-matte-bb-clips-for-women-new-style--bangs-clips-hair-clips-for-flyaways-straight-clips-hair-accessories-with-snap-closure-neutral-tones-non-slip-and--hair-clips--hair-pins-g-605780103252981.html",
+        "https://www.temu.com/9-hair-volume-clips-root-clips-for-curly-hair-and-claw-clips-for-thick-hair-volume-styling-accessories-root-lifter-for---hair-root-lifters-for-natural--g-601101663048068.html",
+        "https://www.temu.com/hair-clips-for-thick-hair-5050188762841-s.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P028",
+      "product": "No crease hair clips",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P028",
+      "product": "No crease hair clips",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/search?category=11012301&keyword=hair+clip&page=0&subcategory=11012444",
+        "https://shopee.sg/list/hair%20cutting/clip",
+        "https://shopee.sg/list/hairclip"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P028",
+      "product": "No crease hair clips",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P029",
+      "product": "U shaped hair pins",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/itm/366672141185",
+        "https://www.ebay.com/shop/silver-hair-pins?_nkw=silver+hair+pins",
+        "https://www.ebay.com/itm/145097897729"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P029",
+      "product": "U shaped hair pins",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P029",
+      "product": "U shaped hair pins",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/hair-accessories-pins-5030184597776-s.html",
+        "https://www.temu.com/5pcs-u-shaped-hair-pins-set-wave-hair-forks-french-twist-hair-clips-bun-maker-styling-tools-for-women-g-605999767375546.html",
+        "https://www.temu.com/42pcs-elegant-minimalist-black-u-shaped-hairpins-solid-color-plastic-hair-accessories-for-women-ballet-bun-ponytail-holders-christmas-festival-set-g-601099720582830.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P029",
+      "product": "U shaped hair pins",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P029",
+      "product": "U shaped hair pins",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/list/hair%20pin",
+        "https://shopee.sg/list/u%20pin/hair",
+        "https://shopee.sg/list/hairpin"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P029",
+      "product": "U shaped hair pins",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P030",
+      "product": "Shower cap",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/b/Shower-Caps/182100/bn_16565878",
+        "https://www.ebay.com/b/Reusable-Shower-Cap-Shower-Caps/182100/bn_25188423",
+        "https://www.ebay.com/b/Disposable-Shower-Caps/182100/bn_25188451"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P030",
+      "product": "Shower cap",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P030",
+      "product": "Shower cap",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/shower-cap-5020261393254-s.html",
+        "https://www.temu.com/shower-hat-s.html",
+        "https://www.temu.com/hair-towels-wrap-5030125432164-s.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P030",
+      "product": "Shower cap",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P030",
+      "product": "Shower cap",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/shower-cap-for-women--waterproof-for-bathing--household-use--makeup--kitchen--oil-fume-and-dust-cover-plastic-cap-i.1006220784.25826045384",
+        "https://shopee.sg/SG-Hair-Towel-Shower-Bath-Cap-Hair-Cover-Microfiber-Towel-Cap-%E5%B9%B2%E5%8F%91%E5%B8%BD-i.410209782.44372230178",
+        "https://shopee.sg/list/Shower%20Cap/disposable"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P030",
+      "product": "Shower cap",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P031",
+      "product": "Tomato plant clips",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/b/Tomato-Clips/181001/bn_7023216155",
+        "https://www.ebay.com/shop/tomato-plant-support?_nkw=tomato+plant+support",
+        "https://www.ebay.com/shop/tomato-trellis-clips?_nkw=tomato+trellis+clips"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P031",
+      "product": "Tomato plant clips",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P031",
+      "product": "Tomato plant clips",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/tomato-clip-5020031143787-s.html",
+        "https://www.temu.com/50pcs-adjustable-plant-support-clips--support-tools-for-tomatoes-vines-flowers-reusable-durable-plastic-clips-for-effortless-installation-ensuring---beautifully-organized-gardens--g-606247466203532.html",
+        "https://www.temu.com/plant-supporters-5020038201860-s.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P031",
+      "product": "Tomato plant clips",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P031",
+      "product": "Tomato plant clips",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/list/trellis%20plant",
+        "https://shopee.sg/Plastic-Plant-Support-Clips-Reusable-Garden-Trellis-Clips-for-Tomato-Vines-Climbing-Plants-Seedlings-i.959286683.28691938388",
+        "https://shopee.sg/list/trellis"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P031",
+      "product": "Tomato plant clips",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P032",
+      "product": "Plant wall clips",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/itm/156822426481",
+        "https://www.ebay.com/shop/plant-climbing-wall-clip?_nkw=plant+climbing+wall+clip",
+        "https://www.ebay.com/sch/i.html?_nkw=plant+wall+climbing+fixing+clips&_sop=12"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P032",
+      "product": "Plant wall clips",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P032",
+      "product": "Plant wall clips",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/20-pp-plant-support-clips-wall--climbing-plants-garden-trellis-durable-plastic-clips-indoor-and-outdoor-use-no-damage-to-walls---plants-grow--stable-plant-support-hanging-ra-g-607162562658954.html",
+        "https://www.temu.com/house-plants-accessories-s.html",
+        "https://www.temu.com/plant-hooks-s.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P032",
+      "product": "Plant wall clips",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P032",
+      "product": "Plant wall clips",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/anygoods88ee.sg",
+        "https://shopee.sg/list/plant%20support",
+        "https://shopee.sg/list/garden"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P032",
+      "product": "Plant wall clips",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P033",
+      "product": "Garden plant ties",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/b/Plant-Twines/181001/bn_93482055",
+        "https://www.ebay.com/itm/188025922638",
+        "https://www.ebay.com/b/Plant-Twist-Ties/181001/bn_93718272"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P033",
+      "product": "Garden plant ties",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P033",
+      "product": "Garden plant ties",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/garden-tape-s.html",
+        "https://www.temu.com/garden-tie--plant-supports--plants-82-35ft-0-472-inch-2-rolls-green-g-601105565980217.html",
+        "https://www.temu.com/grafting-tape-5020278662270-s.html?page=4"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P033",
+      "product": "Garden plant ties",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P033",
+      "product": "Garden plant ties",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/-Featured-Garden-Plant-Ties-Nylon-Fixing-Tapes-Bamboo-Pole-Wrap-Support-Vine-Fastening-Strips-Line-Organizer-Adjustable-Reusable-Home-Office-Cable-Winder-i.350021319.25726301147",
+        "https://shopee.sg/YRBWDYZDH-Garden-Cable-Ties--Plant-Twist-Ties-20-50-100m-Power-Wire-Loop-Tape--Flower-Plant-Support-Strap-Tie-Plant-Climbing-Lines-Straps-Fastener-i.1122780107.43715450012",
+        "https://shopee.sg/Garden-Plant-Ties-with-Cutter-Plastic-Garden-Twist-Tie-Twistie-to-Fix-Plant-Tie-Cables-30M-i.234799693.21026053185"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P033",
+      "product": "Garden plant ties",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P034",
+      "product": "Plant labels",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/b/Plant-Labels/181000/bn_7525738",
+        "https://www.ebay.com/b/Unbranded-Plant-Labels/181000/bn_7525737",
+        "https://www.ebay.com/b/Garden-Markers/181000/bn_7023314050"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P034",
+      "product": "Plant labels",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P034",
+      "product": "Plant labels",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/plant-labels-5020122482441-s.html",
+        "https://www.temu.com/plant-labels-s.html",
+        "https://www.temu.com/plant-label-sticks-5030219718827-s.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P034",
+      "product": "Plant labels",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P034",
+      "product": "Plant labels",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/10pcs-Plant-Tags-Garden-Plant-labels-i.34903610.17764206764",
+        "https://shopee.sg/100Pcs-Plant-Label-UV-Resistant-Waterproof-Not-Brittle-Garden-Labels-Kit-Plastic-i.108055215.29273986517",
+        "https://shopee.sg/100Pcs-Waterproof-Plant-Labels-Plastic-Thick-Plant-Tags-10x2CM-Nursery-Markers-Garden-Labels-Plant-Signs-Garden-Decoration-Tools-%E5%BD%A9%E8%89%B2%E6%A4%8D%E7%89%A9%E6%A0%87%E7%AD%BE-i.1089099221.20394310380"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P034",
+      "product": "Plant labels",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P035",
+      "product": "Plant support stakes",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/itm/188967054073",
+        "https://www.ebay.com/shop/plant-support?_nkw=plant+support",
+        "https://www.ebay.com/shop/orchid-stakes?_nkw=orchid+stakes"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P035",
+      "product": "Plant support stakes",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P035",
+      "product": "Plant support stakes",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/plant-support-5020069985682-s.html",
+        "https://www.temu.com/garden-supplies-and-accessories-5040031546765-s.html?page=2",
+        "https://www.temu.com/plant-pole-5020260161710-s.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P035",
+      "product": "Plant support stakes",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P035",
+      "product": "Plant support stakes",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/list/stake",
+        "https://shopee.sg/Plant-Pot-Support-Holder-Holder-Plant-Single-Pole-Support-Stake-Flower-Support-Pole-Special-Holder-for-Phalaenopsis-i.327248862.19836450011",
+        "https://shopee.sg/list/plant%20support"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P035",
+      "product": "Plant support stakes",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P036",
+      "product": "Small zipper bags",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/b/Clear-Reclosable-Zipper-Bags/86174/bn_99036272",
+        "https://www.ebay.com/itm/356144771999",
+        "https://www.ebay.com/b/1-in-Length-1-in-Width-Reclosable-Zipper-Bags/86174/bn_109898657"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P036",
+      "product": "Small zipper bags",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P036",
+      "product": "Small zipper bags",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/50pcs-1-x1-4-mil-mini-plastic-bags-colored-transparent-small-resealable-colorful-clear-tiny-pouches-all-purpose-storage-bags-for-jewelry-snack-beads-bolts-g-601102118434674.html",
+        "https://www.temu.com/50-thickened-pe-transparent-self-sealing-bags-reusable-sealing-bags-suitable-for-storing-small-items-and-packaging-goods-g-601102539137119.html",
+        "https://www.temu.com/plastic-zip-bag-s.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P036",
+      "product": "Small zipper bags",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P036",
+      "product": "Small zipper bags",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/Zip-Lock-Bag-Zipper-Bag-Small-Size-Ziplock-Bag-100pcs-pkt-i.473105463.27861215016?extraParams=%7B%22display_model_id%22%3A217805030078%2C%22model_selection_logic%22%3A3%7D",
+        "https://shopee.sg/100Pcs-pack-4x3cm-Mini-Zipper-Baggies-Plastic-Packaging-Small-Bag-i.164710016.13259082957",
+        "https://shopee.sg/Zip-Lock-Bag-Zipper-Bag-Small-Size-Ziplock-Bag-100pcs-pkt-i.473105463.27861215016"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P036",
+      "product": "Small zipper bags",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P037",
+      "product": "Organza gift bags",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/b/Organza-Gift-Bags/102379/bn_7115560802",
+        "https://www.ebay.com/b/Organza-Bags/33156/bn_7023330851",
+        "https://www.ebay.com/b/Organza-Gift-Bags-5x7/33156/bn_7023272584"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P037",
+      "product": "Organza gift bags",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P037",
+      "product": "Organza gift bags",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/100-pack-5x7-inch-organza-bags-premium-sheer-mesh-drawstring-gift-bags-with-mixed-colors-patterns-for-weddings-parties-holidays-jewelry--makeup-pouches-festive-wrapping-supplies-goodie-bags-party-favors-elegant-patterns-intricate-designs-g-601101510948858.html",
+        "https://www.temu.com/40-count-organza-gift-packaging-bags-with-drawstring-closure-elegant-sheer-mesh-pouches-multiple-sizes--reusable-gift-bags-for-jewelry--candle-wedding-favors-party-supplies-holiday-gifts-and-special-occasions-purple-g-606209801341199.html",
+        "https://www.temu.com/60-pack-of-golden--print-organza-gift-bags--sizes-of-transparent-drawstring-jewelry-bags-reusable-transparent-mesh-party-bags-perfect-for-weddings-baptisms-graduations-holiday-parties-and-candy-and-jewelry-wrapping-gift-wrap-g-607243529480562.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P037",
+      "product": "Organza gift bags",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P037",
+      "product": "Organza gift bags",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/list/Bag/packaging",
+        "https://shopee.sg/Organza-Drawstring-Gift-Bag-Candy-Pouch-Wedding-Party-Event-Door-Gifts-%28Per-Bag%29-i.265074777.29417145427?extraParams=%7B%22display_model_id%22%3A217962924564%2C%22model_selection_logic%22%3A3%7D",
+        "https://shopee.sg/Organza-Drawstring-Pouches-Mesh-Gift-Bag-Goodies-Wedding-Pouch-Bags-i.739014.202877458?extraParams=%7B%22display_model_id%22%3A285133084615%2C%22model_selection_logic%22%3A3%7D"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P037",
+      "product": "Organza gift bags",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P038",
+      "product": "Binder clips",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/shop/binder-clips?_nkw=binder+clips",
+        "https://www.ebay.com/b/Office-Depot-Office-Binder-Clips/25345/bn_17639878",
+        "https://www.ebay.com/shop/binder-staples?_nkw=binder+staples"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P038",
+      "product": "Binder clips",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P038",
+      "product": "Binder clips",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/paper-fastener-s.html?page=4",
+        "https://www.temu.com/white-binder-clips-5030156201793-s.html",
+        "https://www.temu.com/office-paper-fasteners-5030210813380-s.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P038",
+      "product": "Binder clips",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P038",
+      "product": "Binder clips",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/Binder-Clips-%28Black%29-i.1225074309.55913924900",
+        "https://shopee.sg/Binder-Clips-%28Black%29-i.1225074309.55913924900?extraParams=%7B%22display_model_id%22%3A282781350175%2C%22model_selection_logic%22%3A3%7D",
+        "https://shopee.sg/list/binder%20clips"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P038",
+      "product": "Binder clips",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P039",
+      "product": "Blank label stickers",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/sch/i.html?_nkw=blank+label+stickers&_sop=12",
+        "https://www.ebay.com/b/sticky-labels/bn_7114596693",
+        "https://www.ebay.com/shop/sticky-labels?_nkw=sticky+labels"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P039",
+      "product": "Blank label stickers",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P039",
+      "product": "Blank label stickers",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/price-labels-s.html",
+        "https://www.temu.com/200-400-900pcs-of-label-stickers-self--blank--stickers-suitable-for-diamond-painting-accessory-storage-box-labels-product-price-tags-and-differentiated-classification-labels-for--life-g-601100775755017.html",
+        "https://www.temu.com/price-tags-5020047178460-s.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P039",
+      "product": "Blank label stickers",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P039",
+      "product": "Blank label stickers",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/list/Sticker/Label",
+        "https://shopee.sg/list/Sticker/sheet",
+        "https://shopee.sg/250Pcs-Roll-Colorful-Blank-Handwritten-Label-Stickers-Multipurpose-Stationery-Food-Storage-Box-Classification-Labels-i.164768074.27503748473?extraParams=%7B%7D"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P039",
+      "product": "Blank label stickers",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    },
+    {
+      "product_id": "P040",
+      "product": "Lanyard clips",
+      "platform": "eBay",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.ebay.com/b/lanyard-hooks/bn_7024964181",
+        "https://www.ebay.com/itm/372710326195",
+        "https://www.ebay.com/shop/lanyard-clip?_nkw=lanyard+clip"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P040",
+      "product": "Lanyard clips",
+      "platform": "Amazon",
+      "market": "US",
+      "status": "robots_blocked",
+      "source_urls": [],
+      "note": "Product pricing blocked by robots; unrelated Amazon subdomains discarded."
+    },
+    {
+      "product_id": "P040",
+      "product": "Lanyard clips",
+      "platform": "Temu",
+      "market": "US",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://www.temu.com/phone-tether-tab-5030066813218-s.html",
+        "https://www.temu.com/2d-30pcs-flat-lanyard-straps-with-rotating--clips-badge-lanyards-polyester-material-for-id-badges-name-tags-suitable-for--work-parties-etc-g-601101810980199.html",
+        "https://www.temu.com/universal-lanyard-5020245803655-s.html"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P040",
+      "product": "Lanyard clips",
+      "platform": "AliExpress",
+      "market": "US",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No direct-domain listing returned; historical third-party seed remains separate."
+    },
+    {
+      "product_id": "P040",
+      "product": "Lanyard clips",
+      "platform": "Shopee",
+      "market": "SG",
+      "status": "search_candidates_unreviewed",
+      "source_urls": [
+        "https://shopee.sg/20-Pcs-CLIPS-%28Plastic-ID-Card-Name-Tag-Holder-Badge-Strap-Lanyard%29-Clips-3-colors-mix-%28card-holder-sold-separately%29-i.287560520.23114448321",
+        "https://shopee.sg/20-Pcs-plastic-CLIPS-%28for-ID-Name-Tag-Holder-Badge-Strap-Lanyard%29-colours-randomly-picked-%28card-holder-NOT-included%29-i.287560520.23114448321?extraParams=%7B%22display_model_id%22%3A220625830518%2C%22model_selection_logic%22%3A3%7D",
+        "https://shopee.sg/20-Pcs-plastic-CLIPS-%28for-ID-Name-Tag-Holder-Badge-Strap-Lanyard%29-colours-randomly-picked-%28card-holder-NOT-included%29-i.287560520.23114448321"
+      ],
+      "note": "Index candidates may include category pages, stale snapshots and wrong-market results; not verified price coverage."
+    },
+    {
+      "product_id": "P040",
+      "product": "Lanyard clips",
+      "platform": "1688",
+      "market": "CN",
+      "status": "no_target_domain_results",
+      "source_urls": [],
+      "note": "No original-domain listing returned; no verified factory quote."
+    }
+  ],
+  "detail_attempts": [
+    {
+      "product_id": "P001",
+      "url": "https://www.ebay.com/itm/358279770055",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P002",
+      "url": "https://www.ebay.com/itm/235585948682",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P003",
+      "url": "https://www.ebay.com/itm/189014463031",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P004",
+      "url": "https://www.ebay.com/itm/146946293267",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P005",
+      "url": "https://www.ebay.com/itm/407023748334?chn=ps&google_free_listing_action=view_item&mkcid=28&mkevt=1",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P006",
+      "url": "https://www.ebay.com/itm/198460284552?campid=5336844578&customid=newlinks&mkcid=1&mkevt=1&mkrid=711-53200-19255-0&toolid=10001&var=0",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P007",
+      "url": "https://www.ebay.com/itm/178513979549",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P008",
+      "url": "https://www.ebay.com/itm/287051196884",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P009",
+      "url": "https://www.ebay.com/itm/158306029079",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P010",
+      "url": "https://www.ebay.com/itm/197565826566",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P011",
+      "url": "https://www.ebay.com/itm/167187175980",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P012",
+      "url": "https://www.ebay.com/itm/324247016999",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P013",
+      "url": "https://www.ebay.com/itm/225755549193",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P014",
+      "url": "https://www.ebay.com/itm/357783764255",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P015",
+      "url": "https://www.ebay.com/itm/358120491167?chn=ps&google_free_listing_action=view_item&mkcid=28&mkevt=1",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P016",
+      "url": "https://www.ebay.com/itm/177942726588",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P017",
+      "url": "https://www.ebay.com/itm/147572261400",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P018",
+      "url": "https://www.ebay.com/itm/187701939320",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P019",
+      "url": "https://www.ebay.com/itm/225795183015",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P020",
+      "url": "https://www.ebay.com/itm/146917205738",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P021",
+      "url": "https://www.ebay.com/itm/358376616458",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P022",
+      "url": "https://www.ebay.com/itm/365295545197",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P023",
+      "url": "https://www.ebay.com/itm/820113595604",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P024",
+      "url": "https://www.ebay.com/itm/307190326545",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P025",
+      "url": "https://www.ebay.com/itm/144796426978",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P026",
+      "url": "https://www.ebay.com/itm/800665631908",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P027",
+      "url": "https://www.ebay.com/itm/395770531061",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P028",
+      "url": "https://www.ebay.com/itm/336503545088",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P029",
+      "url": "https://www.ebay.com/itm/366672141185",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P030",
+      "url": "https://www.ebay.com/itm/406975448505",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P031",
+      "url": "https://www.ebay.com/itm/167460139394",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P032",
+      "url": "https://www.ebay.com/itm/156822426481",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P033",
+      "url": "https://www.ebay.com/itm/188025922638",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P034",
+      "url": "https://www.ebay.com/itm/315328178341",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P035",
+      "url": "https://www.ebay.com/itm/188967054073",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P036",
+      "url": "https://www.ebay.com/itm/356144771999",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P037",
+      "url": "https://www.ebay.com/itm/306986114619",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P039",
+      "url": "https://www.ebay.com/itm/398424843959",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P040",
+      "url": "https://www.ebay.com/itm/372710326195",
+      "platform": "eBay"
+    },
+    {
+      "product_id": "P001",
+      "platform": "Temu",
+      "url": "https://www.temu.com/50pcs-sewing-clips-colorful-clips-multipurpose-plastic-craft-crocheting-knitting-safety-clothing-clips-color-binding-clips-paper-g-601099524342638.html"
+    },
+    {
+      "product_id": "P001",
+      "platform": "Temu",
+      "url": "https://www.temu.com/48pcs-sewing-clips-with-stainless-steel-spring--in-multiple-colors-suitable-for--bookbinding-and-craft-projects-g-605716349825696.html"
+    },
+    {
+      "product_id": "P016",
+      "platform": "Temu",
+      "url": "https://www.temu.com/pet-grooming-system-bath-brush-random--massage-brush-cat-and-dog-bath-brush-with-built-in-storage-gentle-pet-brush-built-in-shampoo-dispenser-massage-bath-brush-multi-functional-massage-comb-and-cleaning-tool-ergonomic-handle-g-607304296568236.html"
+    },
+    {
+      "product_id": "P017",
+      "platform": "Shopee",
+      "url": "https://shopee.sg/Fleas-Comb-Pet-Hair-Comb-Cat-Dog-Stainless-Steel-Comfort-Flea-Removal-Hair-Grooming-Massage-Brush-Pet-Needle-Comb-i.368320991.27900001460?extraParams=%7B%22display_model_id%22%3A118358330229%2C%22model_selection_logic%22%3A3%7D"
+    },
+    {
+      "product_id": "P007",
+      "platform": "Temu",
+      "url": "https://www.temu.com/60pcs-reusable-nylon-cable-ties-6-mixed-colors-durable-flexible-secure-multi-use-for-hoses-cables--organization--ties-tool-accessory-functional-design-highstrength-material-g-601101940958347.html"
+    },
+    {
+      "product_id": "P021",
+      "platform": "Temu",
+      "url": "https://www.temu.com/drain-hair-catcher-bathtub-shower-drain-cover-universal-fit-for-kitchen-sink-bathroom-sink-prevents-hair-clogs-no-electricity-needed--gift-for-christmas-halloween-valentine-s-birthday-party-new-year-g-606258321056283.html"
+    },
+    {
+      "product_id": "P024",
+      "platform": "Shopee",
+      "url": "https://shopee.sg/1pc-Travel-toothbrush-cover-Portable-dustproof-toothbrush-case-toothbrush-head-protector-%E7%89%99%E5%88%B7%E7%9B%96-i.660991004.28617485184"
+    },
+    {
+      "product_id": "P038",
+      "platform": "Shopee",
+      "url": "https://shopee.sg/Binder-Clips-%28Black%29-i.1225074309.55913924900"
+    },
+    {
+      "product_id": "P036",
+      "platform": "Shopee",
+      "url": "https://shopee.sg/Zip-Lock-Bag-Zipper-Bag-Small-Size-Ziplock-Bag-100pcs-pkt-i.473105463.27861215016?extraParams=%7B%22display_model_id%22%3A217805030078%2C%22model_selection_logic%22%3A3%7D"
+    },
+    {
+      "product_id": "P004",
+      "platform": "Shopee",
+      "url": "https://shopee.sg/-SG-ready-stock-Needle-Threader-%28Set-of-3%29-i.265521599.27873685603?extraParams=%7B%22display_model_id%22%3A176922964585%2C%22model_selection_logic%22%3A3%7D"
+    },
+    {
+      "product_id": "P001",
+      "platform": "eBay",
+      "url": "https://www.ebay.com/itm/297648681229"
+    },
+    {
+      "product_id": "P001",
+      "platform": "eBay",
+      "url": "https://www.ebay.com/itm/286923993306"
+    },
+    {
+      "product_id": "P001",
+      "platform": "eBay",
+      "url": "https://www.ebay.com/itm/267794114180"
+    },
+    {
+      "product_id": "P001",
+      "platform": "AliExpress",
+      "url": "https://ms.pricearchive.org/aliexpress.com/item/1005012872328620"
+    },
+    {
+      "product_id": "P001",
+      "platform": "1688",
+      "url": "https://1688inter.com/p/816410912498"
+    },
+    {
+      "product_id": "P017",
+      "platform": "1688",
+      "url": "https://1688inter.com/p/634901058457"
+    },
+    {
+      "product_id": "P018",
+      "platform": "1688",
+      "url": "https://1688inter.com/p/780279076406"
+    },
+    {
+      "product_id": "P016",
+      "platform": "1688",
+      "url": "https://1688inter.com/p/1076847824072"
+    },
+    {
+      "product_id": "P006",
+      "platform": "1688",
+      "url": "https://detail.1688.com/offer/695024363167.html"
+    },
+    {
+      "product_id": "P003",
+      "platform": "1688",
+      "url": "https://detail.1688.com/offer/960685941.html"
+    },
+    {
+      "product_id": "P011",
+      "platform": "1688",
+      "url": "https://detail.1688.com/offer/683283412411.html"
+    },
+    {
+      "product_id": "P005",
+      "platform": "eBay",
+      "url": "https://www.ebay.com/itm/407239250499"
+    },
+    {
+      "product_id": "P007",
+      "platform": "eBay",
+      "url": "https://www.ebay.com/itm/366701437584"
+    }
+  ],
+  "extra_searches": [
+    {
+      "product_id": "P001",
+      "platform": "1688",
+      "engine": "system1",
+      "result": "No original listing"
+    },
+    {
+      "product_id": "P016",
+      "platform": "1688",
+      "engine": "system1",
+      "result": "No original listing"
+    },
+    {
+      "product_id": "P001",
+      "platform": "AliExpress",
+      "engine": "system1",
+      "result": "No direct listing"
+    },
+    {
+      "product_id": "P016",
+      "platform": "AliExpress",
+      "engine": "system1",
+      "result": "No direct listing"
+    },
+    {
+      "product_id": "P001",
+      "platform": "Amazon",
+      "engine": "system1",
+      "result": "Robots blocked product pricing"
+    }
+  ],
+  "limitations": [
+    "All 40 families were searched on six platforms; searches are not complete marketplace or SKU coverage.",
+    "Search and open views can expose different cache vintages. Retrieval date is not quote date and differences are not verified price movements.",
+    "Five Temu detail requests returned no readable lines. US index snapshots were not promoted to checkout quotes.",
+    "Three original 1688 detail URLs were inaccessible; two 1688inter proxy pages were inaccessible. Two readable proxy quotes remain unchanged and unverified.",
+    "One initial eBay bobbin-clip page failed; an alternate ended listing was recorded.",
+    "All new records remain unverified. No exact factory match, complete contribution calculation, reviewed weekly sales/traffic windows or independent verified factories.",
+    "Amazon and AliExpress current pricing and original 1688 factory pricing remain gaps."
+  ],
+  "deduplicated_recheck_ids": [
+    "O020",
+    "O030",
+    "O031"
+  ],
+  "excluded_prior_ratios": [
+    "O006: ambiguous 50 versus five packs",
+    "O005: title 50 versus model 100 and out of stock"
+  ],
+  "workflow_status": {
+    "price_agent_last_run": 46182021445,
+    "last_run_date": "2026-11-28",
+    "sunday_collection_found": false,
+    "last_run_api_configured": false,
+    "last_run_optional_push_configured": false,
+    "pages_run": 46182043255,
+    "pages_conclusion": "success",
+    "confirmed_site_url": "https://violetgo9133.github.io/spreadscout/"
+  }
+}
