@@ -2376,6 +2376,15 @@
         "optional_push_destination_configured_at_last_run": false
       },
       "qualification": "No reviewed matches, FX, complete-cost contributions, comparable weekly demand/traffic windows or independently verified factories."
+    },
+    {
+      "run_at": "2026-11-29T14:58:38.417602-05:00",
+      "status": "not_configured",
+      "observations_added": 0,
+      "products_in_scope": 40,
+      "products_attempted": 0,
+      "attempts": [],
+      "errors": []
     }
   ]
 }
