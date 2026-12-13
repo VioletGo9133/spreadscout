@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "pairs": [
     {
       "product_id": "P001",
@@ -723,7 +723,7 @@
     },
     {
       "product_id": "P017",
-      "retail_id": "Q00b3c893177ff28526eb",
+      "retail_id": "Q91f6ace60fe5835a01c4",
       "supply_id": "O029",
       "retail_platform": "Shopee",
       "research_multiple": null,
@@ -860,7 +860,7 @@
     },
     {
       "product_id": "P006",
-      "retail_id": "Qa4e70c029b2390e4e1ee",
+      "retail_id": "Q396bf508cd581c1e7707",
       "supply_id": "O032",
       "retail_platform": "eBay",
       "research_multiple": null,
@@ -1223,7 +1223,7 @@
     },
     {
       "product_id": "P017",
-      "retail_id": "Qc7f6e7fa8aabf7a547cf",
+      "retail_id": "Qbc1539c1ced8e7e2d854",
       "supply_id": "O029",
       "retail_platform": "eBay",
       "research_multiple": null,
@@ -1268,10 +1268,10 @@
     },
     {
       "product_id": "P018",
-      "retail_id": "Q7d3020dd5691e0a55f9e",
+      "retail_id": "Q3a0b0df52a301c543659",
       "supply_id": "Q0a381909b3fb38d3ad07",
       "retail_platform": "eBay",
-      "research_multiple": 8.118421052631579,
+      "research_multiple": 8.743421052631579,
       "verified_multiple": null,
       "contribution_usd_per_pack": null,
       "contribution_margin": null,
