@@ -2,7 +2,7 @@
 
 **0 qualified opportunities · 40 product families · 115 stored observations**
 
-Latest collection attempt: 2026-12-13 — **partial_public_source_weekly_research**.
+Latest collection attempt: 2026-12-13T22:21:29.946396-05:00 — **not_configured**.
 
 Scope: eBay, Amazon, Temu and AliExpress in the US; Shopee in Singapore; 1688 supply in China. This is a configured watchlist, not an exhaustive marketplace census.
 
@@ -39,15 +39,3 @@ These are family-level ratios for triage. Exact specifications, factory quotes, 
 Stability requires at least 8 consecutive, comparable weekly demand and traffic windows and 3 independently verified suppliers. It describes the observed period; year-round stability needs seasonal history. Missing costs remain unknown. Contribution excludes fixed business overhead.
 
 Full tables: `data/observations.csv`, `data/comparisons.csv`, `data/coverage.csv`. Evidence URLs and caveats are retained in the database and dashboard.
-
-## December 13 weekly research coverage
-
-240 primary searches covered all 40 configured families across six platforms; 3 additional verification queries and 51 detail URLs were attempted. Added 12 unverified observations, preserved all 103 previous observations, and deduplicated 34 unchanged price rechecks. This is partial coverage, not 240 current quotes.
-
-Amazon product pricing was robots-blocked. Original 1688 and direct AliExpress pricing remain unavailable; three original 1688 details were inaccessible. Three Temu details were unreadable (two new prices retained only as excluded index snapshots). One supplier proxy was inaccessible. The automated collector remains not_configured; no optional push destination is configured.
-
-Seven eBay displayed references changed, including two ended listings retained only as historical, unusable leads. Steel pet combs show USD 13.29 per two versus USD 12.34 previously; no matched size/tier ratio is established. Shopee flea comb shows SGD 2.93 promotional versus the prior saved SGD 3.09-3.94 range, with unresolved variant and pack. Two new Shopee references: needle threaders SGD 4.50 per three; plastic lanyard clips SGD 5.90 per twenty, excluding card holders. Retrieval does not reset quote effective dates.
-
-All original 1688 quotes, factory identities, independent alternative suppliers, sample and lead-time evidence, sourced FX, exact SKU matches and complete costs remain unverified. No category has eight comparable reviewed weekly sales and traffic windows. Cumulative counters and ratings do not substitute. Contribution remains unknown and excludes fixed overhead.
-
-Audit: [research coverage](../data/research/2026-12-13.json). Full source-linked observations: [CSV](../data/observations.csv).

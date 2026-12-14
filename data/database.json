@@ -3395,6 +3395,15 @@
         "latest_price_agent_run_at_check": 49064165686,
         "last_collection_status": "not_configured"
       }
+    },
+    {
+      "run_at": "2026-12-13T22:21:29.946396-05:00",
+      "status": "not_configured",
+      "observations_added": 0,
+      "products_in_scope": 40,
+      "products_attempted": 0,
+      "attempts": [],
+      "errors": []
     }
   ]
 }
