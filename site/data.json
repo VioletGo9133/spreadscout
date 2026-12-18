@@ -1,5 +1,5 @@
 {
-  "generated_for": "2026-12-17",
+  "generated_for": "2026-12-18",
   "database": {
     "schema_version": "2.0",
     "title": "SpreadScout Price Database",
@@ -3410,7 +3410,7 @@
     ]
   },
   "analysis": {
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "pairs": [
       {
         "product_id": "P001",
