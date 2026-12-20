@@ -1,0 +1,2520 @@
+{
+  "as_of": "2026-12-20",
+  "scope": "40 configured product families, six platforms; partial public-source research, not exhaustive marketplace coverage.",
+  "workflow_check": {
+    "latest_price_agent_run": 50511836312,
+    "weekly_collection_completed": false,
+    "last_collection_status": "not_configured"
+  },
+  "search_batches": [
+    {
+      "platform": "eBay",
+      "queries": [
+        {
+          "product_id": "P001",
+          "q": "site:ebay.com sewing clips price"
+        },
+        {
+          "product_id": "P002",
+          "q": "site:ebay.com crochet stitch markers price"
+        },
+        {
+          "product_id": "P003",
+          "q": "site:ebay.com sewing measuring tape price"
+        },
+        {
+          "product_id": "P004",
+          "q": "site:ebay.com needle threader price"
+        }
+      ],
+      "evidence": [
+        "Tailor Diet Sewing Measuring Tape Measure Soft Ruler 60\" & 1/2\" wide | eBay (https://www.ebay.com/itm/183232466835)",
+        "Automatic Needle Threader Tool DIY Sewing Craft Thread Insertion Kit | eBay (https://www.ebay.com/itm/317689450662)",
+        "20 pcs Silver Bow Wire Needle Threader Hand Machine Sewing Stitch Insertion Tool | eBay (https://www.ebay.com/itm/114241531333)",
+        "25+ Needles Threader for sale | Updated Dec 2026 (https://www.ebay.com/shop/needles-threader?_nkw=needles+threader)",
+        "Clover Desk Needle Threader for sale | eBay (https://www.ebay.com/sch/i.html?_nkw=clover+desk+needle+threader)",
+        "Needle Threader, Babylock, Brother | eBay (https://www.ebay.com/itm/326194527049)",
+        "Janome Needle Threader for All Models #200347008 for sale online | eBay (https://www.ebay.com/p/697714922)",
+        "SINGER 07301 Needle Threader Assistant for sale online | eBay (https://www.ebay.com/p/27037820591)",
+        "Sewing Machine Needle Threader 68018275-1 Stainless Steel Needle Threading | eBay (https://www.ebay.com/itm/801049160172)",
+        "Stitch Markers Set of 50 - Crochet Stitch Markers for Knitting Yarn & DIY Crafts | eBay (https://www.ebay.com/itm/235585948682)"
+      ],
+      "returned_result_count": 48,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "eBay",
+      "queries": [
+        {
+          "product_id": "P005",
+          "q": "site:ebay.com bobbin clips price"
+        },
+        {
+          "product_id": "P006",
+          "q": "site:ebay.com silicone cable ties price"
+        },
+        {
+          "product_id": "P007",
+          "q": "site:ebay.com reusable cable ties price"
+        },
+        {
+          "product_id": "P008",
+          "q": "site:ebay.com adhesive cable clips price"
+        }
+      ],
+      "evidence": [
+        "Hmrope 60pcs Reusable Fastening Cable Ties 6-inch Adjustable 6inch 5 Colors for sale online | eBay (https://www.ebay.com/p/16038869082)",
+        "BALABALA 100 Pcs Reusable Fastening Cable Ties Microfiber Cloth 6 Inch Hook for sale online | eBay (https://www.ebay.com/p/26041806960)",
+        "ZCDA Reusable Cable Ties, 6 Inch, Black, 60 Pack | Adjustable wraps keep ever... | eBay (https://www.ebay.com/itm/227663725988)",
+        "10-Pack Silicone Reusable Cable Ties, Multipurpose Elastic Straps | eBay (https://www.ebay.com/itm/334811428790)",
+        "1\" Roll Hook and Loop Reusable Cable Ties Wraps & Straps 5M 15ft | eBay (https://www.ebay.com/itm/400975132509)",
+        "Electriduct Releasable Reusable Cable Ties - Lengths: 6\", 8\", 12\", 15\" | eBay (https://www.ebay.com/itm/132394252325)",
+        "Pcs Silicone Cable Ties, Reusable Cord 5.12 Inch 24 Black/White/Pink/Green | eBay (https://www.ebay.com/itm/168883664772)",
+        "Bobbin Clips for sale | eBay (https://www.ebay.com/sch/i.html?_nkw=bobbin+clips)",
+        "40pcs Reusable Cable Ties - 4 Sizes (6/8/10/12 Inch) - Hook and Loop Cinch | eBay (https://www.ebay.com/itm/138010474642)",
+        "reusable cable ties products for sale | eBay (https://www.ebay.com/b/reusable-cable-ties/bn_7024781137)"
+      ],
+      "returned_result_count": 42,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "eBay",
+      "queries": [
+        {
+          "product_id": "P009",
+          "q": "site:ebay.com cable management sleeve price"
+        },
+        {
+          "product_id": "P010",
+          "q": "site:ebay.com cable labels price"
+        },
+        {
+          "product_id": "P011",
+          "q": "site:ebay.com felt furniture pads price"
+        },
+        {
+          "product_id": "P012",
+          "q": "site:ebay.com silicone chair leg covers price"
+        }
+      ],
+      "evidence": [
+        "4-12PCS Silicone Chair Leg Covers-Square Furniture Pads Non-Slip Foot Protectors | eBay (https://www.ebay.com/itm/205420980478)",
+        "24pcs Silicone Chair Leg Floor Protectors Chair Caps Cover From Scratches &Noise | eBay (https://www.ebay.com/itm/389914335345?itmmeta=01KQZDYGJBXT1S9J9M6W35WPQG&itmprp=enc%3AAQALAAAA4DKQclQvzFwZQpmMrsO4Lupup5SlXpRH0jd5bThogFwSiwNIemDWiVewNclXicFOO7yGNo%2BI9yUYsedlvlDSIew81dIzZ9UzM4gsofSPJWBeDLbmtHMZIeTFY%2FPmKm6Co9cm4jSRywwzFGNo5nZEDtYwEPrloM6lk7n",
+        "Shepherd Hardware 9935 1-1/2-Inch Felt Nail On Furniture Pads, 4-Pack,Beige | eBay (https://www.ebay.com/itm/297490434699)",
+        "24pcs Silicone Chair Leg Floor Protectors Chair Caps Cover From Scratches &Noise | eBay (https://www.ebay.com/itm/389914335345?itmmeta=01KQW6FV2NVRH8CGA38XYMGHJG&itmprp=enc%3AAQALAAAAwDKQclQvzFwZQpmMrsO4LuqYJ3yhiDx4CmARAmvD39VFCVk%2BzF%2BMkWl0224p1vhytFXuzFMjlh86mp4L90D%2BO2DLpOKpDVGnuHPqKevlzUDsOlmnK0exZE2VtnBUfNsRzw8X%2BUafD2Qgi94H1BLUttV2BNlOmF7",
+        "24pcs Silicone Chair Leg Floor Protectors Chair Caps Cover From Scratches &Noise | eBay (https://www.ebay.com/itm/389914335345?itmmeta=01KXKBPD64DA1BQXEPCVT30TM8&itmprp=enc%3AAQALAAAAwDKQclQvzFwZQpmMrsO4LuqYJ3yhiDx4CmARAmvD39VFCVk%2BzF%2BMkWl0224p1vhytLCbf62N03nyFkSYPH8PUfQoJ6W1hAuwkKJEIcFRkmXukXUkFMAxZSPg6H147VBN8ZjJXIfGq%2FOHsLcrykE9KtPhkU7N2TwqI",
+        "25+ Chair Leg Covers for sale | Updated Dec 2026 (https://www.ebay.com/shop/chair-leg-covers?_nkw=chair+leg+covers)",
+        "4-12PCS Silicone Chair Leg Covers-Square Furniture Pads Non-Slip Foot Protectors | eBay (https://www.ebay.com/itm/177012926029)",
+        "StarTech Cable Management Sleeve 2m Wkstncm for sale online | eBay (https://www.ebay.com/p/2186487167)",
+        "StarTech Cmscoiled Cable-management Sleeve Cable Manager 25mm X 1 5m for sale online | eBay (https://www.ebay.com/p/2306805711)",
+        "StarTech Cable Management Sleeve, 1 x 1 x 79.2in, Expandable Black | eBay (https://www.ebay.com/itm/880211082947)"
+      ],
+      "returned_result_count": 48,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "eBay",
+      "queries": [
+        {
+          "product_id": "P013",
+          "q": "site:ebay.com magnetic curtain tiebacks price"
+        },
+        {
+          "product_id": "P014",
+          "q": "site:ebay.com drawer dividers price"
+        },
+        {
+          "product_id": "P015",
+          "q": "site:ebay.com rubber door stopper price"
+        },
+        {
+          "product_id": "P016",
+          "q": "site:ebay.com dog bath brush dispenser price"
+        }
+      ],
+      "evidence": [
+        "2PCS Magnetic Curtain Tiebacks - Stylish Holdbacks and Accessories for Curtains | eBay (https://www.ebay.com/itm/186605115788)",
+        "Dog Bath Brush with Shampoo Dispenser – Silicone Pet Grooming Scrubber for Dogs | eBay (https://www.ebay.com/itm/840225821412)",
+        "25+ Drawer Dividers for sale | Updated Dec 2026 (https://www.ebay.com/shop/drawer-dividers?_nkw=drawer+dividers)",
+        "Dog Bathing Brush Pet Shampoo Dispenser Rubber Bristle Shower Dogs And Cats | eBay (https://www.ebay.com/itm/168926873066)",
+        "Magnetic Tiebacks for sale | eBay (https://www.ebay.com/b/Magnetic-Tiebacks/103458/bn_7023263152)",
+        "2 pcs Magnetic curtain tiebacks - curtain holdbacks, curtain accessories, straps | eBay (https://www.ebay.com/itm/225770772900)",
+        "Magnetic Curtain Tiebacks for Windows Flowers 2 pcs Magnetic Ties for Curtains | eBay (https://www.ebay.com/itm/124858623295)",
+        "Fenghuangwu Magnetic Curtain Tiebacks Handmade Tassel Drapery Holdback,2P | R... | eBay (https://www.ebay.com/itm/128247932342)",
+        "Magnetic Curtain Tiebacks 2pcs Modern Handmade Rope Curtain Tie Backs | eBay (https://www.ebay.com/itm/840225051579)",
+        "White Flexible Spring Door Stop Stopper 3 1/8\" Rubber Tip | eBay (https://www.ebay.com/itm/162126423128)"
+      ],
+      "returned_result_count": 48,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "eBay",
+      "queries": [
+        {
+          "product_id": "P017",
+          "q": "site:ebay.com pet flea comb price"
+        },
+        {
+          "product_id": "P018",
+          "q": "site:ebay.com stainless steel pet comb price"
+        },
+        {
+          "product_id": "P019",
+          "q": "site:ebay.com pet grooming glove price"
+        },
+        {
+          "product_id": "P020",
+          "q": "site:ebay.com pet waste bag dispenser price"
+        }
+      ],
+      "evidence": [
+        "yuntop Stainless Steel Pet Grooming Comb, 7.4 x 1.65 in | eBay (https://www.ebay.com/itm/900172339842)",
+        "DoggieGear Dog Waste Bag Dispenser - With Bags | eBay (https://www.ebay.com/itm/187040956896)",
+        "Pet Dematting Comb Stainless Steel Teeth 7 1/4 Inch Wide Narrow Rounded | eBay (https://www.ebay.com/itm/801059488615)",
+        "Pet Grooming Glove Hair Remover for Dogs & Cats | eBay (https://www.ebay.com/itm/920063781106)",
+        "Stainless Steel Pet Grooming Comb – Cat & Dog Hair Removal & Massage Tool, Anti- | eBay (https://www.ebay.com/itm/298694167293)",
+        "Andis Pet 10-inch Steel Comb 65725 for sale online | eBay (https://www.ebay.com/p/1200139807)",
+        "Buy Pet Hair Gloves Brush Remover 1 Pair Dog Cat Comb Fur Mitt Massage Grooming Bath (https://www.ebay.com/itm/393000262362)",
+        "Brillirare Stainless Steel Pet Grooming Comb, 7.5 in, 1 Pack 717206740134| eBay (https://www.ebay.com/itm/900174941979)",
+        "Pet Grooming Glove Deshedding Brush for Cats & Dogs Hair Remover & Massage Tool | eBay (https://www.ebay.com/itm/276954083800)",
+        "One-Button Pet Hair Removal Comb Stainless Steel for Dogs & Cats Purple | eBay (https://www.ebay.com/itm/366885132185)"
+      ],
+      "returned_result_count": 48,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "eBay",
+      "queries": [
+        {
+          "product_id": "P021",
+          "q": "site:ebay.com drain hair catcher price"
+        },
+        {
+          "product_id": "P022",
+          "q": "site:ebay.com disposable drain hair catcher price"
+        },
+        {
+          "product_id": "P023",
+          "q": "site:ebay.com grout cleaning brush price"
+        },
+        {
+          "product_id": "P024",
+          "q": "site:ebay.com toothbrush travel cover price"
+        }
+      ],
+      "evidence": [
+        "Drain Hair Catcher for sale | eBay (https://www.ebay.com/b/Drain-Hair-Catcher/19783/bn_7023322604)",
+        "Shower Drain Hair Catcher 4.7 Inch Silicone Stainless Steel Gray Flat Strainer | eBay (https://www.ebay.com/itm/801058516746)",
+        "25+ Shower Drain Hair Catcher for sale | Updated Dec 2026 (https://www.ebay.com/shop/shower-drain-hair-catcher?_nkw=shower+drain+hair+catcher)",
+        "Hair Catcher | eBay (https://www.ebay.com/shop/hair-catcher?_nkw=hair+catcher)",
+        "Bathroom Drain Hair Catcher Bath Stopper Plug Sink Strainer Filter Shower Covers | eBay (https://www.ebay.com/itm/307090693071)",
+        "X-Protector Disposable Shower Drain Cover Hair Catcher - 25 PCS Pack, 5.9\" | ... | eBay (https://www.ebay.com/itm/237239985210)",
+        "Drain Hair Catcher for Bathroom Sink,4.8\" Stainless Steel and Silicone Shower... | eBay (https://www.ebay.com/itm/860233828602)",
+        "50 Pcs Disposable Shower Drain Hair Catcher Mesh Sticker Strainers For Shower | eBay (https://www.ebay.com/itm/318270269608)",
+        "5\" Durable Shower Bath Drain Hair Catcher Strainer Trap - Keep Drains Unclogged | eBay (https://www.ebay.com/itm/313785993048?_skw=drain+hair+catcher&itmmeta=01KMRB93WGK2CWDSEGW62WWK3V&itmprp=enc%3AAQALAAAA8DKQclQvzFwZQpmMrsO4LuoLUcjppKEjXnWfBmgfFkx9nfzNV6gwKrJXMPQkibyKy7--SKHDKb6nJOGwJi3sT8psMLL0JoFDEkGKmHlANK5VIdWsslpDBfES8T7tjHbEg0DoiYs7Y33gPcLe",
+        "Hair Catcher, Silicone Hair Trap for Shower Drain, Hair Collector (White) | eBay (https://www.ebay.com/itm/801051576045)"
+      ],
+      "returned_result_count": 48,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "eBay",
+      "queries": [
+        {
+          "product_id": "P025",
+          "q": "site:ebay.com soap saver bag price"
+        },
+        {
+          "product_id": "P026",
+          "q": "site:ebay.com satin scrunchies price"
+        },
+        {
+          "product_id": "P027",
+          "q": "site:ebay.com hair claw clips price"
+        },
+        {
+          "product_id": "P028",
+          "q": "site:ebay.com no crease hair clips price"
+        }
+      ],
+      "evidence": [
+        "2 Pcs Adjustable Satin Hair Scrunchies for Women Girls,Adjustable Hair Ties Soft | eBay (https://www.ebay.com/itm/406653060754)",
+        "GOODY Ouchless One Inch Satin Scrunchies 5 Ct Black - Frizz Fighting for sale online | eBay (https://www.ebay.com/p/21099605311?iid=801047141973)",
+        "No Crease Hair Clips, 60 Pcs 2.3in Duck Billed Clips for Hair Sectioning and ... | eBay (https://www.ebay.com/itm/307332099931)",
+        "Spoiled Child No Crease Hair Clips 2 Pc White No Bend Hair Clips Pin Curl Clips | eBay (https://www.ebay.com/itm/327383055757)",
+        "AIMIKE 4.8\" No-Crease Duckbill Hair Clips, 6-Pack | eBay (https://www.ebay.com/itm/900170157989)",
+        "Soap Saver 3 Times Longer - Carbon Fiber Finished Pick Your Color | Scum Catcher | eBay (https://www.ebay.com/itm/174759030594)",
+        "PARISBELLA Silky Satin Scrunchies For Women Color Classic Black 3 Pack | eBay (https://www.ebay.com/itm/801053024465)",
+        "12 Pcs Satin Silk Hair Scrunchies - Soft Elastic Hair Ties for Women & Girls | eBay (https://www.ebay.com/itm/267875246326)",
+        "Aitxpaotn No Crease No Bend Hair Clips for Styling, Creaseless Flat Makeup Hair | eBay (https://www.ebay.com/itm/257904174229)",
+        "Scunci Essentials All Hair All Day Hold Claw Hair Clips, Assorted Colors, 2-Pack | eBay (https://www.ebay.com/itm/395770531061)"
+      ],
+      "returned_result_count": 48,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "eBay",
+      "queries": [
+        {
+          "product_id": "P029",
+          "q": "site:ebay.com U shaped hair pins price"
+        },
+        {
+          "product_id": "P030",
+          "q": "site:ebay.com shower cap price"
+        },
+        {
+          "product_id": "P031",
+          "q": "site:ebay.com tomato plant clips price"
+        },
+        {
+          "product_id": "P032",
+          "q": "site:ebay.com plant wall clips price"
+        }
+      ],
+      "evidence": [
+        "JASVERLIN Women Blonde U Shaped Hair Pins, 150 Pcs Assorted Sizes | eBay (https://www.ebay.com/itm/377741707821)",
+        "Parcelona French Mystic Medium 3\" Cellulose Chignon U Shaped Hair Pins(Set of 3) | eBay (https://www.ebay.com/itm/326985290622)",
+        "U Shaped Hair Pins Silver 2.4 In Metal Alloy 100 Pcs Ball End Bun Bobby Pins | eBay (https://www.ebay.com/itm/801033832582)",
+        "Women U Shaped Hairpin French Style Hair Pin Hair Stick Hair Fork Stick Pins NEW | eBay (https://www.ebay.com/itm/278290670357)",
+        "U Shaped Hair Pins, 100PCS 2.4inch Bun Hair Pins for Women Kids Girls Hairdre... | eBay (https://www.ebay.com/itm/801047759518)",
+        "20 PCS U Shaped Hairpins Hair Clips Bobby Pins Hair Piece Accessories | eBay (https://www.ebay.com/itm/307342288136)",
+        "2.4\" U Shaped Hair Pins for Women, Bun Pins with Storage Box, Brown | eBay (https://www.ebay.com/itm/336938129455)",
+        "Premium Hair Pins, U Shaped Hair Stick Fork for Buns, Flyaways & Styling. 4 Pcs | eBay (https://www.ebay.com/itm/256155947528)",
+        "3Pcs Metal U-Shaped Twist Hair Pins for Thick Hair, 5.5 Inch | French Style Bun | eBay (https://www.ebay.com/itm/407432319014)",
+        "Women U Shaped Hairpin French Style Hair Pin Hair Stick Hair Fork Stick Pins NEW | eBay (https://www.ebay.com/itm/227535684530)"
+      ],
+      "returned_result_count": 48,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "eBay",
+      "queries": [
+        {
+          "product_id": "P033",
+          "q": "site:ebay.com garden plant ties price"
+        },
+        {
+          "product_id": "P034",
+          "q": "site:ebay.com plant labels price"
+        },
+        {
+          "product_id": "P035",
+          "q": "site:ebay.com plant support stakes price"
+        },
+        {
+          "product_id": "P036",
+          "q": "site:ebay.com small zipper bags price"
+        }
+      ],
+      "evidence": [
+        "Plant Support Stakes | eBay (https://www.ebay.com/itm/188967054073)",
+        "25+ Plant Support for sale | Updated Dec 2026 (https://www.ebay.com/shop/plant-support?_nkw=plant+support)",
+        "20 Count Natural Bamboo Poles Garden Plant Support Stakes,16 Inch long | eBay (https://www.ebay.com/itm/406412760229)",
+        "Biostretch Garden Plant Ties for Indoor & Outdoor Plants - Green (40M / 130 ft) | eBay (https://www.ebay.com/itm/298212331329?itmmeta=01KP5MQXY8EPKZRHRAKAATK45S&itmprp=enc%3AAQALAAAA4DKQclQvzFwZQpmMrsO4LupE5pRFJy%2FVBEm2oM75v5jMikjNNevvFcQtlunaNBOfXvwlulYlo%2F4ZJLoeF3TzwS%2F8UUwr6yHs2BstVI2OTZD85duBSkLkhvqjxIsYdqLz76uoEkOsaPxLqV1xm5t2d1z4JOukwV%2Bg",
+        "15 Pack Stackable Plant Support Stakes, Climbing Pole, Green | eBay (https://www.ebay.com/itm/820487906380)",
+        "VELCRO Brand Adjustable Plant Ties | 75 ft /2 in Green Garden Tape | Reusable for sale online | eBay (https://www.ebay.com/p/8051239310)",
+        "Plant Support Stakes 10 inch 16 inch to 24 inch Peony Trellis Cages for Garden | eBay (https://www.ebay.com/itm/138012436169)",
+        "Vocray Plant Support Stakes for Indoor Plants, 2-Pack Plant Trellis, Brown | ... | eBay (https://www.ebay.com/itm/840222634969)",
+        "Small Zip Clear Plastic 2x2\" 2x3\" Bags Reclosable 2Mil Lock Jewelry Baggies | eBay (https://www.ebay.com/itm/315122389347)",
+        "Garden Plant Support Stakes 8/11mm Plastic Coated Steel Tomato Cucumber Trellis | eBay (https://www.ebay.com/itm/801048857013)"
+      ],
+      "returned_result_count": 48,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "eBay",
+      "queries": [
+        {
+          "product_id": "P037",
+          "q": "site:ebay.com organza gift bags price"
+        },
+        {
+          "product_id": "P038",
+          "q": "site:ebay.com binder clips price"
+        },
+        {
+          "product_id": "P039",
+          "q": "site:ebay.com blank label stickers price"
+        },
+        {
+          "product_id": "P040",
+          "q": "site:ebay.com lanyard clips price"
+        }
+      ],
+      "evidence": [
+        "25+ Organza Bags for sale | Updated Dec 2026 (https://www.ebay.com/shop/organza-bags?_nkw=organza+bags)",
+        "Vibrant Multicolor Organza Gift Bags Multiple Sizes in Sets of 20, 50 or 100 | eBay (https://www.ebay.com/itm/375010264172)",
+        "25+ Binder Clips for sale | Updated Dec 2026 (https://www.ebay.com/shop/binder-clips?_nkw=binder+clips)",
+        "50PCS Sheer Organza Gift Bags, 3X4 inch usable size: 3 x 2.9 inches Elegant ... | eBay (https://www.ebay.com/itm/801037563259)",
+        "Akstore 50PCS Premium Sheer Organza Gift Bags, 3X4 inch (usable size: 3 x 2.9 in | eBay (https://www.ebay.com/itm/820493222652)",
+        "Ponmsva Organza Gift Bags Color Mixed Color Size 5x7 Inch Pack of 50 | eBay (https://www.ebay.com/itm/327512423683)",
+        "Organza Gift Bags 100 Pcs Large Navy/White Stars 6x8 Inches | eBay (https://www.ebay.com/itm/307342176466)",
+        "50 Pcs Organza Bags - 2.7x3.5 Inch Gift & Party Favor Bags | eBay (https://www.ebay.com/itm/138008016944)",
+        "Organza Gift Bags Jewelry Pouches Wedding Favour Party Candy Packing Wholesale | eBay (https://www.ebay.com/itm/304855792176)",
+        "10pcs Sky Blue Organza Gift Bags Jewelry Bags-3.5\" x 4.75\" inches | eBay (https://www.ebay.com/itm/193635591430)"
+      ],
+      "returned_result_count": 48,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "Amazon",
+      "queries": [
+        {
+          "product_id": "P001",
+          "q": "site:amazon.com sewing clips price"
+        },
+        {
+          "product_id": "P002",
+          "q": "site:amazon.com crochet stitch markers price"
+        },
+        {
+          "product_id": "P003",
+          "q": "site:amazon.com sewing measuring tape price"
+        },
+        {
+          "product_id": "P004",
+          "q": "site:amazon.com needle threader price"
+        }
+      ],
+      "evidence": [
+        "Blocked by robots.txt",
+        " (https://sellercentral.amazon.com/gp/help/external/GAK9UAJGQRN3Y87A?locale=fr-FR)",
+        "I Thought I Knew How: A Podcast about Knitting and Life Podcast | Listen on Amazon Music (https://music.amazon.com/podcasts/d6efbcb7-ff9c-4368-a4c5-2c8271594a01/i-thought-i-knew-how-a-podcast-about-knitting-and-life)",
+        "Episode 320: Venom, Inclinations & More | Down Cellar Studio Podcast Episode on Amazon Music (https://music.amazon.com/podcasts/ca1d67b5-fd7b-4a35-b263-00bb8c995698/episodes/6132df93-8516-488d-95e2-0ddffb2148f3/down-cellar-studio-podcast-episode-320-venom-inclinations-more)",
+        " (https://sellercentral.amazon.com/help/hub/reference/external/GFD6HLGAEZC9VBGJ?locale=enUS)",
+        "Sew and Tell // Melanie Collette | Hey, Sister! Episodio en Amazon Music (https://music.amazon.com/es-ar/podcasts/d3b5e211-8b66-4388-9ad9-e41527c84237/episodes/3d604874-e65f-4b28-ad0a-c4c35376a04c/hey-sister-sew-and-tell-melanie-collette)",
+        "Style Basics with Najee | Mo & Shay: Fits & Facts Podcast Episode on Amazon Music (https://music.amazon.com/podcasts/bd387185-f6bf-4dfb-8fd8-d8a06654a38f/episodes/f9242aa0-de14-4309-b970-09e6137778bd/mo-shay-fits-facts-podcast-style-basics-with-najee)",
+        "Sew and Tell // Melanie Collette | Hey, Sister! Episodio en Amazon Music (https://music.amazon.com/es-us/podcasts/d3b5e211-8b66-4388-9ad9-e41527c84237/episodes/3d604874-e65f-4b28-ad0a-c4c35376a04c/hey-sister-sew-and-tell-melanie-collette)"
+      ],
+      "returned_result_count": 8,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "Amazon",
+      "queries": [
+        {
+          "product_id": "P005",
+          "q": "site:amazon.com bobbin clips price"
+        },
+        {
+          "product_id": "P006",
+          "q": "site:amazon.com silicone cable ties price"
+        },
+        {
+          "product_id": "P007",
+          "q": "site:amazon.com reusable cable ties price"
+        },
+        {
+          "product_id": "P008",
+          "q": "site:amazon.com adhesive cable clips price"
+        }
+      ],
+      "evidence": [
+        "Blocked by robots.txt",
+        "MacVoices #25310: 2025 MacVoices Holiday Gift Guide #6 (1) | MacVoices Episode on Amazon Music (https://music.amazon.com/podcasts/b9d98b4d-0030-45a0-8cf9-38b34ce6ba5a/episodes/84ade6db-4d15-4b35-a9fd-f3fd0807f99c/macvoices-macvoices-25310-2025-macvoices-holiday-gift-guide-6-1)",
+        "Preparing for shearing | Alpaca Tribe Episode on Amazon Music (https://music.amazon.com/podcasts/7b1b303e-0c7f-4c64-b7a2-a819610d44e8/episodes/7ac03e67-69e7-4164-96ed-b3cffe8436d9/alpaca-tribe-preparing-for-shearing)",
+        "Episode 13: Organizing All Those Cords! | Organizing with Ease: Organizing Your Home, Decluttering and Simplifying Life with Sustainable Systems Episode on Amazon Music (https://music.amazon.com/podcasts/d5377927-640b-41fa-92a0-44848b6137c3/episodes/3d1abf4c-de2b-4200-ba19-4bfa4964b8aa/organizing-with-ease-organizing-your-home-decluttering-and-simp",
+        " (https://sellercentral-europe.amazon.com/help/hub/reference/external/GFD6HLGAEZC9VBGJ)",
+        " (https://sellercentral-europe.amazon.com/help/hub/reference/external/GGYND54PM5WB84UM?locale=zh-CN)",
+        "Australian cable ties | Australian cable ties Episode on Amazon Music (https://music.amazon.com/podcasts/2c1de0cc-d4f2-4c1b-acaa-0434d65edb76/episodes/bb37b325-9e4a-4eb7-aec8-27dcb8f7c0d2/australian-cable-ties-australian-cable-ties)",
+        "The Hidden Joy of Cable Management: A Stylist’s Secret to Calm | Style Room | Style Room: Fashion, beauty & personal style Episode on Amazon Music (https://music.amazon.com/podcasts/4ed5a1fc-49dd-49c9-bd31-e0c350de1a1b/episodes/90347181-6e93-492b-9f11-6f4b771d49b9/style-room-fashion-beauty-personal-style-the-hidden-joy-of-cable-management-a-stylist",
+        "Mount Your Echo Auto (2nd Generation) (https://digprjsurvey.amazon.com/csad/help/node/TZ6a2tLXNvx00vkCeP)",
+        "Women's Green Lingerie & Sleepwear | Shopbop (https://www.shopbop.cdn.amazon.com/clothing-lingerie/br/v%3D1/13269.htm?c=13266&f=colors-Green)"
+      ],
+      "returned_result_count": 18,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "Amazon",
+      "queries": [
+        {
+          "product_id": "P009",
+          "q": "site:amazon.com cable management sleeve price"
+        },
+        {
+          "product_id": "P010",
+          "q": "site:amazon.com cable labels price"
+        },
+        {
+          "product_id": "P011",
+          "q": "site:amazon.com felt furniture pads price"
+        },
+        {
+          "product_id": "P012",
+          "q": "site:amazon.com silicone chair leg covers price"
+        }
+      ],
+      "evidence": [
+        "Blocked by robots.txt",
+        "PJ Salvage Long Sleeve Cozy Chenille Cable Knit | Shopbop (https://www.shopbop.cdn.amazon.com/cozy-chenille-cable-knit-pj/vp/v%3D1/1515845544.htm?colorSin=2033226339&fm=pd_detail_2_btp_bv)",
+        "BARLY Clothing | Shopbop (https://www.shopbop.cdn.amazon.com/barly-clothing/br/v%3D1/80941.htm)",
+        "Women's Lingerie Accessories | Shopbop (https://www.shopbop.cdn.amazon.com/clothing-lingerie-accessories/br/v%3D1/13276.htm)",
+        " (https://sellercentral-europe.amazon.com/help/hub/reference/external/GFD6HLGAEZC9VBGJ)",
+        " (https://sellercentral.amazon.com/gp/help/external/GAK9UAJGQRN3Y87A?locale=fr-FR)",
+        "BARLY Tan Lingerie & Sleepwear | Shopbop (https://www.shopbop.cdn.amazon.com/barly-clothing-lingerie-sleepwear/br/v%3D1/80942.htm?f=colors-Tan)",
+        "PJ Salvage Long Sleeve Cozy Chenille Cable Knit | Shopbop (https://www.shopbop.cdn.amazon.com/cozy-chenille-cable-knit-pj/vp/v%3D1/1515845544.htm?breadcrumb=Shop+Women%27s%3EDesigner+Index%3EPJ+Salvage&colorSin=2033226339&fm=browse-page-web&folderID=24629&os=false)",
+        "How to Keep a Newly Renovated Home Safe and Clean | Veterans with Vacuums Podcast Episode on Amazon Music (https://music.amazon.com/podcasts/2fbfbdfa-4d80-49d1-a23e-1c427c5c43df/episodes/8429e630-c68d-410a-9a54-7440a29cc0bd/veterans-with-vacuums-podcast-how-to-keep-a-newly-renovated-home-safe-and-clean)",
+        " (https://sellercentral.amazon.com/help/hub/reference/external/GHFCQ3SCKXWDYZN2?initialSessionID=257-1086933-1677035&ld=ASXXSCTSEDirect&locale=en-US)"
+      ],
+      "returned_result_count": 11,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "Amazon",
+      "queries": [
+        {
+          "product_id": "P013",
+          "q": "site:amazon.com magnetic curtain tiebacks price"
+        },
+        {
+          "product_id": "P014",
+          "q": "site:amazon.com drawer dividers price"
+        },
+        {
+          "product_id": "P015",
+          "q": "site:amazon.com rubber door stopper price"
+        },
+        {
+          "product_id": "P016",
+          "q": "site:amazon.com dog bath brush dispenser price"
+        }
+      ],
+      "evidence": [
+        "Blocked by robots.txt",
+        "ADHD Life Now Podcast | Listen on Amazon Music (https://music.amazon.com/podcasts/32c4bf5f-5d8e-4841-915e-6481c5a05e0c/adhd-life-now)",
+        "Magnets For Our Attention: Declutter Your Home & Mind | Coffee With Carrie: Homeschool Podcast Episodio en Amazon Music (https://music.amazon.com/es-cl/podcasts/7ad5b4b1-1977-46a8-a573-7a2356f3d8a4/episodes/639d95e6-62ab-4b77-a0c0-34a2bf427283/coffee-with-carrie-homeschool-podcast-magnets-for-our-attention-declutter-your-home-mind)",
+        " (https://sellercentral.amazon.com/gp/help/external/GAK9UAJGQRN3Y87A?locale=fr-FR)",
+        "BEST Binder Dividers? | Dad Reviews with @LaneVids Episodio en Amazon Music (https://music.amazon.com/es-cl/podcasts/305e4b74-e8d0-471c-94dd-4d3afdf619d6/episodes/8ba215ac-6772-4ec1-bf63-4788f01a4fe3/dad-reviews-with-alanevids-best-binder-dividers)"
+      ],
+      "returned_result_count": 5,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "Amazon",
+      "queries": [
+        {
+          "product_id": "P017",
+          "q": "site:amazon.com pet flea comb price"
+        },
+        {
+          "product_id": "P018",
+          "q": "site:amazon.com stainless steel pet comb price"
+        },
+        {
+          "product_id": "P019",
+          "q": "site:amazon.com pet grooming glove price"
+        },
+        {
+          "product_id": "P020",
+          "q": "site:amazon.com pet waste bag dispenser price"
+        }
+      ],
+      "evidence": [
+        "Blocked by robots.txt",
+        "Kitsch Stainless Steel Gua Sha | Shopbop (https://www.shopbop.cdn.amazon.com/stainless-steel-gua-sha-kitsch/vp/v%3D1/1541624963.htm?breadcrumb=Shop+Women%27s%3EHome+%26+Gifts&colorSin=2096026204&fm=browse-page-web&folderID=74280&os=false)",
+        "Angela Brown's Top 10 Gloves for House Cleaners | Ask a House Cleaner Episode on Amazon Music (https://music.amazon.com/podcasts/b425a322-6c5a-4ed0-a29e-d46c893423d5/episodes/058b3ebf-7716-458e-8291-b23bfbb784ad/ask-a-house-cleaner-angela-brown%27s-top-10-gloves-for-house-cleaners)",
+        "Can Someone Review My Batch Upload File? (https://sellercentral.amazon.com/seller-forums/discussions/t/d1bdb08ed7b8d8ff4c7537b757fb6781)",
+        "Sigma Beauty Lash Applicator | Shopbop (https://www.shopbop.cdn.amazon.com/lash-applicator-sigma-beauty/vp/v%3D1/1570601297.htm?breadcrumb=Shop+Women%27s%3EBeauty%3ETools+%26+Brushes&colorSin=2096264599&fm=browse-page-web&folderID=70113&os=false)",
+        "Amazon Actively Giving Unfair Advantage to Competitors, Lawsuit Worthy? (https://sellercentral.amazon.com/seller-forums/discussions/t/d58435cbaecb3565e552d8d211cfea1f)",
+        "Sigma Beauty Lash Applicator | Shopbop (https://www.shopbop.cdn.amazon.com/lash-applicator-sigma-beauty/vp/v%3D1/1570601297.htm?breadcrumb=Shop+Women%27s%3ESale%3ENew+to+Sale&colorSin=2096264599&fm=browse-page-web&folderID=70293&os=false)",
+        " (https://sellercentral.amazon.com/help/hub/reference/external/GAK9UAJGQRN3Y87A?mons_sel_locale=en_US)",
+        "How to sell pet products on Amazon - Sell on Amazon (https://sell.amazon.com/blog/how-to-sell-pet-products-amazon?mons_sel_locale=en_US)",
+        "Working from home doesn’t mean skipping fitness or pet care—during the pandemic, these Amazon categories have been quietly selling well! (https://globalselling.amazon.com/en/category/details/page-20-04-21?mons_sel_locale=en_US)"
+      ],
+      "returned_result_count": 14,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "Amazon",
+      "queries": [
+        {
+          "product_id": "P021",
+          "q": "site:amazon.com drain hair catcher price"
+        },
+        {
+          "product_id": "P022",
+          "q": "site:amazon.com disposable drain hair catcher price"
+        },
+        {
+          "product_id": "P023",
+          "q": "site:amazon.com grout cleaning brush price"
+        },
+        {
+          "product_id": "P024",
+          "q": "site:amazon.com toothbrush travel cover price"
+        }
+      ],
+      "evidence": [
+        "Blocked by robots.txt",
+        "Angela Brown's Top 10 Scrub Brushes | Ask a House Cleaner Episodio en Amazon Music (https://music.amazon.com/es-co/podcasts/b425a322-6c5a-4ed0-a29e-d46c893423d5/episodes/8bec401f-2332-4409-b3ca-5e1b799093ad/ask-a-house-cleaner-angela-brown%27s-top-10-scrub-brushes)",
+        "Household Cleaning Tools | Bristol Farms (https://wfm.amazon.com/alm/category/bristol-farms/Household-Cleaning-Tools?almBrandId=YnJpc3RvbCBmYXJtcw&node=15342831)",
+        "Nobody's Elbow Was Built to Spin 400 Times a Minute | Tidbits Episode on Amazon Music (https://music.amazon.com/podcasts/fcb3b320-90da-444c-981f-a7814979d3e5/episodes/c14c2346-cd1b-485c-b7ec-3f1fb8616de6/tidbits-nobody%27s-elbow-was-built-to-spin-400-times-a-minute)",
+        "Best Eco-Friendly Drain Hair Catchers ?-Dad Reviews with @LaneVids (https://music.amazon.com/podcasts/305e4b74-e8d0-471c-94dd-4d3afdf619d6/episodes/fc9ffe1d-2074-4e00-8873-76a5a72714f2/dad-reviews-with-alanevids-best-eco-friendly-drain-hair-catchers)",
+        "AHA Cycling #001: Your Cycling Questions Answered! | Actually Honest Advice Episode on Amazon Music (https://music.amazon.com/podcasts/bcf64407-7dd1-49cf-b391-171ada5e988c/episodes/b07345b2-fe32-46bc-8372-7f05842c15de/actually-honest-advice-aha-cycling-001-your-cycling-questions-answered)",
+        "959. Brushing Your Teeth With a Toothbrush That Was Not in a Toothbrush Protector | Risky or Not? Episodio en Amazon Music (https://music.amazon.com/es-co/podcasts/f0fd10d5-fcf5-4034-bee1-79f3b586195f/episodes/3aee7fe7-7326-4835-bfb5-f17fb96ae453/risky-or-not-959-brushing-your-teeth-with-a-toothbrush-that-was-not-in-a-toothbrush-protector)",
+        "AHA Cycling #001: Your Cycling Questions Answered! | Actually Honest Advice Episodio en Amazon Music (https://music.amazon.com/es-cl/podcasts/bcf64407-7dd1-49cf-b391-171ada5e988c/episodes/b07345b2-fe32-46bc-8372-7f05842c15de/actually-honest-advice-aha-cycling-001-your-cycling-questions-answered)",
+        " (https://sellercentral.amazon.com/help/hub/reference/external/GAK9UAJGQRN3Y87A?mons_sel_locale=en_US)",
+        "COMING CLEAN: The Dirty Truth About Deep Cleaning | Trust Issues with Dale Cardwell Episode on Amazon Music (https://music.amazon.com/podcasts/cc6f7aa0-5ce6-4ee0-81ba-d27c02795ccb/episodes/92ae70c9-48d8-455a-81ca-7df6264bb83d/trust-issues-with-dale-cardwell-coming-clean-the-dirty-truth-about-deep-cleaning)"
+      ],
+      "returned_result_count": 11,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "Amazon",
+      "queries": [
+        {
+          "product_id": "P025",
+          "q": "site:amazon.com soap saver bag price"
+        },
+        {
+          "product_id": "P026",
+          "q": "site:amazon.com satin scrunchies price"
+        },
+        {
+          "product_id": "P027",
+          "q": "site:amazon.com hair claw clips price"
+        },
+        {
+          "product_id": "P028",
+          "q": "site:amazon.com no crease hair clips price"
+        }
+      ],
+      "evidence": [
+        "Blocked by robots.txt",
+        "Slip Slip Pure Silk Skinny Scrunchies 6 Pack | Shopbop (https://www.shopbop.cdn.amazon.com/slip-pure-silk-skinny-scrunchies/vp/v%3D1/1542144714.htm?colorSin=2028856460&fm=pd_browse_1_bstslr_1)",
+        "Slip Skinny Silk Scrunchies Set of 4 | Shopbop (https://www.shopbop.cdn.amazon.com/skinny-scrunchies-set-slip/vp/v%3D1/1591517374.htm?colorSin=2014334948&fm=pd_detail_1_v2v_pt2_day0)",
+        "Kitsch Cherry Print Creaseless Clips 4pc Set | Shopbop (https://www.shopbop.cdn.amazon.com/creaseless-clips-4pc-set-cherry/vp/v%3D1/1552096858.htm?breadcrumb=Shop+Women%27s%3EDesigner+Index%3EKitsch&colorSin=2011597822&fm=browse-page-web&folderID=70035&os=false)",
+        "Women's Hair Clips & Barrettes | Shopbop (https://www.shopbop.cdn.amazon.com/accessories-hair-clips-barrettes/br/v%3D1/61470.htm?c=61470)",
+        "Sale Women's Hair Clips & Barrettes | Shopbop (https://www.shopbop.cdn.amazon.com/sale-accessories-hair-clips-barrettes/br/v%3D1/61480.htm?c=61481)",
+        "Slip Slip Pure Silk Skinny Scrunchies 6 Pack | Shopbop (https://www.shopbop.cdn.amazon.com/slip-pure-silk-skinny-scrunchies/vp/v%3D1/1542144714.htm?colorSin=2028856460&fm=pd_browse_1_bstslr_11)",
+        "Women's Hair Ties & Scrunchies | Shopbop (https://www.shopbop.cdn.amazon.com/accessories-hair-ties-scrunchies/br/v%3D1/61471.htm?c=13575)",
+        "Slip Slip Pure Silk Skinny Scrunchies 6 Pack | Shopbop (https://www.shopbop.cdn.amazon.com/slip-pure-silk-skinny-scrunchies/vp/v%3D1/1542144714.htm?breadcrumb=Shop+Women%27s%3ECyber+Monday+Sale%3ECaroline%27s+Closet&colorSin=2028856460&fm=browse-page-web&folderID=63978&os=false)",
+        "Slip Slip Pure Silk Skinny Scrunchies 6 Pack | Shopbop (https://www.shopbop.cdn.amazon.com/slip-pure-silk-skinny-scrunchies/vp/v%3D1/1542144714.htm?breadcrumb=Shop+Women%27s%3EPreview+Black+Friday+Sale&colorSin=2028856460&fm=browse-page-web&folderID=63977&os=false)"
+      ],
+      "returned_result_count": 29,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "Amazon",
+      "queries": [
+        {
+          "product_id": "P029",
+          "q": "site:amazon.com U shaped hair pins price"
+        },
+        {
+          "product_id": "P030",
+          "q": "site:amazon.com shower cap price"
+        },
+        {
+          "product_id": "P031",
+          "q": "site:amazon.com tomato plant clips price"
+        },
+        {
+          "product_id": "P032",
+          "q": "site:amazon.com plant wall clips price"
+        }
+      ],
+      "evidence": [
+        "Blocked by robots.txt",
+        "Kitsch Luxe Shower Cap | Shopbop (https://www.shopbop.cdn.amazon.com/luxe-shower-cap-kitsch/vp/v%3D1/1552929420.htm?breadcrumb=Shop+Women%27s%3EDesigner+Index%3EKitsch%3EBeauty&colorSin=2083452167&fm=browse-page-web&folderID=70085&os=false)",
+        "Kitsch Luxe Shower Cap | Shopbop (https://www.shopbop.cdn.amazon.com/luxe-shower-cap-kitsch/vp/v%3D1/1552929420.htm?breadcrumb=Shop+Women%27s%3EHome+%26+Gifts%3EGifts&colorSin=2083452167&fm=browse-page-web&folderID=74285&os=false)",
+        "Kitsch Luxe Shower Cap | Shopbop (https://www.shopbop.cdn.amazon.com/luxe-shower-cap-kitsch/vp/v%3D1/1552929420.htm?breadcrumb=Shop+Women%27s%3ECyber+Monday+Sale%3EHome+%26+Gifts%3EGifts%3EGifts+for+Home&colorSin=2083452167&fm=browse-page-web&folderID=74577&os=false)",
+        "Kitsch Luxe Shower Cap | Shopbop (https://www.shopbop.cdn.amazon.com/luxe-shower-cap-kitsch/vp/v%3D1/1552929420.htm?breadcrumb=Shop+Women%27s%3EHome+%26+Gifts%3EGifts&colorSin=2083452167&fm=browse-page-web&folderID=74282&os=false)",
+        "Kitsch Satin-Lined Flexi Shower Cap | Shopbop (https://www.shopbop.cdn.amazon.com/satin-lined-flexi-shower-cap/vp/v%3D1/1597428950.htm?breadcrumb=&colorSin=2037203881&fm=pd_detail_1_v2v_pt2_day0&os=false)",
+        "Kitsch Luxe Shower Cap | Shopbop (https://www.shopbop.cdn.amazon.com/luxe-shower-cap-kitsch/vp/v%3D1/1552929420.htm?colorSin=2083452167&fm=pd_detail_1_v2v_pt2_day0)",
+        "Kitsch Luxe Shower Cap | Shopbop (https://www.shopbop.cdn.amazon.com/luxe-shower-cap-kitsch/vp/v%3D1/1552929420.htm?breadcrumb=Shop+Women%27s%3ECyber+Monday+Sale%3EBeauty%3EHaircare&colorSin=2083452167&fm=browse-page-web&folderID=69666&os=false)",
+        "Kitsch Luxe Shower Cap | Shopbop (https://www.shopbop.cdn.amazon.com/luxe-shower-cap-kitsch/vp/v%3D1/1552929420.htm?breadcrumb=Shop+Women%27s%3EBlack+Friday+Sale%3EHome+%26+Gifts%3EGifts&colorSin=2083452167&fm=browse-page-web&folderID=74571&os=false)",
+        "Kitsch Satin-Lined Flexi Shower Cap | Shopbop (https://www.shopbop.cdn.amazon.com/satin-lined-flexi-shower-cap/vp/v%3D1/1597428950.htm?breadcrumb=Shop+Women%27s%3EBlack+Friday+Sale%3EBeauty&colorSin=2037203881&fm=browse-page-web&folderID=69663&os=false)"
+      ],
+      "returned_result_count": 16,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "Amazon",
+      "queries": [
+        {
+          "product_id": "P033",
+          "q": "site:amazon.com garden plant ties price"
+        },
+        {
+          "product_id": "P034",
+          "q": "site:amazon.com plant labels price"
+        },
+        {
+          "product_id": "P035",
+          "q": "site:amazon.com plant support stakes price"
+        },
+        {
+          "product_id": "P036",
+          "q": "site:amazon.com small zipper bags price"
+        }
+      ],
+      "evidence": [
+        "Blocked by robots.txt",
+        "Marge Sherwood Zipper Small Shoulder Bag | Shopbop (https://www.shopbop.cdn.amazon.com/zipper-small-marge-sherwood/vp/v%3D1/1522028382.htm?breadcrumb=Shop+Women%27s%3ESale%3ENew+to+Sale&colorSin=2074565227&fm=browse-page-web&folderID=15355&os=false)",
+        "Marge Sherwood Zipper Small Shoulder Bag | Shopbop (https://www.shopbop.cdn.amazon.com/zipper-small-marge-sherwood/vp/v%3D1/1522028382.htm?breadcrumb=Shop+Women%27s%3ESale&colorSin=2074565227&fm=browse-page-web&folderID=13594&os=false)",
+        "Beauty Bags | Shopbop (https://www.shopbop.cdn.amazon.com/beauty-tools-brushes-beauty-bags/br/v%3D1/75851.htm?c=70113)",
+        "Beauty Bags | Shopbop (https://www.shopbop.cdn.amazon.com/beauty-tools-brushes-beauty-bags/br/v%3D1/75851.htm?c=70114)",
+        "Cuyana Bags | Shopbop (https://www.shopbop.cdn.amazon.com/cuyana-bags/br/v%3D1/80966.htm?c=80965)",
+        "Sale Women's Blue Shoulder Bags | Shopbop (https://www.shopbop.cdn.amazon.com/sale-bags-shoulder/br/v%3D1/15370.htm?c=36776&f=colors-Blue)",
+        "Sale Women's Blue Shoulder Bags | Shopbop (https://www.shopbop.cdn.amazon.com/sale-bags-shoulder/br/v%3D1/15370.htm?c=15379&f=colors-Blue)",
+        "Tan Beauty Bags | Shopbop (https://www.shopbop.cdn.amazon.com/beauty-tools-brushes-beauty-bags/br/v%3D1/75851.htm?c=70115&f=colors-Tan)",
+        "Tan Beauty Bags | Shopbop (https://www.shopbop.cdn.amazon.com/beauty-tools-brushes-beauty-bags/br/v%3D1/75851.htm?c=70113&f=colors-Tan)"
+      ],
+      "returned_result_count": 15,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "Amazon",
+      "queries": [
+        {
+          "product_id": "P037",
+          "q": "site:amazon.com organza gift bags price"
+        },
+        {
+          "product_id": "P038",
+          "q": "site:amazon.com binder clips price"
+        },
+        {
+          "product_id": "P039",
+          "q": "site:amazon.com blank label stickers price"
+        },
+        {
+          "product_id": "P040",
+          "q": "site:amazon.com lanyard clips price"
+        }
+      ],
+      "evidence": [
+        "Blocked by robots.txt",
+        "Men's Wallets & Money Clips | Shopbop (https://www.shopbop.cdn.amazon.com/men-accessories-wallets-money-clips/br/v%3D1/19231.htm?c=19226)",
+        "Men's Wallets & Money Clips | Shopbop (https://www.shopbop.cdn.amazon.com/men-accessories-wallets-money-clips/br/v%3D1/19231.htm?c=67877)",
+        "Men's Wallets & Money Clips | Shopbop (https://www.shopbop.cdn.amazon.com/men-accessories-wallets-money-clips/br/v%3D1/19231.htm?c=19222)",
+        " (https://sellercentral.amazon.com/gp/help/external/200426310?locale=en-US-0)",
+        "Men's Wallets & Money Clips | Shopbop (https://www.shopbop.cdn.amazon.com/men-accessories-wallets-money-clips/br/v%3D1/19231.htm?c=19231)",
+        "Men's Wallets & Money Clips | Shopbop (https://www.shopbop.cdn.amazon.com/men-accessories-wallets-money-clips/br/v%3D1/19231.htm)",
+        "Men's Brown Wallets & Money Clips | Shopbop (https://www.shopbop.cdn.amazon.com/men-accessories-wallets-money-clips/br/v%3D1/19231.htm?c=19226&f=colors-Brown)",
+        "Adidas x Wales Bonner Lanyard Card Case | Shopbop (https://www.shopbop.cdn.amazon.com/lanyard-card-case-adidas-x/vp/v%3D1/1545206343.htm?breadcrumb=Shop+Women%27s%3EBags%3ETrend%3A+Wild+Prints&colorSin=2059457655&fm=browse-page-web&folderID=13514&os=false)",
+        "Men's Brown Wallets & Money Clips | Shopbop (https://www.shopbop.cdn.amazon.com/men-accessories-wallets-money-clips/br/v%3D1/19231.htm?c=19229&f=colors-Brown)"
+      ],
+      "returned_result_count": 15,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "Temu",
+      "queries": [
+        {
+          "product_id": "P001",
+          "q": "site:temu.com sewing clips price"
+        },
+        {
+          "product_id": "P002",
+          "q": "site:temu.com crochet stitch markers price"
+        },
+        {
+          "product_id": "P003",
+          "q": "site:temu.com sewing measuring tape price"
+        },
+        {
+          "product_id": "P004",
+          "q": "site:temu.com needle threader price"
+        }
+      ],
+      "evidence": [
+        "sewing measure tape sold on Temu United States (https://www.temu.com/sewing-measure-tape-5030214373456-s.html)",
+        "1  measuring tape 60 inch flexible canvas sewing ruler - Temu (https://www.temu.com/1-measuring-tape-60-inch-flexible-canvas-sewing-ruler--soft-scale-body-measurement-tool-purple-and-yellow-g-601101452375890.html)",
+        "1 pack sewing needle threader tool easy threading hand - Temu (https://www.temu.com/1-pack-sewing-needle-threader-tool-easy-threading-for-hand-machine-sewing-for-elastic-ribbon-drawstring-durable-portable-home-sewing-additions-g-606673942992793.html)",
+        "1pc crochet stitch marker chain numbers 0 8 locking charm - Temu (https://www.temu.com/1pc-crochet-stitch-marker-chain-with-numbers-0-8-locking-charm-for-knitting-sewing-accessories-g-601099565822525.html)",
+        "2pcs 6pcs stainless steel needle threader insert type - Temu (https://www.temu.com/2-6pcs-stainless-steel-needle-threader-insertion-embroidery-needle-threader-diy-cross-stitch-accessories-g-601100082726814.html)",
+        "resin knitting   markers lobster clasp - Temu (https://www.temu.com/-resin-knitting-stitch-markers-lobster-clasp-crochet-stitch-marker-charms-handmade-craft-additions-for-knitting-crochet-projects-g-607526057826082.html)",
+        "3pcs 3pcs body measuring tape suitable sewing tailoring - Temu (https://www.temu.com/3pcs-3pcs-body-measuring-tape-suitable-for-sewing-tailoring-crafting-dual-sided-metric-ruler-with-locking-scale-flexible-straight-tape-measure-for-tailors-use-waist-hips-body--tool-cm-inch-g-605597382603721.html)",
+        "sewing clips 145pcs sewing clips fabric fabric clips sewing - Temu (https://www.temu.com/sewing-clips-145pcs-sewing-clips-for-fabric-fabric-clips-for-sewing-and-quilting-quilting-clips-for-binding-sewing-accessories-and-supplies-9-colors-g-605514620600975.html)",
+        "1 5 meter colorful tape measure buttons mini sewing - Temu (https://www.temu.com/1-5-meter-colorful-tape-measure-with-buttons-mini-sewing-measuring-tape-for-clothing-and-body-measurements-g-601099824584247.html)",
+        "6pcs enamel crochet   markers clasps charms   - Temu (https://www.temu.com/6pcs-stitch-marker-green-yarn-ball-pendant-crochet-stitch-markers-charms-stitch-marker-gift-for-knitting-enthusiasts-weaving-sewing-additions-quilting-tool-g-606449447066368.html)"
+      ],
+      "returned_result_count": 48,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "Temu",
+      "queries": [
+        {
+          "product_id": "P005",
+          "q": "site:temu.com bobbin clips price"
+        },
+        {
+          "product_id": "P006",
+          "q": "site:temu.com silicone cable ties price"
+        },
+        {
+          "product_id": "P007",
+          "q": "site:temu.com reusable cable ties price"
+        },
+        {
+          "product_id": "P008",
+          "q": "site:temu.com adhesive cable clips price"
+        }
+      ],
+      "evidence": [
+        "reusable cable ties sold on Temu United States (https://www.temu.com/reusable-cable-ties-5030009584810-s.html)",
+        "30 60pcs 6 inch reusable cable ties adjustable wire straps - Temu (https://www.temu.com/30-60pcs-6-inch-reusable-cable-ties-adjustable-wire-straps-cable-organizers-wire-wrappers-and-hook-and-loop-cable-management--management-adjustable-cable-ties-durable-cable-ties-cable-organizer-holder-g-601102382649429.html)",
+        "50pcs reusable cable ties 6 inch adjustable cord straps wire - Temu (https://www.temu.com/50pcs-reusable-cable-ties-6-inch-adjustable-cord-straps-for-wire-management-organizing-premium-microfiber-cloth-hook-loop-ties-in-black-g-607513038683987.html)",
+        "24pcs black nylon reusable cable ties adjustable wire - Temu (https://www.temu.com/24pcs-black-nylon-reusable-cable-ties-adjustable-wire-organizer-straps-reusable-cord-management-bands-for-earphone-charging-data-cables-desktop-wire-storage-g-606482531723375.html)",
+        "2 rolls reusable cable ties 22 96ft hook loop   - Temu (https://www.temu.com/2-rolls-reusable-cable-ties-22-96ft-hook-and-loop--straps-cut-to-length-wire-management--hook-and-loop-tape-roll-nylon-cuttable-cable-straps-for-home-office-diy-fastening-g-606623208711321.html)",
+        "31pcs reusable silicone cable ties random color adjustable - Temu (https://www.temu.com/31pcs-reusable-silicone-cable-ties-random-color-adjustable-flexible--wire-management-straps-multi-purpose-reusable-cable-wraps-for-charging-cables-earphones-computer-laptop-home-office-wire-storage-g-607687353981768.html)",
+        "1 roll reusable fastening tape cable ties multi purpose cord - Temu (https://www.temu.com/1-roll-reusable-fastening-tape-cable-ties-multi-purpose--computer-and-tv-wire-storage-data-cable-management-tie-desk-storage-organization-g-601099526829333.html)",
+        "reusable self   cable ties   handle multi - Temu (https://www.temu.com/reusable-self--cable-ties-with--handle-multi-color-nylon-suitable-for-home-office-management-wire-organizing-earthing-temporary-hold-reusable-straps-for-electronics-g-606543735035642.html)",
+        "reusable silicone cable ties random colors self locking - Temu (https://www.temu.com/reusable-silicone-cable-ties-random-colors-self-locking-durable-suitable-for-organizing-charging-cables-earphones-power-cords-desktop--office-multi-purpose-wire-management-straps-g-607365399174432.html)",
+        "32 pack reusable cable ties strong self   cord straps - Temu (https://www.temu.com/32-pack-reusable-cable-ties-strong-self--cord-straps-for-computer-and-desk-wire-management-durable-fastener-g-607563605206056.html)"
+      ],
+      "returned_result_count": 46,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "Temu",
+      "queries": [
+        {
+          "product_id": "P009",
+          "q": "site:temu.com cable management sleeve price"
+        },
+        {
+          "product_id": "P010",
+          "q": "site:temu.com cable labels price"
+        },
+        {
+          "product_id": "P011",
+          "q": "site:temu.com felt furniture pads price"
+        },
+        {
+          "product_id": "P012",
+          "q": "site:temu.com silicone chair leg covers price"
+        }
+      ],
+      "evidence": [
+        "22pcs silicone furniture leg covers chair leg protectors non - Temu (https://www.temu.com/22pcs-silicone-furniture-leg-covers-chair-leg-protectors-and-non-slip-chair-leg-pads-g-607590582996513.html)",
+        "8pcs set   silicone chair leg covers non slip - Temu (https://www.temu.com/8pcs-set-of--silicone-chair-leg-covers-non-slip-chair-leg-sleeves-scratch-resistant-silicone-protectors-g-607378552545195.html)",
+        "cable labels sold on Temu United States (https://www.temu.com/cable-labels-5020096610654-s.html)",
+        "22pcs silicone chair leg covers thickened anti slip silent - Temu (https://www.temu.com/22pcs-silicone-chair-leg-covers-thickened-anti-slip-and-silent--pads-scratch-resistant-floor--leg-covers-wear-resistant-and-noise-reducing-suitable-for-wooden-floors-and-tiles-g-606564874300195.html)",
+        "96pcs felt furniture pads 3 4inch 1 9cm round felt floor - Temu (https://www.temu.com/96pcs-felt-furniture-pads-3-4inch-1-9cm-round-felt-floor-protectors-for-hardwood-floors-non-slip-chair-leg-pads-scratch-resistant-furniture-feet-covers-durable-felt-material-for-home-office-use-furniture-floor-protectors-g-601103198929241.html)",
+        "65 pack silicone chair leg caps furniture leg protectors - Temu (https://www.temu.com/65-pack-silicone-chair-leg-caps-furniture-leg-protectors-and-anti-scratch-floor-pads-non-slip-covers-for-hardwood-floors-tables-chairs-and-sofas-g-607160415139287.html)",
+        "20pcs set premium transparent silicone chair leg covers non - Temu (https://www.temu.com/20pcs-set-of-premium-transparent-silicone-chair-leg-covers-non-slip-chair-leg-covers-scratch-resistant-silicone-protective-covers-g-606704242684956.html)",
+        "11pcs silicone furniture leg pads set chair leg protectors - Temu (https://www.temu.com/11pcs-silicone-furniture-leg-pads-set-chair-leg-protectors-non-slip-chair-leg-cushion-covers-g-607431937621424.html)",
+        "felt furniture pads 96pcs 3 8 2 2cm felt pads floor - Temu (https://www.temu.com/96pcs-felt-furniture-pads-7-8-inch-2-2cm-round-felt-floor-protectors-for-hardwood-floors-non-slip-chair-leg-pads-scratch-resistant-furniture-feet-covers-durable-felt-material-for-home-office-use-furniture-floor-protectors-office-furniture-accessories-----sturdy-constru",
+        "110pcs self   felt furniture pads storage box - Temu (https://www.temu.com/-110pcs-self--felt-furniture-pads-with-storage-box-anti-scratch-hardwood-floor-protectors-for-chair-legs--feet--10pcs-8-x6-felt-sheets-g-601099725820007.html)"
+      ],
+      "returned_result_count": 48,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "Temu",
+      "queries": [
+        {
+          "product_id": "P013",
+          "q": "site:temu.com magnetic curtain tiebacks price"
+        },
+        {
+          "product_id": "P014",
+          "q": "site:temu.com drawer dividers price"
+        },
+        {
+          "product_id": "P015",
+          "q": "site:temu.com rubber door stopper price"
+        },
+        {
+          "product_id": "P016",
+          "q": "site:temu.com dog bath brush dispenser price"
+        }
+      ],
+      "evidence": [
+        "3pcs magnetic curtain tiebacks double rope holdbacks - Temu (https://www.temu.com/3pcs-magnetic-curtain-tiebacks-double-rope-holdbacks-with-cylindrical-magnetic-ends-no-drill-curtain-ties-5--room-bedroom-study-hotel-decor-g-607210545475006.html)",
+        "magnetic curtain tiebacks sold on Temu United States (https://www.temu.com/magnetic-curtain-tiebacks-5030068873696-s.html)",
+        "magnetic curtain tiebacks 4 pairs high density polyester - Temu (https://www.temu.com/magnetic-curtain-tiebacks-4-pairs-high-density-polyester-fabric-window-curtain-holdbacks-with-strong-magnet-closure-for-living-room-and-bedroom-decor-dark-gray-g-607343488118917.html)",
+        "30pcs magnetic curtain clips tiebacks   - Temu (https://www.temu.com/30pcs-magnetic-curtain-clips-and-tiebacks---closure-clips-14-pairs-and-2pcs-black-magnetic-rope-tiebacks-no-drill-drapery-additions-to-reduce-light--for-bedroom-living-room-and-home-theater-g-606915132285654.html)",
+        "magnetic curtain tiebacks high density polyester fabric - Temu (https://www.temu.com/magnetic-curtain-tiebacks-high-density-polyester-fabric-window-curtain-holdbacks-with-strong-magnet-closure-for-living-room-and-bedroom-decor-4-pairs-g-607506696902826.html)",
+        "12 adjustable drawer dividers expandable storage containers - Temu (https://www.temu.com/12-adjustable-drawer-dividers-expandable-storage-containers-ideal-for-organizing-home-office-and--with-foldable-and-adjustable-dimensions-g-607447540407724.html)",
+        "10pcs white plastic drawer dividers   cross - Temu (https://www.temu.com/10pcs-white-plastic-drawer-dividers--cross-connectors-for-organizing-and-separating-drawers-4-styles-t-x-l-z-for--boxes-and-home-storage-solutions--connectors--durable-plastic-desk-drawer-organizer-for-home-storage-g-601100036411335.html)",
+        "silicone pet bath brush shampoo dispenser soft massage - Temu (https://www.temu.com/silicone-pet-bath-brush-with-shampoo-dispenser-soft-massage-shower-brush-for-dogs-and-cats-gentle-wet-and-dry-grooming-brush-for-short-long-hair-pets-blue-silicone-wet-dry-g-610037741242796.html)",
+        "4pcs magnetic curtain tiebacks double rope curtain holdbacks - Temu (https://www.temu.com/4pcs-magnetic-curtain-tiebacks-double-rope-curtain-holdbacks-with-cylindrical-magnetic-clasps-5--room-bedroom-office-hotel-apartment-decor-g-607107466259470.html)",
+        "2pcs 1pc strap 1pc picture hanging hook magnetic curtain - Temu (https://www.temu.com/2pcs-1pc-strap-and-1pc-picture-hanging-hook-magnetic-curtain-tiebacks-punch-free-curtain-holder-decorative-rope-pearl-ball-window-holdbacks-with-magnets-for-bath-curtains-classic-and-fashion-bathroom-additions-g-606619651917758.html)"
+      ],
+      "returned_result_count": 48,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "Temu",
+      "queries": [
+        {
+          "product_id": "P017",
+          "q": "site:temu.com pet flea comb price"
+        },
+        {
+          "product_id": "P018",
+          "q": "site:temu.com stainless steel pet comb price"
+        },
+        {
+          "product_id": "P019",
+          "q": "site:temu.com pet grooming glove price"
+        },
+        {
+          "product_id": "P020",
+          "q": "site:temu.com pet waste bag dispenser price"
+        }
+      ],
+      "evidence": [
+        "2pcs pet flea comb set fine tooth stainless steel grooming - Temu (https://www.temu.com/2pcs-pet-flea-comb-set-fine-tooth-stainless-steel-grooming-combs-for-dogs-and-cats-lice-dirt-dandruff-and-loose-hair-removal-tool-g-606931674591534.html)",
+        "2pcs pet grooming gloves deshedding massaging grooming - Temu (https://www.temu.com/2pcs-pet-grooming-gloves-deshedding-and-massage-grooming-mitts-for-dogs-and-cats-floating-hair-removal-tool-cat-cleaning-and-grooming-glove-pet-grooming-massage-and-deshedding-brush-handheld-deshedder--material--grooming-g-601103894790368.html)",
+        "2 pack pet flea comb fine stainless steel teeth ergonomic - Temu (https://www.temu.com/2-pack-pet-flea-comb--stainless-steel-teeth-ergonomic-grip-grooming-tool-for-removing-fleas-lice-dandruff-and-loose-hair-from-dogs-cats-and-rabbits-g-607491362493905.html)",
+        "5pcs pet flea comb deshedding comb fine toothed pins dogs - Temu (https://www.temu.com/5pcs-pet-flea-comb-deshedding-comb--toothed-pins-for-dogs-and-cats-grooming-and-cleaning-pet-comb-g-607217088612196.html)",
+        "2pcs stainless steel pet detangling comb pet deshedding comb - Temu (https://www.temu.com/2pcs-stainless-steel-pet-detangling-comb-pet-deshedding-comb-for-cats-and-dogs-stainless-steel-pet-grooming-brush-high--deshedding-brush--removes-mats-and--durable-pet-cleaning-tool-for-pet-grooming-g-607341575543021.html)",
+        "5 pack pet flea comb set dogs cats stainless steel fine - Temu (https://www.temu.com/5-pack-pet-flea-comb-set-for-dogs-and-cats-stainless-steel-fine-tooth-grooming-combs-for-fleas-lice-dander-tear-stains-and--hair-care-g-606302948451050.html)",
+        "1pc pet grooming glove   brush dogs cats - Temu (https://www.temu.com/1pc-pet-grooming-glove-quick-mess-fur-removal-glove-with--five-finger-grip-non-slip-blue-silicone-gloves-for-dogs-cats-gentle-hair-brush-for-long-short-coats-easy-to-clean-mess-free-ideal-for-home-or-professional-grooming-dog-brush-for-shedding-and-grooming-cat-fur-cleaner-fivefi",
+        "3pcs stainless steel fine tooth comb dogs cats pet grooming - Temu (https://www.temu.com/3pcs-stainless-steel-fine-tooth-comb-for-dogs-cats-pet-grooming-tool-for-removing-loose-hair-dander-and-dirt-effective-shedding-control-comb-g-606174250426862.html)",
+        "2pcs stainless steel pet grooming comb set double sided - Temu (https://www.temu.com/2pcs-stainless-steel-pet-grooming-comb-set-double-sided--rake-with-silicone-cleaning-brush-for-dogs-and-cats--dematting-brush--removes--mats-and-loose-fur-made-of-durable-premium-stainless-steel-g-607224839667901.html)",
+        "pet flea comb fine teeth flea lice removal grooming comb - Temu (https://www.temu.com/pet-flea-comb--teeth-flea-and-lice-removal-grooming-comb-for-cats-and-dogs-dense-tooth-pet-hair-cleaning-brush-grooming-and-deshedding-tool-g-606418711236444.html)"
+      ],
+      "returned_result_count": 46,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "Temu",
+      "queries": [
+        {
+          "product_id": "P021",
+          "q": "site:temu.com drain hair catcher price"
+        },
+        {
+          "product_id": "P022",
+          "q": "site:temu.com disposable drain hair catcher price"
+        },
+        {
+          "product_id": "P023",
+          "q": "site:temu.com grout cleaning brush price"
+        },
+        {
+          "product_id": "P024",
+          "q": "site:temu.com toothbrush travel cover price"
+        }
+      ],
+      "evidence": [
+        "36pcs disposable shower drain hair catcher fine mesh drain - Temu (https://www.temu.com/36pcs-disposable-shower-drain-hair-catcher-fine-mesh-drain-strainer-with-strong--hair-trap-for-bathtub-sink-no-clog-drain--repair-patch-for-window-screen-g-605980758774251.html)",
+        "47pcs self   disposable drain hair catcher stays - Temu (https://www.temu.com/47pcs-self--disposable-drain-hair-catcher-stays--in-place-without-falling-off--traps-hair--prevents-clogs-and-insects-suitable-for--drains-in-bathrooms-kitchens-and-toilets-simple-installation-g-607454653962307.html)",
+        "3pcs per pack stainless steel drain strainer hair catcher - Temu (https://www.temu.com/3pcs-per-pack-stainless-steel-drain-strainer-hair-catcher-for-bathroom-sink-shower-anti-clog-drain-cover-g-605853201616352.html)",
+        "1pc drain hair catcher hook household pipe cleaning tool - Temu (https://www.temu.com/1pc-drain-hair-catcher-hook-household-pipe-cleaning-tool-bathroom-floor-drain-and-sink-hair-grabber-and-unclogger-g-607557968079989.html)",
+        "shower drain odor blocker magnetic self closing floor drain - Temu (https://www.temu.com/shower-drain-odor-blocker-magnetic-self-closing-floor-drain-hair-catcher-universal-bathroom-shower-drain-hair-catcher-tool-free-g-607212760097407.html)",
+        "1 2 3 4pcs bathtub drain strainer hair catcher basket shower - Temu (https://www.temu.com/1pc-304-stainless-steel-bathtub-drain-hair-catcher-rust-proof-shower-hair-filter-basket-fits-1-65-3-inch-drains-easy--grid-for-bathroom-laundry-room-prevents-clogs--plumbing-costs-shower-drain-hair-catcher-sleek-metallic--durable-construction-g-601099618736620",
+        "20pcs disposable shower drain hair catcher stickers 10cm - Temu (https://www.temu.com/20pcs-disposable-shower-drain-hair-catcher-stickers-10cm-fine-mesh-self--drain-filter-floor-drain-strainer-anti-clog-hair-stopper-for-bathroom-shower-sink-bathtub-drain--and-stick-g-606792121720432.html)",
+        "1pc plastic drain hair catcher sink strainer handle suction - Temu (https://www.temu.com/1pc-anti-clog-bathtub-drain-cover-with-hair-catcher-sink-shower-drain-black-blue-white-plastic-anti-odor-drainage-grid---like-base-for-bathroom-sinks-showers-bathtubs-no-tools-required-g-601104559173036.html)",
+        "drain hair catcher bathtub shower drain cover universal fit - Temu (https://www.temu.com/drain-hair-catcher-bathtub-shower-drain-cover-universal-fit-for-kitchen-sink-bathroom-sink-prevents-hair-clogs-no-electricity-needed--gift-for-christmas-halloween-valentine-s-birthday-party-new-year-g-606258321056283.html)",
+        "50 30 10pcs disposable shower drain hair catcher round floor - Temu (https://www.temu.com/50-30-10pcs-disposable-shower-drain-hair-catcher-round-floor-drain-hair-filter-with-built-in-hair-trapping-hooks--drain-strainer-cover--prevent-hair-clogs-bathroom-shower-sink-drain-accessories-g-607585012958885.html)"
+      ],
+      "returned_result_count": 46,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "Temu",
+      "queries": [
+        {
+          "product_id": "P025",
+          "q": "site:temu.com soap saver bag price"
+        },
+        {
+          "product_id": "P026",
+          "q": "site:temu.com satin scrunchies price"
+        },
+        {
+          "product_id": "P027",
+          "q": "site:temu.com hair claw clips price"
+        },
+        {
+          "product_id": "P028",
+          "q": "site:temu.com no crease hair clips price"
+        }
+      ],
+      "evidence": [
+        "hair clips sold on Temu United States (https://www.temu.com/hair-clips-s.html)",
+        "hair clip sold on Temu United States (https://www.temu.com/hair-clip-s.html?r_idx=0&r_pid=601099512034610&rps=10032)",
+        "hair clips sold on Temu United States (https://www.temu.com/hair-clips-s.html?r_pid=601099523138267&rps=10032)",
+        "hair clip sold on Temu United States (https://www.temu.com/hair-clip-5020182896154-s.html)",
+        "hair accessory scrunchies sold on Temu United States (https://www.temu.com/hair-accessory-scrunchies-5030032048637-s.html)",
+        "large metal hair claw clips hair claw clips   claw - Temu (https://www.temu.com/elegant--large-metal-hair-claw-clip--barrette-for-thick-hair-stylish---alloy-perfect-fashion-accessory-for-women-and-girls-g-601099516170883.html)",
+        "satin hair scrunchies sold on Temu United States (https://www.temu.com/satin-hair-scrunchies-5030266549163-s.html)",
+        "satin scrunchie sold on Temu United States (https://www.temu.com/--5020107844238-s.html)",
+        "cute claw clips sold on Temu United States (https://www.temu.com/cute-claw-clips-s.html)",
+        "3pcs satin hair scrunchies   hair ties   - Temu (https://www.temu.com/3pcs-satin-hair-scrunchies--hair-ties--rope-for-sleep-ponytail-holders-hair-accessories-for-women-girls-g-601099522267459.html)"
+      ],
+      "returned_result_count": 47,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "Temu",
+      "queries": [
+        {
+          "product_id": "P029",
+          "q": "site:temu.com U shaped hair pins price"
+        },
+        {
+          "product_id": "P030",
+          "q": "site:temu.com shower cap price"
+        },
+        {
+          "product_id": "P031",
+          "q": "site:temu.com tomato plant clips price"
+        },
+        {
+          "product_id": "P032",
+          "q": "site:temu.com plant wall clips price"
+        }
+      ],
+      "evidence": [
+        "shower cap for women sold on Temu United States (https://www.temu.com/shower-cap-for-women-5040266437848-s.html)",
+        "elegant clover u shaped hairpin simple   updo - Temu (https://www.temu.com/elegant---u-shaped-hairpin-vintage-inspired--alloy-hair-stick-with-sparkling-rhinestones-perfect-for-chic-updos-and-hairstyles-for-women-hairpin-hair-clip-g-601099826837421.html)",
+        "280 tomato clips climbing plants plastic trellis plant - Temu (https://www.temu.com/280-tomato-clips-for-climbing-plants-plastic-trellis-plant-support-clips-suitable-for-gardens-reusable-clips-for-supporting-grape-tomato-vines-and-vegetable-plants-helping-plants-grow-upright-and--g-606324758833645.html)",
+        "25   plant support clips sturdy adjustable tomato - Temu (https://www.temu.com/25--plant-support-clips-sturdy-and-adjustable-stakes-for-tomatoes-and-vines-promoting--growth-and-garden-organization-suitable-for-home--and-gardening-enthusiasts-plant-climbing-poles-and-cage-supports-g-605530676426751.html)",
+        "a single pack womens shower caps elastic reusable hair - Temu (https://www.temu.com/a-single-pack-of-womens-shower-caps-elastic-and-reusable-hair-bathing-cap-double-layer-shower-cap-g-601099596862872.html)",
+        "u shape hair pin sold on Temu United States (https://www.temu.com/u-shape-hair-pin-5040039292358-s.html)",
+        "18pcs   plant support clips sturdy adjustable tomato - Temu (https://www.temu.com/18pcs--plant-support-clips-sturdy-and-adjustable-tomato-and-vine-supports-assisting--growth-and-gardening-organization-suitable-for-home--gardening-enthusiasts-plant-stakes-and-cage-supports-g-606828092090554.html)",
+        "31   plant support clips sturdy adjustable tomato - Temu (https://www.temu.com/31--plant-support-clips-sturdy-and-adjustable-tomato-and-vine-supports-for--growth-and-garden-organization-suitable-for-home--and-hobbyists-plant-climbing-stakes-and--support-frames-g-607589911893806.html)",
+        "60pcs garden plant climbing wall clips self   vine - Temu (https://www.temu.com/60pcs-garden-plant-climbing-wall-clips-self--vine-holders-for-securing-plants-to-climbing-walls-g-607493174476248.html)",
+        "3 6pcs high quality elastic bath hat shower cap personal - Temu (https://www.temu.com/3-6pcs-high-quality-elastic-bath-hat-shower-cap-personal-bathroom-cleaning-supplies-travel-portable-bathroom-accessories-g-601099565044660.html)"
+      ],
+      "returned_result_count": 47,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "Temu",
+      "queries": [
+        {
+          "product_id": "P033",
+          "q": "site:temu.com garden plant ties price"
+        },
+        {
+          "product_id": "P034",
+          "q": "site:temu.com plant labels price"
+        },
+        {
+          "product_id": "P035",
+          "q": "site:temu.com plant support stakes price"
+        },
+        {
+          "product_id": "P036",
+          "q": "site:temu.com small zipper bags price"
+        }
+      ],
+      "evidence": [
+        "plant labels sold on Temu United States (https://www.temu.com/plant-labels-5020122482441-s.html)",
+        "plant labels sold on Temu United States (https://www.temu.com/plant-labels-s.html)",
+        "22pcs plant support stakes stackable plastic plant stakes - Temu (https://www.temu.com/22pcs-plant-support-stakes-stackable-plastic-plant-stakes-compact-and-practical-for-storage-suitable-for-indoor-and-outdoor-climbing--plants-vegetables-and-gardens-professionally-designed-for-enthusiasts-g-607409019957972.html)",
+        "2pcs 100cm reusable adjustable plant ties green flexible - Temu (https://www.temu.com/2pcs-100cm-reusable-adjustable-plant-ties-green-flexible-hook-and-loop-support-straps-suitable-for-vines-flowers-and-garden-plants-ideal-for-home-and-yard-use-garden-plant-ties-garden-rope-gardening-twine-garden--garden-ties-g-606237332719849.html)",
+        "50pcs clear zipper bags 10 count thickness self seal pe - Temu (https://www.temu.com/50pcs-clear-zipper-bags-10-count-thickness-self-seal-pe-pouches-jewelry-additions-storage-bags-small-items-packaging-bags-dustproof-moisture-proof-transparent--multi-size--g-606858291019936.html)",
+        "plant label sticks sold on Temu United States (https://www.temu.com/plant-label-sticks-5030219718827-s.html)",
+        "505pcs zipper bags reusable transparent small plastic zipper - Temu (https://www.temu.com/505pcs-zipper-bags-reusable-transparent-small-plastic-zipper-bags-suitable-for-packaging-g-606770546191591.html)",
+        "plant labels 75pcs multi   pvc material - Temu (https://www.temu.com/plant-labels-75pcs-multi--pvc-material-waterproof-and--suitable-for-outdoor--plant-classification-markers-farm-tools-g-607120988707770.html)",
+        "30 60 90pcs reusable self sealing zipper bags transparent - Temu (https://www.temu.com/30-60-90pcs-reusable-self-sealing-zipper-bags-transparent-jewelry-storage-rolls-polished-rectangular-zip-lock-pouches-portable-organizer-for-cosmetics-office-supplies-small-items--use-g-607169239942803.html)",
+        "20pcs plant support stakes stackable plastic plant stakes - Temu (https://www.temu.com/20pcs-plant-support-stakes-stackable-plastic-plant-stakes-compact-and-practical-for-indoor-and-outdoor-climbing-plants-leaves-vegetables-garden--for-enthusiasts-g-607627157328055.html)"
+      ],
+      "returned_result_count": 47,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "Temu",
+      "queries": [
+        {
+          "product_id": "P037",
+          "q": "site:temu.com organza gift bags price"
+        },
+        {
+          "product_id": "P038",
+          "q": "site:temu.com binder clips price"
+        },
+        {
+          "product_id": "P039",
+          "q": "site:temu.com blank label stickers price"
+        },
+        {
+          "product_id": "P040",
+          "q": "site:temu.com lanyard clips price"
+        }
+      ],
+      "evidence": [
+        "60pcs organza gift bags sheer fabric drawstring pouches - Temu (https://www.temu.com/60pcs-organza-gift-bags-sheer-fabric-drawstring-pouches-jewelry-packaging-candy-favor-bags-with-satin-ribbon-bow-knot-for-wedding-reception-birthday-party-baby-shower-festival-celebration-and-home-small-crafts-storage-organization-g-606946237227310.html)",
+        "gift 30pcs elegant organza gift bags assorted sizes 3x4 4x5 - Temu (https://www.temu.com/30pcs-elegant-organza-gift-bags-assorted-sizes-3x4-4x5-6x8-inches-in-white-pink--for-gift-cosmetics-jewelry-packaging-party-favors-small-item-storage-sheer-pouches-decorative-pouches--delicate-texture-drawstring-pouches-event-planners--g-601099815239079.html)",
+        "60 pack   organza gift bags - Temu (https://www.temu.com/60-pack-of-golden--print-organza-gift-bags--sizes-of-transparent-drawstring-jewelry-bags-reusable-transparent-mesh-party-bags-perfect-for-weddings-baptisms-graduations-holiday-parties-and-candy-and-jewelry-wrapping-gift-wrap-g-607243529480562.html)",
+        "50pcs white organza drawstring clear gift bags suitable - Temu (https://www.temu.com/50pcs-white-organza-drawstring-clear-gift-bags-suitable-for-wedding-gifts-party-favors-jewelry-candy-and-decorations-wedding-gift-bags-gift-bags-drawstring-closure-small-gift-bags-g-607651685613556.html)",
+        "30pcs white organza gift bags   shiny heart - Temu (https://www.temu.com/30pcs-white-organza-gift-bags-with--shiny-heart-pattern-transparent-mesh-drawstring-bags-clear-organza-storage-bags-wedding-favor-bags-jewelry-bags-gift-wrapping-bags-candy-bags-party-favor-bags-small-gift-bags-reusable-organza-g-607163770631394.html)",
+        "22pcs white organza gift bags satin bow large sheer - Temu (https://www.temu.com/gift-for-her-him-22pcs-white-organza-gift-bags-with-satin-bow-large-sheer-drawstring-pouches-lightweight--and-secure-tie-closure-for-jewelry-party-favors-candy-samples-weddings-birthdays-bridal-showers-retail-displays-g-606503536791536.html)",
+        "24pcs   sheer organza gift bags satin drawstring - Temu (https://www.temu.com/24pcs--sheer-organza-gift-bags-with-satin-drawstring-closure-reusable-favor-pouches-suitable-for-wedding-favors-birthday-party-baby--treat-packaging-lightweight-suitable-for-wedding-banquet-boutique-display-g-607504582997067.html)",
+        "22pcs white organza gift bags   shiny heart - Temu (https://www.temu.com/22pcs-white-organza-gift-bags-with--shiny-heart-pattern-transparent-mesh-drawstring-bags-sheer-organza-storage-bags-wedding-favor-bags-jewelry-bags-gift-wrapping-bags-candy-bags-party-favor-bags-small-gift-bags-g-607541190831732.html)",
+        "28pcs white organza gift bags golden foiled shiny heart - Temu (https://www.temu.com/28pcs-white-organza-gift-bags-with-golden-foiled-shiny-heart-patterns-transparent-mesh-drawstring-bags-transparent-organza-storage-bags-wedding-gift-bags-jewelry-bags-gift-wrapping-bags-candy-bags-party-gift-bags-small-gift-bags-g-606654951181067.html)",
+        "60pcs organza gift bags reusable mesh drawstring bags - Temu (https://www.temu.com/60pcs-organza-gift-bags-reusable-mesh-drawstring-bags-jewelry-bags-in--sizes-perfect-for-wedding-favor-bags-cosmetics-christmas--bath-products-and-easter-gifts-g-607397175245323.html)"
+      ],
+      "returned_result_count": 48,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "AliExpress",
+      "queries": [
+        {
+          "product_id": "P001",
+          "q": "site:aliexpress.com sewing clips price"
+        },
+        {
+          "product_id": "P002",
+          "q": "site:aliexpress.com crochet stitch markers price"
+        },
+        {
+          "product_id": "P003",
+          "q": "site:aliexpress.com sewing measuring tape price"
+        },
+        {
+          "product_id": "P004",
+          "q": "site:aliexpress.com needle threader price"
+        }
+      ],
+      "evidence": [
+        "Empty search results"
+      ],
+      "returned_result_count": 1,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "AliExpress",
+      "queries": [
+        {
+          "product_id": "P005",
+          "q": "site:aliexpress.com bobbin clips price"
+        },
+        {
+          "product_id": "P006",
+          "q": "site:aliexpress.com silicone cable ties price"
+        },
+        {
+          "product_id": "P007",
+          "q": "site:aliexpress.com reusable cable ties price"
+        },
+        {
+          "product_id": "P008",
+          "q": "site:aliexpress.com adhesive cable clips price"
+        }
+      ],
+      "evidence": [
+        "Empty search results"
+      ],
+      "returned_result_count": 1,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "AliExpress",
+      "queries": [
+        {
+          "product_id": "P009",
+          "q": "site:aliexpress.com cable management sleeve price"
+        },
+        {
+          "product_id": "P010",
+          "q": "site:aliexpress.com cable labels price"
+        },
+        {
+          "product_id": "P011",
+          "q": "site:aliexpress.com felt furniture pads price"
+        },
+        {
+          "product_id": "P012",
+          "q": "site:aliexpress.com silicone chair leg covers price"
+        }
+      ],
+      "evidence": [
+        "Empty search results"
+      ],
+      "returned_result_count": 1,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "AliExpress",
+      "queries": [
+        {
+          "product_id": "P013",
+          "q": "site:aliexpress.com magnetic curtain tiebacks price"
+        },
+        {
+          "product_id": "P014",
+          "q": "site:aliexpress.com drawer dividers price"
+        },
+        {
+          "product_id": "P015",
+          "q": "site:aliexpress.com rubber door stopper price"
+        },
+        {
+          "product_id": "P016",
+          "q": "site:aliexpress.com dog bath brush dispenser price"
+        }
+      ],
+      "evidence": [
+        "Empty search results"
+      ],
+      "returned_result_count": 1,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "AliExpress",
+      "queries": [
+        {
+          "product_id": "P017",
+          "q": "site:aliexpress.com pet flea comb price"
+        },
+        {
+          "product_id": "P018",
+          "q": "site:aliexpress.com stainless steel pet comb price"
+        },
+        {
+          "product_id": "P019",
+          "q": "site:aliexpress.com pet grooming glove price"
+        },
+        {
+          "product_id": "P020",
+          "q": "site:aliexpress.com pet waste bag dispenser price"
+        }
+      ],
+      "evidence": [
+        "Empty search results"
+      ],
+      "returned_result_count": 1,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "AliExpress",
+      "queries": [
+        {
+          "product_id": "P021",
+          "q": "site:aliexpress.com drain hair catcher price"
+        },
+        {
+          "product_id": "P022",
+          "q": "site:aliexpress.com disposable drain hair catcher price"
+        },
+        {
+          "product_id": "P023",
+          "q": "site:aliexpress.com grout cleaning brush price"
+        },
+        {
+          "product_id": "P024",
+          "q": "site:aliexpress.com toothbrush travel cover price"
+        }
+      ],
+      "evidence": [
+        "Empty search results"
+      ],
+      "returned_result_count": 1,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "AliExpress",
+      "queries": [
+        {
+          "product_id": "P025",
+          "q": "site:aliexpress.com soap saver bag price"
+        },
+        {
+          "product_id": "P026",
+          "q": "site:aliexpress.com satin scrunchies price"
+        },
+        {
+          "product_id": "P027",
+          "q": "site:aliexpress.com hair claw clips price"
+        },
+        {
+          "product_id": "P028",
+          "q": "site:aliexpress.com no crease hair clips price"
+        }
+      ],
+      "evidence": [
+        "Empty search results"
+      ],
+      "returned_result_count": 1,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "AliExpress",
+      "queries": [
+        {
+          "product_id": "P029",
+          "q": "site:aliexpress.com U shaped hair pins price"
+        },
+        {
+          "product_id": "P030",
+          "q": "site:aliexpress.com shower cap price"
+        },
+        {
+          "product_id": "P031",
+          "q": "site:aliexpress.com tomato plant clips price"
+        },
+        {
+          "product_id": "P032",
+          "q": "site:aliexpress.com plant wall clips price"
+        }
+      ],
+      "evidence": [
+        "Empty search results"
+      ],
+      "returned_result_count": 1,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "AliExpress",
+      "queries": [
+        {
+          "product_id": "P033",
+          "q": "site:aliexpress.com garden plant ties price"
+        },
+        {
+          "product_id": "P034",
+          "q": "site:aliexpress.com plant labels price"
+        },
+        {
+          "product_id": "P035",
+          "q": "site:aliexpress.com plant support stakes price"
+        },
+        {
+          "product_id": "P036",
+          "q": "site:aliexpress.com small zipper bags price"
+        }
+      ],
+      "evidence": [
+        "Empty search results"
+      ],
+      "returned_result_count": 1,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "AliExpress",
+      "queries": [
+        {
+          "product_id": "P037",
+          "q": "site:aliexpress.com organza gift bags price"
+        },
+        {
+          "product_id": "P038",
+          "q": "site:aliexpress.com binder clips price"
+        },
+        {
+          "product_id": "P039",
+          "q": "site:aliexpress.com blank label stickers price"
+        },
+        {
+          "product_id": "P040",
+          "q": "site:aliexpress.com lanyard clips price"
+        }
+      ],
+      "evidence": [
+        "Empty search results"
+      ],
+      "returned_result_count": 1,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "Shopee",
+      "queries": [
+        {
+          "product_id": "P001",
+          "q": "site:shopee.sg sewing clips Singapore price"
+        },
+        {
+          "product_id": "P002",
+          "q": "site:shopee.sg crochet stitch markers Singapore price"
+        },
+        {
+          "product_id": "P003",
+          "q": "site:shopee.sg sewing measuring tape Singapore price"
+        },
+        {
+          "product_id": "P004",
+          "q": "site:shopee.sg needle threader Singapore price"
+        }
+      ],
+      "evidence": [
+        "[Local SG Seller] Needle Threader | Shopee Singapore (https://shopee.sg/-Local-SG-Seller-Needle-Threader-i.178922016.19456476143?extraParams=%7B%7D)",
+        "[SG ready stock] Needle Threader (Set of 3) | Shopee Singapore (https://shopee.sg/-SG-ready-stock-Needle-Threader-%28Set-of-3%29-i.265521599.27873685603?extraParams=%7B%22display_model_id%22%3A176922964585%2C%22model_selection_logic%22%3A3%7D)",
+        "DMC 3 in 1 Needle Threader (for easy threading fine/medium/heavy weight thread or yarn.) 6112/6 | Shopee Singapore (https://shopee.sg/DMC-3-in-1-Needle-Threader-%28for-easy-threading-fine-medium-heavy-weight-thread-or-yarn.%29-6112-6-i.225258944.41200266856?extraParams=%7B%22display_model_id%22%3A237810834442%2C%22model_selection_logic%22%3A3%7D)",
+        "DUWEN Knitting Tools Locking Stitch Markers Crochet Latch Needle Plastic Clip Hook | Shopee Singapore (https://shopee.sg/DUWEN-Knitting-Tools-Locking-Stitch-Markers-Crochet-Latch-Needle-Plastic-Clip-Hook-i.565003082.9495750523)",
+        "Retractable Soft Measuring Tape 150cm 60 Inch Body Tailor Sewing Cloth Ruler | Shopee Singapore (https://shopee.sg/Retractable-Soft-Measuring-Tape-150cm-60-Inch-Body-Tailor-Sewing-Cloth-Ruler-i.728251508.17147370647?extraParams=%7B%22display_model_id%22%3A125215841870%2C%22model_selection_logic%22%3A3%7D)",
+        "〖SG Ready Stock〗 20pcs/50pcs/100pcs Knitting Crochet Plastic Stitch Marker Pin | Shopee Singapore (https://shopee.sg/%E3%80%90SG-Ready-Stock%E3%80%91-20pcs-50pcs-100pcs-Knitting-Crochet-Plastic-Stitch-Marker-Pin-i.575707033.10783434857?extraParams=%7B%7D)",
+        "Retractable Soft Measuring Tape 150cm 60 Inch Body Tailor Sewing Cloth Ruler | Shopee Singapore (https://shopee.sg/Retractable-Soft-Measuring-Tape-150cm-60-Inch-Body-Tailor-Sewing-Cloth-Ruler-i.728251508.17147370647)",
+        "〖SG Ready Stock〗 20pcs/50pcs/100pcs Knitting Crochet Plastic Stitch Marker Pin | Shopee Singapore (https://shopee.sg/%E3%80%90SG-Ready-Stock%E3%80%91-20pcs-50pcs-100pcs-Knitting-Crochet-Plastic-Stitch-Marker-Pin-i.575707033.10783434857)",
+        "[HVVKED] Stitch Marker Crochet Knitting with Numbers Crochet Kit | Shopee Singapore (https://shopee.sg/HVVKED-Stitch-Marker-Crochet-Knitting-with-Numbers-Crochet-Kit-i.980626601.56252130197)",
+        "(SG stock)Shiba Pouch Crochet DIY Kit Pack Beginner Friendly Yarn Crochet Hook Stitch Marker | Shopee Singapore (https://shopee.sg/%28SG-stock%29Shiba-Pouch-Crochet-DIY-Kit-Pack-Beginner-Friendly-Yarn-Crochet-Hook-Stitch-Marker-i.313736286.10447235092?extraParams=%7B%22display_model_id%22%3A47796925728%2C%22model_selection_logic%22%3A3%7D)"
+      ],
+      "returned_result_count": 48,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "Shopee",
+      "queries": [
+        {
+          "product_id": "P005",
+          "q": "site:shopee.sg bobbin clips Singapore price"
+        },
+        {
+          "product_id": "P006",
+          "q": "site:shopee.sg silicone cable ties Singapore price"
+        },
+        {
+          "product_id": "P007",
+          "q": "site:shopee.sg reusable cable ties Singapore price"
+        },
+        {
+          "product_id": "P008",
+          "q": "site:shopee.sg adhesive cable clips Singapore price"
+        }
+      ],
+      "evidence": [
+        "[HOTSTUFF] Reusable Cable Ties 3 Different Sizes Adjustable Wire Ties Cord Straps for Home Office Cable Management | Shopee Singapore (https://shopee.sg/-HOTSTUFF-Reusable-Cable-Ties-3-Different-Sizes-Adjustable-Wire-Ties-Cord-Straps-for-Home-Office-Cable-Management-i.19754628.9510585176?extraParams=%7B%22display_model_id%22%3A221853777618%2C%22mod",
+        "St.kunkka 5/2Pcs Multifunctional Silicone Cable Ties Various Types of Line Holders Color 12/15/18/23cm Soft Rubber Cable Ties for Desktop Storage | Shopee Singapore (https://shopee.sg/St.kunkka-5-2Pcs-Multifunctional-Silicone-Cable-Ties-Various-Types-of-Line-Holders-Color-12-15-18-23cm-Soft-Rubber-Cable-Ties-for-Desktop-Storage-i.284376698.28314289",
+        "Reusable Hook & Loop Cable Ties with D-Ring Buckle | Self-Grip Wire Organizer Strap (10/30 Pcs, 30cm x 2cm, Black) | Shopee Singapore (https://shopee.sg/Reusable-Hook-Loop-Cable-Ties-with-D-Ring-Buckle-Self-Grip-Wire-Organizer-Strap-%2810-30-Pcs-30cm-x-2cm-Black%29-i.423823734.23670609486)",
+        "[HOTSTUFF] Reusable Cable Ties 3 Different Sizes Adjustable Wire Ties Cord Straps for Home Office Cable Management | Shopee Singapore (https://shopee.sg/-HOTSTUFF-Reusable-Cable-Ties-3-Different-Sizes-Adjustable-Wire-Ties-Cord-Straps-for-Home-Office-Cable-Management-i.19754628.9510585176?extraParams=%7B%22display_model_id%22%3A221853777619%2C%22mod",
+        "Cable Ties Reusable, Adjustable Cord Ties, Microfiber Cloth Cable Management Straps Hook Loop Cord Organizer Wire Ties Reusable | Shopee Singapore (https://shopee.sg/Cable-Ties-Reusable-Adjustable-Cord-Ties-Microfiber-Cloth-Cable-Management-Straps-Hook-Loop-Cord-Organizer-Wire-Ties-Reusable-i.1304745333.27160388738)",
+        "St.kunkka 5/2Pcs Multifunctional Silicone Cable Ties Various Types of Line Holders Color 12/15/18/23cm Soft Rubber Cable Ties for Desktop Storage | Shopee Singapore (https://shopee.sg/St.kunkka-5-2Pcs-Multifunctional-Silicone-Cable-Ties-Various-Types-of-Line-Holders-Color-12-15-18-23cm-Soft-Rubber-Cable-Ties-for-Desktop-Storage-i.284376698.28314289",
+        "ORICO CBT-1S Reusable Velcro Cable Ties (1M) | Shopee Singapore (https://shopee.sg/ORICO-CBT-1S-Reusable-Velcro-Cable-Ties-%281M%29-i.632987225.13962961434)",
+        "Reusable Silicone Cable Ties 6PCS, Elastic Cord Organizer Straps for USB Data Cable, Earphones, Phone Charger & Wire Management | Shopee Singapore (https://shopee.sg/Reusable-Silicone-Cable-Ties-6PCS--Elastic-Cord-Organizer-Straps-for-USB-Data-Cable--Earphones--Phone-Charger--Wire-Management-i.1527489105.26390564468)",
+        "1.2CM*5Meters Cable Ties Tape DIY Organizer Wire Adjustable Hook / Loop Nylon Reusable Cord Ties Cable Manage 美观电线整理贴 | Shopee Singapore (https://shopee.sg/1.2CM%2A5Meters-Cable-Ties-Tape-DIY-Organizer-Wire-Adjustable-Hook-Loop-Nylon-Reusable-Cord-Ties-Cable-Manage-%E7%BE%8E%E8%A7%82%E7%94%B5%E7%BA%BF%E6%95%B4%E7%90%86%E8%B4%B4-i.1118759736.2910324",
+        "Reusable Silicone Cable Ties 6PCS, Elastic Cord Organizer Straps for USB Data Cable, Earphones, Phone Charger & Wire Management | Shopee Singapore (https://shopee.sg/Reusable-Silicone-Cable-Ties-6PCS-Elastic-Cord-Organizer-Straps-for-USB-Data-Cable-Earphones-Phone-Charger-Wire-Management-i.1527489105.26390564468)"
+      ],
+      "returned_result_count": 45,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "Shopee",
+      "queries": [
+        {
+          "product_id": "P009",
+          "q": "site:shopee.sg cable management sleeve Singapore price"
+        },
+        {
+          "product_id": "P010",
+          "q": "site:shopee.sg cable labels Singapore price"
+        },
+        {
+          "product_id": "P011",
+          "q": "site:shopee.sg felt furniture pads Singapore price"
+        },
+        {
+          "product_id": "P012",
+          "q": "site:shopee.sg silicone chair leg covers Singapore price"
+        }
+      ],
+      "evidence": [
+        "Felt Furniture Pads 9mm Thick Self-Adhesive Anti-Slip Floor Protectors for Chair Table Sofa 毛毡脚垫 KW98 | Shopee Singapore (https://shopee.sg/Felt-Furniture-Pads-9mm-Thick-Self-Adhesive-Anti-Slip-Floor-Protectors-for-Chair-Table-Sofa-%E6%AF%9B%E6%AF%A1%E8%84%9A%E5%9E%AB-KW98-i.1929507431.41434758784?extraParams=%7B%22display_model_id%22%3A31654571163",
+        "Y • LIFE Silicone Chair Leg Cover Table and Chair Floor Cushion Stool Leg Protection Cover Wear-resistant Chair Leg Cover | Shopee Singapore (https://shopee.sg/Y-%E2%80%A2-LIFE-Silicone-Chair-Leg-Cover-Table-and-Chair-Floor-Cushion-Stool-Leg-Protection-Cover-Wear-resistant-Chair-Leg-Cover-i.277003047.5377594164?extraParams=%7B%22display_model_id%22",
+        "Silicone Chair Leg Caps Floor Protectors - Transparent Hollow Furniture Feet Covers for Tables & Chairs, 10mm-50mm Round, Non-Slip Scratch Prevention Rubber | Shopee Singapore (https://shopee.sg/Silicone-Chair-Leg-Caps-Floor-Protectors-Transparent-Hollow-Furniture-Feet-Covers-for-Tables-Chairs-10mm-50mm-Round-Non-Slip-Scratch-Prevention-Rubber-i.15",
+        "Self-Adhesive Felt Furniture Pads, Round Floor Protector, Anti-Scratch Chair Leg Pads, Non-Slip Table & Furniture Feet | Shopee Singapore (https://shopee.sg/Self-Adhesive-Felt-Furniture-Pads--Round-Floor-Protector--Anti-Scratch-Chair-Leg-Pads--Non-Slip-Table--Furniture-Feet-i.272414733.55569158166)",
+        "NAIERDI Felt Furniture Pads 2 Pieces Self Adhesive Mat Furniture Leg Wood Floor Protectors Square Slip Mats for Chair Legs Feet | Shopee Singapore (https://shopee.sg/NAIERDI-Felt-Furniture-Pads-2-Pieces-Self-Adhesive-Mat-Furniture-Leg-Wood-Floor-Protectors-Square-Slip-Mats-for-Chair-Legs-Feet-i.860408681.20945581263?extraParams=%7B%22display_model_",
+        "NAIERDI Felt Furniture Pads 2 Pieces Self Adhesive Mat Furniture Leg Wood Floor Protectors Square Slip Mats for Chair Legs Feet | Shopee Singapore (https://shopee.sg/NAIERDI-Felt-Furniture-Pads-2-Pieces-Self-Adhesive-Mat-Furniture-Leg-Wood-Floor-Protectors-Square-Slip-Mats-for-Chair-Legs-Feet-i.860408681.20945581263?extraParams=%7B%22display_model_",
+        "SG]🔥Black & White Multihole Cable Management Sleeve, Neoprene Cord Cover Kit Cuttable Cable Wrap with holes, Wire Hider | Shopee Singapore (https://shopee.sg/SG-%F0%9F%94%A5Black-White-Multihole-Cable-Management-Sleeve-Neoprene-Cord-Cover-Kit-Cuttable-Cable-Wrap-with-holes-Wire-Hider-i.1048074413.43273351474?extraParams=%7B%22display_model_id%22%3A",
+        "SG]🔥Black & White Multihole Cable Management Sleeve, Neoprene Cord Cover Kit Cuttable Cable Wrap with holes, Wire Hider | Shopee Singapore (https://shopee.sg/SG-%F0%9F%94%A5Black-White-Multihole-Cable-Management-Sleeve-Neoprene-Cord-Cover-Kit-Cuttable-Cable-Wrap-with-holes-Wire-Hider-i.1048074413.43273351474?extraParams=%7B%22display_model_id%22%3A",
+        "Y • LIFE Silicone Chair Leg Cover Table and Chair Floor Cushion Stool Leg Protection Cover Wear-resistant Chair Leg Cover | Shopee Singapore (https://shopee.sg/Y-%E2%80%A2-LIFE-Silicone-Chair-Leg-Cover-Table-and-Chair-Floor-Cushion-Stool-Leg-Protection-Cover-Wear-resistant-Chair-Leg-Cover-i.277003047.5377594164?extraParams=%7B%7D)",
+        "Silicone Table and Chair Leg Protectors,Thick Wear-Resistant Stool Leg Covers,Non-slip Noise-reducing Floor Pads | Shopee Singapore (https://shopee.sg/Silicone-Table-and-Chair-Leg-Protectors-Thick-Wear-Resistant-Stool-Leg-Covers-Non-slip-Noise-reducing-Floor-Pads-i.1875151526.47714141132?extraParams=%7B%7D)"
+      ],
+      "returned_result_count": 48,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "Shopee",
+      "queries": [
+        {
+          "product_id": "P013",
+          "q": "site:shopee.sg magnetic curtain tiebacks Singapore price"
+        },
+        {
+          "product_id": "P014",
+          "q": "site:shopee.sg drawer dividers Singapore price"
+        },
+        {
+          "product_id": "P015",
+          "q": "site:shopee.sg rubber door stopper Singapore price"
+        },
+        {
+          "product_id": "P016",
+          "q": "site:shopee.sg dog bath brush dispenser Singapore price"
+        }
+      ],
+      "evidence": [
+        "1pc Magnetic Curtain Tie Backs Hook Buckle Household Useful Decor Tool Tieback | Shopee Singapore (https://shopee.sg/1pc-Magnetic-Curtain-Tie-Backs-Hook-Buckle-Household-Useful-Decor-Tool-Tieback-i.159127371.2598243805?extraParams=%7B%22display_model_id%22%3A5876729075%2C%22model_selection_logic%22%3A3%7D)",
+        "Pet Bath Brush with Liquid Dispenser, Silicone Massage Comb for Dogs & Cats | Shopee Singapore (https://shopee.sg/Pet-Bath-Brush-with-Liquid-Dispenser-Silicone-Massage-Comb-for-Dogs-Cats-i.1929475831.48768468199?extraParams=%7B%7D)",
+        "Pet Massage Bath Brush Shampoo Dispenser For Dog Cat Silicone Scrubbers Tools | Shopee Singapore (https://shopee.sg/Pet-Massage-Bath-Brush-Shampoo-Dispenser-For-Dog-Cat-Silicone-Scrubbers-Tools-i.751610090.19216976245)",
+        "Magnetic Pearl Curtain Tiebacks Punch‑Free Braided Rope Curtain Buckle Home Window Decor Accessories | Shopee Singapore (https://shopee.sg/Magnetic-Pearl-Curtain-Tiebacks--Punch%E2%80%91Free-Braided-Rope-Curtain-Buckle-Home-Window-Decor-Accessories-i.883370064.50867401424)",
+        "1pc Magnetic curtain tieback Punch-free Strapping Magnetic Curtain Tie Clip Tali pengikat langsir magnet | Shopee Singapore (https://shopee.sg/1pc-Magnetic-curtain-tieback-Punch-free-Strapping-Magnetic-Curtain-Tie-Clip-Tali-pengikat-langsir-magnet-i.219859458.6117094046?extraParams=%7B%7D)",
+        "1pc Magnetic Curtain Tiebacks with Unique Wooden Balls, Curtain Decorative Holdbacks Rope | Shopee Singapore (https://shopee.sg/1pc-Magnetic-Curtain-Tiebacks-with-Unique-Wooden-Balls-Curtain-Decorative-Holdbacks-Rope-i.1078751043.22481157671?extraParams=%7B%7D)",
+        "2 pcs Rubber Door Stopper With Hook (Design A) | Shopee Singapore (https://shopee.sg/2-pcs-Rubber-Door-Stopper-With-Hook-%28Design-A%29-i.12216137.7518199483?extraParams=%7B%22display_model_id%22%3A13939902022%2C%22model_selection_logic%22%3A3%7D)",
+        "[Bundle of 2]Creative Magnetic Curtain Tie Rope Window Curtain Backs Tie Magic Household Decor Buckle | Shopee Singapore (https://shopee.sg/-Bundle-of-2-Creative-Magnetic-Curtain-Tie-Rope-Window-Curtain-Backs-Tie-Magic-Household-Decor-Buckle-i.21089821.4868654150?extraParams=%7B%22display_model_id%22%3A23135615123%2C%22model_selection_logic%22%3A3%",
+        "[Bundle of 2]Creative Magnetic Curtain Tie Rope Window Curtain Backs Tie Magic Household Decor Buckle | Shopee Singapore (https://shopee.sg/-Bundle-of-2-Creative-Magnetic-Curtain-Tie-Rope-Window-Curtain-Backs-Tie-Magic-Household-Decor-Buckle-i.21089821.4868654150?extraParams=%7B%22display_model_id%22%3A290112652699%2C%22model_selection_logic%22%3A3",
+        "1pc Magnetic Curtain Tiebacks with Unique Wooden Balls, Curtain Decorative Holdbacks Rope | Shopee Singapore (https://shopee.sg/1pc-Magnetic-Curtain-Tiebacks-with-Unique-Wooden-Balls-Curtain-Decorative-Holdbacks-Rope-i.1078751043.22481157671?extraParams=%7B%22display_model_id%22%3A184601289590%2C%22model_selection_logic%22%3A3%7D)"
+      ],
+      "returned_result_count": 48,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "Shopee",
+      "queries": [
+        {
+          "product_id": "P017",
+          "q": "site:shopee.sg pet flea comb Singapore price"
+        },
+        {
+          "product_id": "P018",
+          "q": "site:shopee.sg stainless steel pet comb Singapore price"
+        },
+        {
+          "product_id": "P019",
+          "q": "site:shopee.sg pet grooming glove Singapore price"
+        },
+        {
+          "product_id": "P020",
+          "q": "site:shopee.sg pet waste bag dispenser Singapore price"
+        }
+      ],
+      "evidence": [
+        "Pet Cleaning Gloves 6pcs - No-Rinse Pet Grooming Gloves, Gentle Cleaning & Odor Control | Shopee Singapore (https://shopee.sg/Pet-Cleaning-Gloves-6pcs-No-Rinse-Pet-Grooming-Gloves-Gentle-Cleaning-Odor-Control-i.991424550.42379365186)",
+        "Kopipets Pet Disposable Grooming Mitts Gloves (2pcs) No-Rinse Bath Wipes Cat&Dog&Rabbit Odor Control | Shopee Singapore (https://shopee.sg/Kopipets-Pet-Disposable-Grooming-Mitts-Gloves-%282pcs%29-No-Rinse-Bath-Wipes-CatDogRabbit-Odor-Control-i.1423412593.44110666061)",
+        "Pet Flea Comb Fine Tooth Lice Removal Grooming Brush for Dogs Cats Dematting Tool Portable Cleaning Comb | Shopee Singapore (https://shopee.sg/Pet-Flea-Comb-Fine-Tooth-Lice-Removal-Grooming-Brush-for-Dogs-Cats-Dematting-Tool-Portable-Cleaning-Comb-i.99796167.3087404593?extraParams=%7B%22display_model_id%22%3A36896941390%2C%22model_selection_logic%2",
+        "Pet Flea Comb | Fine Tooth Grooming Comb for small pets | Remove Fleas, Dirt & Loose Fur | Shopee Singapore (https://shopee.sg/Pet-Flea-Comb-%7C-Fine-Tooth-Grooming-Comb-for-small-pets-%7C-Remove-Fleas--Dirt--Loose-Fur-i.45577640.52162567599)",
+        "Stainless Steel Pet Grooming Comb for Dogs Cats Hair Brush Dematting Comb For Long Short Fur | Shopee Singapore (https://shopee.sg/Stainless-Steel-Pet-Grooming-Comb-for-Dogs-Cats-Hair-Brush-Dematting-Comb-For-Long-Short-Fur-i.862574798.23937482480?extraParams=%7B%22display_model_id%22%3A340263683017%2C%22model_selection_logic%22%3A3%7D)",
+        "〖SG Seller〗 Pet Grooming Glove – Deshedding & Bathing Tool for Dogs & Cats, Effectively Removes Loose Fur & Hairballs | Shopee Singapore (https://shopee.sg/%E3%80%90SG-Seller%E3%80%91-Pet-Grooming-Glove-%E2%80%93-Deshedding--Bathing-Tool-for-Dogs--Cats--Effectively-Removes-Loose-Fur--Hairballs-i.1105592339.46507288393)",
+        "Stainless Steel Pet Grooming Comb for Dogs Cats Hair Brush Dematting Comb For Long Short Fur | Shopee Singapore (https://shopee.sg/Stainless-Steel-Pet-Grooming-Comb-for-Dogs-Cats-Hair-Brush-Dematting-Comb-For-Long-Short-Fur-i.862574798.23937482480)",
+        "Stainless Steel Pet Dematting Comb Grooming Tool Loose Undercoat Flea Removal Brush for Dogs Cats | Shopee Singapore (https://shopee.sg/Stainless-Steel-Pet-Dematting-Comb-Grooming-Tool-Loose-Undercoat-Flea-Removal-Brush-for-Dogs-Cats-i.1006220784.28804204402?extraParams=%7B%7D)",
+        "🐶SG INSTOCK😺High Quality Pet Grooming Stainless Steel Soft Hairbrush Comb for Cat, Dog, Rabbit, Guinea Pig, Chin Chilla | Shopee Singapore (https://shopee.sg/%F0%9F%90%B6SG-INSTOCK%F0%9F%98%BAHigh-Quality-Pet-Grooming-Stainless-Steel-Soft-Hairbrush-Comb-for-Cat-Dog-Rabbit-Guinea-Pig-Chin-Chilla-i.691615189.22720172348?extraParams=%7B%7D)",
+        "Pet Flea Comb Fine Tooth Lice Removal Grooming Brush for Dogs Cats Dematting Tool Portable Cleaning Comb | Shopee Singapore (https://shopee.sg/Pet-Flea-Comb-Fine-Tooth-Lice-Removal-Grooming-Brush-for-Dogs-Cats-Dematting-Tool-Portable-Cleaning-Comb-i.99796167.3087404593?extraParams=%7B%22display_model_id%22%3A36896941390%2C%22model_selection_logic%2"
+      ],
+      "returned_result_count": 45,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "Shopee",
+      "queries": [
+        {
+          "product_id": "P021",
+          "q": "site:shopee.sg drain hair catcher Singapore price"
+        },
+        {
+          "product_id": "P022",
+          "q": "site:shopee.sg disposable drain hair catcher Singapore price"
+        },
+        {
+          "product_id": "P023",
+          "q": "site:shopee.sg grout cleaning brush Singapore price"
+        },
+        {
+          "product_id": "P024",
+          "q": "site:shopee.sg toothbrush travel cover Singapore price"
+        }
+      ],
+      "evidence": [
+        "VIOLETLILAC 30Pcs Disposable Floor Drain Sticker, Mesh Sink Strainers Disposable Hair Catchers, Quality Sticky Anti-blocking Shower Drain Cover Bathroom | Shopee Singapore (https://shopee.sg/VIOLETLILAC-30Pcs-Disposable-Floor-Drain-Sticker-Mesh-Sink-Strainers-Disposable-Hair-Catchers-Quality-Sticky-Anti-blocking-Shower-Drain-Cover-Bathroom-i.643943",
+        "PEONYSG 30Pcs Disposable Floor Drain Sticker, Sticky Anti-blocking Disposable Hair Catchers, Quality Sink Strainers Mesh Shower Drain Cover Kitchen | Shopee Singapore (https://shopee.sg/PEONYSG-30Pcs-Disposable-Floor-Drain-Sticker-Sticky-Anti-blocking-Disposable-Hair-Catchers-Quality-Sink-Strainers-Mesh-Shower-Drain-Cover-Kitchen-i.64237119.4326862",
+        "Flaito / Silicone Drain Cover – Anti-Clog Hair Catcher | 2 Colors & 2 Sizes | Shopee Singapore (https://shopee.sg/Flaito---Silicone-Drain-Cover-%E2%80%93-Anti-Clog-Hair-Catcher-%7C-2-Colors--2-Sizes-i.1554965021.56364821593)",
+        "Disposable Drain hair cover filter 10pc/pack | Shopee Singapore (https://shopee.sg/Disposable-Drain-hair-cover-filter-10pc-pack-i.20748531.28474811094)",
+        "⚡SG HOT SALE⚡Disposable Drain Cover Floor Drain Filters Drain Hair Catching Sheet Anti-blocking | Shopee Singapore (https://shopee.sg/%E2%9A%A1SG-HOT-SALE%E2%9A%A1Disposable-Drain-Cover-Floor-Drain-Filters-Drain-Hair-Catching-Sheet-Anti-blocking-i.434756951.13714703186?extraParams=%7B%7D)",
+        "KOREA Silicone MaDang Drain Cover 2size/ Drain Protector/Sink Strainer/Shower Hair Catcher | Shopee Singapore (https://shopee.sg/KOREA-Silicone-MaDang-Drain-Cover-2size-Drain-Protector-Sink-Strainer-Shower-Hair-Catcher-i.892881570.48055468203?extraParams=%7B%7D)",
+        "50pcs Drain Filter Covers: Disposable Hair Catchers for Showers & Tubs | Shopee Singapore (https://shopee.sg/50pcs-Drain-Filter-Covers-Disposable-Hair-Catchers-for-Showers-Tubs-i.1613532760.54069538100?extraParams=%7B%22display_model_id%22%3A446635724839%2C%22model_selection_logic%22%3A3%7D)",
+        "Flaito / Silicone Drain Cover – Anti-Clog Hair Catcher | 2 Colors & 2 Sizes | Shopee Singapore (https://shopee.sg/Flaito-Silicone-Drain-Cover-%E2%80%93-Anti-Clog-Hair-Catcher-2-Colors-2-Sizes-i.1554965021.56364821593?extraParams=%7B%22display_model_id%22%3A421273614356%2C%22model_selection_logic%22%3A3%7D)",
+        "[Best Choice] 1 PC Disposable Shower Drain Hair Catcher Strainer Filter Sticker/ Kitchen Sink Sewer Outfall Stopper/ Bathroom Floor Drain Cover | Shopee Singapore (https://shopee.sg/-Best-Choice-1-PC-Disposable-Shower-Drain-Hair-Catcher-Strainer-Filter-Sticker-Kitchen-Sink-Sewer-Outfall-Stopper-Bathroom-Floor-Drain-Cover-i.164768247.22670504082)",
+        "20pcs Disposable Shower Drain Hair Catcher Stickers Drain Filter Shower Drain Hair,Floor Cover Sink Filter Net Mesh Filter/ Toilet Bathtub Hair Catcher/ Kitchen Floor Cover/ Pool One-time Sticker | Shopee Singapore (https://shopee.sg/20pcs-Disposable-Shower-Drain-Hair-Catcher-Stickers-Drain-Filter-Shower-Drain-Hair-Floor-Drain-Cover-Sink-Filter-Net"
+      ],
+      "returned_result_count": 48,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "Shopee",
+      "queries": [
+        {
+          "product_id": "P025",
+          "q": "site:shopee.sg soap saver bag Singapore price"
+        },
+        {
+          "product_id": "P026",
+          "q": "site:shopee.sg satin scrunchies Singapore price"
+        },
+        {
+          "product_id": "P027",
+          "q": "site:shopee.sg hair claw clips Singapore price"
+        },
+        {
+          "product_id": "P028",
+          "q": "site:shopee.sg no crease hair clips Singapore price"
+        }
+      ],
+      "evidence": [
+        "[SG LOCAL STOCK] Premium Elegant Soft Satin Scrunchies 3pcs Set / 18cm Big Scrunchies | Shopee Singapore (https://shopee.sg/-SG-LOCAL-STOCK-Premium-Elegant-Soft-Satin-Scrunchies-3pcs-Set-18cm-Big-Scrunchies-i.59381242.22861713101?extraParams=%7B%22display_model_id%22%3A178525097558%2C%22model_selection_logic%22%3A3%7D)",
+        "Satin Hair Scrunchies | Shopee Singapore (https://shopee.sg/Satin-Hair-Scrunchies-i.254601098.22488078372?extraParams=%7B%22display_model_id%22%3A217204879714%2C%22model_selection_logic%22%3A3%7D)",
+        "[SG LOCAL STOCK] Premium Elegant Soft Satin Scrunchies 3pcs Set / 18cm Big Scrunchies | Shopee Singapore (https://shopee.sg/-SG-LOCAL-STOCK-Premium-Elegant-Soft-Satin-Scrunchies-3pcs-Set-18cm-Big-Scrunchies-i.59381242.22861713101?extraParams=%7B%22display_model_id%22%3A89191260158%2C%22model_selection_logic%22%3A3%7D)",
+        "[SG LOCAL STOCK] Premium Elegant Soft Satin Scrunchies 3pcs Set / 18cm Big Scrunchies | Shopee Singapore (https://shopee.sg/-SG-LOCAL-STOCK-Premium-Elegant-Soft-Satin-Scrunchies-3pcs-Set-18cm-Big-Scrunchies-i.59381242.22861713101?extraParams=%7B%22display_model_id%22%3A178525097554%2C%22model_selection_logic%22%3A3%7D)",
+        "[SG LOCAL STOCK] Premium Elegant Soft Satin Scrunchies 3pcs Set / 18cm Big Scrunchies | Shopee Singapore (https://shopee.sg/-SG-LOCAL-STOCK-Premium-Elegant-Soft-Satin-Scrunchies-3pcs-Set-18cm-Big-Scrunchies-i.59381242.22861713101?extraParams=%7B%7D)",
+        "[SG LOCAL STOCK] Premium Elegant Soft Satin Scrunchies 3pcs Set / 18cm Big Scrunchies | Shopee Singapore (https://shopee.sg/-SG-LOCAL-STOCK-Premium-Elegant-Soft-Satin-Scrunchies-3pcs-Set-18cm-Big-Scrunchies-i.59381242.22861713101?extraParams=%7B%22display_model_id%22%3A178525097555%2C%22model_selection_logic%22%3A3%7D)",
+        "[SG READY STOCK] Super Large 18cm Soft Satin Scrunchies / Elegant Soft Hair Tie | Shopee Singapore (https://shopee.sg/-SG-READY-STOCK-Super-Large-18cm-Soft-Satin-Scrunchies-Elegant-Soft-Hair-Tie-i.59381242.25787540849?extraParams=%7B%22display_model_id%22%3A205493057369%2C%22model_selection_logic%22%3A3%7D)",
+        "[SG LOCAL STOCK] Premium Elegant Soft Satin Scrunchies 3pcs Set / 18cm Big Scrunchies | Shopee Singapore (https://shopee.sg/-SG-LOCAL-STOCK-Premium-Elegant-Soft-Satin-Scrunchies-3pcs-Set-18cm-Big-Scrunchies-i.59381242.22861713101)",
+        "SG Medium Hair Claw Clips Mid Size Hair Jaw Clamp Strong Grip Non Slip | Shopee Singapore (https://shopee.sg/SG-Medium-Hair-Claw-Clips-Mid-Size-Hair-Jaw-Clamp-Strong-Grip-Non-Slip-i.224714678.57216553055?extraParams=%7B%22display_model_id%22%3A273091980380%2C%22model_selection_logic%22%3A3%7D)",
+        "[SG Seller] Regular Satin Hair Scrunchie for Ponytail Bun Silky Soft Elastic Band Vibrant Colours Gentle on Hair | Shopee Singapore (https://shopee.sg/-SG-Seller-Regular-Satin-Hair-Scrunchie-for-Ponytail-Bun-Silky-Soft-Elastic-Band-Vibrant-Colours-Gentle-on-Hair-i.253588.27151781427?extraParams=%7B%22display_model_id%22%3A195150266062%2C%22model_se"
+      ],
+      "returned_result_count": 48,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "Shopee",
+      "queries": [
+        {
+          "product_id": "P029",
+          "q": "site:shopee.sg U shaped hair pins Singapore price"
+        },
+        {
+          "product_id": "P030",
+          "q": "site:shopee.sg shower cap Singapore price"
+        },
+        {
+          "product_id": "P031",
+          "q": "site:shopee.sg tomato plant clips Singapore price"
+        },
+        {
+          "product_id": "P032",
+          "q": "site:shopee.sg plant wall clips Singapore price"
+        }
+      ],
+      "evidence": [
+        "U Shape Hair Pins Black Invisible Bun Holder Hair Clips No Damage Bobby Pins for Updo Hairstyle 加粗U型发夹 RVP4 | Shopee Singapore (https://shopee.sg/U-Shape-Hair-Pins-Black-Invisible-Bun-Holder-Hair-Clips-No-Damage-Bobby-Pins-for-Updo-Hairstyle-%E5%8A%A0%E7%B2%97U%E5%9E%8B%E5%8F%91%E5%A4%B9-RVP4-i.1937810296.56221230686?extraParams=%7B%22display_model",
+        "U Shape Hair Pins Black Invisible Bun Holder Hair Clips No Damage Bobby Pins for Updo Hairstyle 加粗U型发夹 RVP4 | Shopee Singapore (https://shopee.sg/U-Shape-Hair-Pins-Black-Invisible-Bun-Holder-Hair-Clips-No-Damage-Bobby-Pins-for-Updo-Hairstyle-%E5%8A%A0%E7%B2%97U%E5%9E%8B%E5%8F%91%E5%A4%B9-RVP4-i.1937810296.56221230686?extraParams=%7B%22display_model",
+        "U Shape Hair Pins Black Invisible Bun Holder Hair Clips No Damage Bobby Pins for Updo Hairstyle 加粗U型发夹 RVP4 | Shopee Singapore (https://shopee.sg/U-Shape-Hair-Pins-Black-Invisible-Bun-Holder-Hair-Clips-No-Damage-Bobby-Pins-for-Updo-Hairstyle-%E5%8A%A0%E7%B2%97U%E5%9E%8B%E5%8F%91%E5%A4%B9-RVP4-i.1937810296.56221230686?extraParams=%7B%22display_model",
+        "[SG] Bobby Pin / Wavy U-Shaped Pins / Hair Grips / Hair Clips Hair Accessories | Shopee Singapore (https://shopee.sg/-SG-Bobby-Pin-Wavy-U-Shaped-Pins-Hair-Grips-Hair-Clips-Hair-Accessories-i.12998987.47709072569?extraParams=%7B%7D)",
+        "[SG] Bobby Pin / Wavy U-Shaped Pins / Hair Grips / Hair Clips Hair Accessories | Shopee Singapore (https://shopee.sg/SG-Bobby-Pin---Wavy-U-Shaped-Pins---Hair-Grips---Hair-Clips-Hair-Accessories-i.12998987.47709072569)",
+        "LUCKYSTORE U-Shaped Hair Pin, Plastic Vintage Hair Accessory, Sturdy Beaded Three Tooth Hair Fork Hair Buns | Shopee Singapore (https://shopee.sg/LUCKYSTORE-U-Shaped-Hair-Pin-Plastic-Vintage-Hair-Accessory-Sturdy-Beaded-Three-Tooth-Hair-Fork-Hair-Buns-i.50969033.51756321311?extraParams=%7B%22display_model_id%22%3A350571188294%2C%22model_selection_l",
+        "[SG READY STOCK] French Hair Pin Elegant Classy Hair Clip U-Shape Hairpin | Shopee Singapore (https://shopee.sg/-SG-READY-STOCK-French-Hair-Pin-Elegant-Classy-Hair-Clip-U-Shape-Hairpin-i.59381242.43501548848?extraParams=%7B%22display_model_id%22%3A290126080913%2C%22model_selection_logic%22%3A3%7D)",
+        "(Sg Ready Stock)Waved U-shaped pin/U pin/Bobby Pin / Hairpin - Students - Hair Accessories | Shopee Singapore (https://shopee.sg/%28Sg-Ready-Stock%29Waved-U-shaped-pin-U-pin-Bobby-Pin-Hairpin-Students-Hair-Accessories-i.257022793.18380578995?extraParams=%7B%7D)",
+        "1 box of Black Hair Pin U shape Hair Pin Hair Accessories Hair Clip 发夹 5cm/6cm/7cm Hair Accessories for Women | Shopee Singapore (https://shopee.sg/1-box-of-Black-Hair-Pin-U-shape-Hair-Pin-Hair-Accessories-Hair-Clip-%E5%8F%91%E5%A4%B9-5cm-6cm-7cm-Hair-Accessories-for-Women-i.361504643.22451545604?extraParams=%7B%7D)",
+        "[SG READY STOCK] Korean Super Large Hair Pin U-Shape Hairpin French Hair Pin Hair Clip | Shopee Singapore (https://shopee.sg/-SG-READY-STOCK-Korean-Super-Large-Hair-Pin-U-Shape-Hairpin-French-Hair-Pin-Hair-Clip-i.59381242.28186764006?extraParams=%7B%22display_model_id%22%3A290125799884%2C%22model_selection_logic%22%3A3%7D)"
+      ],
+      "returned_result_count": 46,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "Shopee",
+      "queries": [
+        {
+          "product_id": "P033",
+          "q": "site:shopee.sg garden plant ties Singapore price"
+        },
+        {
+          "product_id": "P034",
+          "q": "site:shopee.sg plant labels Singapore price"
+        },
+        {
+          "product_id": "P035",
+          "q": "site:shopee.sg plant support stakes Singapore price"
+        },
+        {
+          "product_id": "P036",
+          "q": "site:shopee.sg small zipper bags Singapore price"
+        }
+      ],
+      "evidence": [
+        "Diamond Brand Ultra Strong Zipper Bags Assorted (Small/Medium) | Shopee Singapore (https://shopee.sg/Diamond-Brand-Ultra-Strong-Zipper-Bags-Assorted-%28Small-Medium%29-i.91799978.54211694043)",
+        "Multi Purpose Twist Tie / Garden plant tie 30m for gardening/office work use (Green, Black, White) | Shopee Singapore (https://shopee.sg/Multi-Purpose-Twist-Tie-Garden-plant-tie-30m-for-gardening-office-work-use-%28Green-Black-White%29-i.277102416.15190025590?extraParams=%7B%22display_model_id%22%3A145222427209%2C%22model_selection_logic%22%3A3%7D)",
+        "60cm Garden Plant Support Stakes Climbing Stand Flower Stick Cane Gardening Tool Length 55cm | Shopee Singapore (https://shopee.sg/60cm-Garden-Plant-Support-Stakes-Climbing-Stand-Flower-Stick-Cane-Gardening-Tool-Length-55cm-i.300987074.7156038253)",
+        "60cm Garden Plant Support Stakes Climbing Stand Flower Stick Cane Gardening Tool Length 55cm | Shopee Singapore (https://shopee.sg/60cm-Garden-Plant-Support-Stakes-Climbing-Stand-Flower-Stick-Cane-Gardening-Tool-Length-55cm-i.300987074.7156038253?extraParams=%7B%7D)",
+        "Multi Purpose Twist Tie / Garden plant tie 30m for gardening/office work use (Green, Black, White) | Shopee Singapore (https://shopee.sg/Multi-Purpose-Twist-Tie---Garden-plant-tie-30m-for-gardening-office-work-use-%28Green--Black--White%29-i.277102416.15190025590)",
+        "Plant Pot Support Holder Holder / Plant Single Pole Support Stake, Flower Support Pole / Special Holder for Phalaenopsis | Shopee Singapore (https://shopee.sg/Plant-Pot-Support-Holder-Holder-Plant-Single-Pole-Support-Stake-Flower-Support-Pole-Special-Holder-for-Phalaenopsis-i.327248862.19836450011)",
+        "Zip Lock Bag / Zipper Bag - Small Size Ziplock Bag 100pcs/pkt | Shopee Singapore (https://shopee.sg/Zip-Lock-Bag-Zipper-Bag-Small-Size-Ziplock-Bag-100pcs-pkt-i.473105463.27861215016?extraParams=%7B%22display_model_id%22%3A233218284343%2C%22model_selection_logic%22%3A3%7D)",
+        "[LOCAL SG] Multi purpose Twist Tie Garden Plant Tie 30m Cable Tie Cable Wire Plastic Coated 30 meters | Shopee Singapore (https://shopee.sg/LOCAL-SG-Multi-purpose-Twist-Tie-Garden-Plant-Tie-30m-Cable-Tie-Cable-Wire-Plastic-Coated-30-meters-i.840268550.22200046529)",
+        "KATAKANVD Garden Cable Ties, 20/50/100m Plant Twist Ties Power Wire Loop Tape, Plant Climbing Lines Flower Support Strap Tie Plant Bundle Iron Wire | Shopee Singapore (https://shopee.sg/KATAKANVD-Garden-Cable-Ties-20-50-100m-Plant-Twist-Ties-Power-Wire-Loop-Tape-Plant-Climbing-Lines-Flower-Support-Strap-Tie-Plant-Bundle-Iron-Wire-i.1663442332.51310",
+        "YRBWDYZDH Garden Cable Ties, Plant Twist Ties 20/50/100m Power Wire Loop Tape, Flower Plant Support Strap Tie Plant Climbing Lines Straps Fastener | Shopee Singapore (https://shopee.sg/YRBWDYZDH-Garden-Cable-Ties--Plant-Twist-Ties-20-50-100m-Power-Wire-Loop-Tape--Flower-Plant-Support-Strap-Tie-Plant-Climbing-Lines-Straps-Fastener-i.1122780107.43715"
+      ],
+      "returned_result_count": 46,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "Shopee",
+      "queries": [
+        {
+          "product_id": "P037",
+          "q": "site:shopee.sg organza gift bags Singapore price"
+        },
+        {
+          "product_id": "P038",
+          "q": "site:shopee.sg binder clips Singapore price"
+        },
+        {
+          "product_id": "P039",
+          "q": "site:shopee.sg blank label stickers Singapore price"
+        },
+        {
+          "product_id": "P040",
+          "q": "site:shopee.sg lanyard clips Singapore price"
+        }
+      ],
+      "evidence": [
+        "Organza Drawstring Gift Bag, Candy Pouch, Wedding, Party, Event Door Gifts (Per Bag) | Shopee Singapore (https://shopee.sg/Organza-Drawstring-Gift-Bag-Candy-Pouch-Wedding-Party-Event-Door-Gifts-%28Per-Bag%29-i.265074777.29417145427?extraParams=%7B%22display_model_id%22%3A217962924564%2C%22model_selection_logic%22%3A3%7D)",
+        "[SG Seller] 10pcs 13 x 18 cm Organza Bags Drawstring Bags Gift Bags Goodie Bags Party Wedding Pouch | Shopee Singapore (https://shopee.sg/SG-Seller-10pcs-13-x-18-cm-Organza-Bags-Drawstring-Bags-Gift-Bags-Goodie-Bags-Party-Wedding-Pouch-i.286789324.23747284064)",
+        "Organza Drawstring Gift Bag, Candy Pouch, Wedding, Party, Event Door Gifts (Per Bag) | Shopee Singapore (https://shopee.sg/Organza-Drawstring-Gift-Bag-Candy-Pouch-Wedding-Party-Event-Door-Gifts-%28Per-Bag%29-i.265074777.29417145427?extraParams=%7B%22display_model_id%22%3A217962924566%2C%22model_selection_logic%22%3A3%7D)",
+        "13 x 18 cm Organza Drawstring Pouches/Mesh Gift Bag Goodies Wedding Pouch Bags | Shopee Singapore (https://shopee.sg/13-x-18-cm-Organza-Drawstring-Pouches-Mesh-Gift-Bag-Goodies-Wedding-Pouch-Bags-i.739014.115604055?extraParams=%7B%22display_model_id%22%3A197263612020%2C%22model_selection_logic%22%3A3%7D)",
+        "10pcs Organza Gift Bags Wedding Birthday Favors Pouches Jewelry Bags Drawstring Mesh Candy Pouches | Shopee Singapore (https://shopee.sg/10pcs-Organza-Gift-Bags-Wedding-Birthday-Favors-Pouches-Jewelry-Bags-Drawstring-Mesh-Candy-Pouches-i.638464.10250964376)",
+        "SureMark - 19mm Binder Clips (Box of 12pcs) | Shopee Singapore (https://shopee.sg/SureMark---19mm-Binder-Clips-%28Box-of-12pcs%29-i.153447897.22267999105)",
+        "13 x 18 cm Organza Drawstring Pouches/Mesh Gift Bag Goodies Wedding Pouch Bags | Shopee Singapore (https://shopee.sg/13-x-18-cm-Organza-Drawstring-Pouches-Mesh-Gift-Bag-Goodies-Wedding-Pouch-Bags-i.739014.115604055)",
+        "Sheer Organza Drawstring Gift Bags | Wedding Favour Goodie Jewellery Pouch | 5 Colours 9x12–20x30cm | Shopee Singapore (https://shopee.sg/Sheer-Organza-Drawstring-Gift-Bags-Wedding-Favour-Goodie-Jewellery-Pouch-5-Colours-9x12%E2%80%9320x30cm-i.40143897.28045522136?extraParams=%7B%7D)",
+        "13 x 18 cm Organza Drawstring Pouches/Mesh Gift Bag Goodies Wedding Pouch Bags | Shopee Singapore (https://shopee.sg/13-x-18-cm-Organza-Drawstring-Pouches-Mesh-Gift-Bag-Goodies-Wedding-Pouch-Bags-i.739014.115604055?extraParams=%7B%22display_model_id%22%3A197263612021%2C%22model_selection_logic%22%3A3%7D)",
+        "SG INSTOCK | Min 14 | Mix & Match White Blank Label Stickers | Shopee Singapore (https://shopee.sg/SG-INSTOCK-Min-14-Mix-Match-White-Blank-Label-Stickers-i.73688258.56715608799?extraParams=%7B%22display_model_id%22%3A249312113871%2C%22model_selection_logic%22%3A3%7D)"
+      ],
+      "returned_result_count": 48,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "1688",
+      "queries": [
+        {
+          "product_id": "P001",
+          "q": "site:1688.com sewing clips wholesale MOQ price"
+        },
+        {
+          "product_id": "P002",
+          "q": "site:1688.com crochet stitch markers wholesale MOQ price"
+        },
+        {
+          "product_id": "P003",
+          "q": "site:1688.com sewing measuring tape wholesale MOQ price"
+        },
+        {
+          "product_id": "P004",
+          "q": "site:1688.com needle threader wholesale MOQ price"
+        }
+      ],
+      "evidence": [
+        "Empty search results"
+      ],
+      "returned_result_count": 1,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "1688",
+      "queries": [
+        {
+          "product_id": "P005",
+          "q": "site:1688.com bobbin clips wholesale MOQ price"
+        },
+        {
+          "product_id": "P006",
+          "q": "site:1688.com silicone cable ties wholesale MOQ price"
+        },
+        {
+          "product_id": "P007",
+          "q": "site:1688.com reusable cable ties wholesale MOQ price"
+        },
+        {
+          "product_id": "P008",
+          "q": "site:1688.com adhesive cable clips wholesale MOQ price"
+        }
+      ],
+      "evidence": [
+        "Empty search results"
+      ],
+      "returned_result_count": 1,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "1688",
+      "queries": [
+        {
+          "product_id": "P009",
+          "q": "site:1688.com cable management sleeve wholesale MOQ price"
+        },
+        {
+          "product_id": "P010",
+          "q": "site:1688.com cable labels wholesale MOQ price"
+        },
+        {
+          "product_id": "P011",
+          "q": "site:1688.com felt furniture pads wholesale MOQ price"
+        },
+        {
+          "product_id": "P012",
+          "q": "site:1688.com silicone chair leg covers wholesale MOQ price"
+        }
+      ],
+      "evidence": [
+        "Empty search results"
+      ],
+      "returned_result_count": 1,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "1688",
+      "queries": [
+        {
+          "product_id": "P013",
+          "q": "site:1688.com magnetic curtain tiebacks wholesale MOQ price"
+        },
+        {
+          "product_id": "P014",
+          "q": "site:1688.com drawer dividers wholesale MOQ price"
+        },
+        {
+          "product_id": "P015",
+          "q": "site:1688.com rubber door stopper wholesale MOQ price"
+        },
+        {
+          "product_id": "P016",
+          "q": "site:1688.com dog bath brush dispenser wholesale MOQ price"
+        }
+      ],
+      "evidence": [
+        "Empty search results"
+      ],
+      "returned_result_count": 1,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "1688",
+      "queries": [
+        {
+          "product_id": "P017",
+          "q": "site:1688.com pet flea comb wholesale MOQ price"
+        },
+        {
+          "product_id": "P018",
+          "q": "site:1688.com stainless steel pet comb wholesale MOQ price"
+        },
+        {
+          "product_id": "P019",
+          "q": "site:1688.com pet grooming glove wholesale MOQ price"
+        },
+        {
+          "product_id": "P020",
+          "q": "site:1688.com pet waste bag dispenser wholesale MOQ price"
+        }
+      ],
+      "evidence": [
+        "Empty search results"
+      ],
+      "returned_result_count": 1,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "1688",
+      "queries": [
+        {
+          "product_id": "P021",
+          "q": "site:1688.com drain hair catcher wholesale MOQ price"
+        },
+        {
+          "product_id": "P022",
+          "q": "site:1688.com disposable drain hair catcher wholesale MOQ price"
+        },
+        {
+          "product_id": "P023",
+          "q": "site:1688.com grout cleaning brush wholesale MOQ price"
+        },
+        {
+          "product_id": "P024",
+          "q": "site:1688.com toothbrush travel cover wholesale MOQ price"
+        }
+      ],
+      "evidence": [
+        "Empty search results"
+      ],
+      "returned_result_count": 1,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "1688",
+      "queries": [
+        {
+          "product_id": "P025",
+          "q": "site:1688.com soap saver bag wholesale MOQ price"
+        },
+        {
+          "product_id": "P026",
+          "q": "site:1688.com satin scrunchies wholesale MOQ price"
+        },
+        {
+          "product_id": "P027",
+          "q": "site:1688.com hair claw clips wholesale MOQ price"
+        },
+        {
+          "product_id": "P028",
+          "q": "site:1688.com no crease hair clips wholesale MOQ price"
+        }
+      ],
+      "evidence": [
+        "Empty search results"
+      ],
+      "returned_result_count": 1,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "1688",
+      "queries": [
+        {
+          "product_id": "P029",
+          "q": "site:1688.com U shaped hair pins wholesale MOQ price"
+        },
+        {
+          "product_id": "P030",
+          "q": "site:1688.com shower cap wholesale MOQ price"
+        },
+        {
+          "product_id": "P031",
+          "q": "site:1688.com tomato plant clips wholesale MOQ price"
+        },
+        {
+          "product_id": "P032",
+          "q": "site:1688.com plant wall clips wholesale MOQ price"
+        }
+      ],
+      "evidence": [
+        "Empty search results"
+      ],
+      "returned_result_count": 1,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "1688",
+      "queries": [
+        {
+          "product_id": "P033",
+          "q": "site:1688.com garden plant ties wholesale MOQ price"
+        },
+        {
+          "product_id": "P034",
+          "q": "site:1688.com plant labels wholesale MOQ price"
+        },
+        {
+          "product_id": "P035",
+          "q": "site:1688.com plant support stakes wholesale MOQ price"
+        },
+        {
+          "product_id": "P036",
+          "q": "site:1688.com small zipper bags wholesale MOQ price"
+        }
+      ],
+      "evidence": [
+        "Empty search results"
+      ],
+      "returned_result_count": 1,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    },
+    {
+      "platform": "1688",
+      "queries": [
+        {
+          "product_id": "P037",
+          "q": "site:1688.com organza gift bags wholesale MOQ price"
+        },
+        {
+          "product_id": "P038",
+          "q": "site:1688.com binder clips wholesale MOQ price"
+        },
+        {
+          "product_id": "P039",
+          "q": "site:1688.com blank label stickers wholesale MOQ price"
+        },
+        {
+          "product_id": "P040",
+          "q": "site:1688.com lanyard clips wholesale MOQ price"
+        }
+      ],
+      "evidence": [
+        "Empty search results"
+      ],
+      "returned_result_count": 1,
+      "note": "Search discovery only. First ten result titles/URLs retained; detail checks below govern observations."
+    }
+  ],
+  "additional_verification": {
+    "query_count": 3,
+    "status": "No results",
+    "queries": [
+      "Original 1688 sewing clip wholesale price and MOQ (Chinese query)",
+      "Original 1688 bath brush wholesale price (Chinese query)",
+      "Direct AliExpress sewing clips price"
+    ]
+  },
+  "detail_checks": [
+    {
+      "source_url": "https://www.ebay.com/itm/358279770055",
+      "product_id": "P001",
+      "previous_observation_id": "Q3f36843943b074c51125",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn455046653view0】 [wordlim: 200] Crawled: 2 weeks ago; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/358279770055\",\"lineno\":null}); Total lines: 299",
+        "L85: US $10.69/ea"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/198460284552?campid=5336844578&customid=newlinks&mkcid=1&mkevt=1&mkrid=711-53200-19255-0&toolid=10001&var=0",
+      "product_id": "P006",
+      "previous_observation_id": "Q396bf508cd581c1e7707",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn784299615view0】 [wordlim: 200] Crawled: 2 weeks ago; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/198460284552?campid=5336844578&customid=newlinks&mkcid=1&mkevt=1&mkrid=711-53200-19255-0&toolid=10001&var=0\",\"lineno\":null}); Total lines: 368",
+        "L87: US $11.10/ea"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/960038039039",
+      "product_id": "P011",
+      "previous_observation_id": "Qdddc7e79edaf6d076ca7",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn175411993view0】 [wordlim: 200] Crawled: last month; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/960038039039\",\"lineno\":null}); Total lines: 335",
+        "L85: US $14.05/ea or Best Offer",
+        "L87: Was US $14.79 What does this price mean?",
+        "L91: Save US $0.74 (5% off)"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/225755549193",
+      "product_id": "P013",
+      "previous_observation_id": "Qc719387c01f6e39b1b19",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn103212459view0】 [wordlim: 200] Crawled: 3 weeks ago; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/225755549193\",\"lineno\":null}); Total lines: 451",
+        "L121: US $15.99/ea"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/235585948682",
+      "product_id": "P002",
+      "previous_observation_id": "Q45390a01ee70d294fe7a",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn474737438view0】 [wordlim: 200] Crawled: 3 weeks ago; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/235585948682\",\"lineno\":null}); Total lines: 381",
+        "L90: US $4.97/ea",
+        "L130: US $17.58 eBay International Shipping. See details for shipping"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/336804123980",
+      "product_id": "P003",
+      "previous_observation_id": "Q377eb5301b5d7879115c",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn546370940view0】 [wordlim: 200] Crawled: last week; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/336804123980\",\"lineno\":null}); Total lines: 472",
+        "L99: US $8.09 or Best Offer",
+        "L101: Was US $8.99 (10% off)What does this price mean?",
+        "L112: US $8.99"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/298686858993",
+      "product_id": "P004",
+      "previous_observation_id": "Q4e24d79b9b6170f1a2c4",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn477164270view0】 [wordlim: 200] Crawled: last week; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/298686858993\",\"lineno\":null}); Total lines: 347",
+        "L79: US $5.29"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/366072456084",
+      "product_id": "P008",
+      "previous_observation_id": "Q76e1f7f54ae9c71de800",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn768257472view0】 [wordlim: 200] Crawled: last week; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/366072456084\",\"lineno\":null}); Total lines: 331",
+        "L91: US $9.76/ea",
+        "L93: Was US $10.49 What does this price mean?",
+        "L97: Save US $0.73 (7% off)"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/158311414841",
+      "product_id": "P009",
+      "previous_observation_id": "Q6c7724669c2fce1bea5d",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn931229136view0】 [wordlim: 200] Crawled: last week; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/158311414841\",\"lineno\":null}); Total lines: 263",
+        "L40: This listing was ended by the seller on Mon, Nov 16 at 10:30 PM because there was an error in the listing.",
+        "L46: US $19.85 US $19.85",
+        "L100: US $19.85 or Best Offer"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/197565826566",
+      "product_id": "P010",
+      "previous_observation_id": "Qcf44db42659d26d66178",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn390187152view0】 [wordlim: 200] Crawled: 2 weeks ago; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/197565826566\",\"lineno\":null}); Total lines: 435",
+        "L40: This item is out of stock.This item is out of stock.",
+        "L103: US $6.99"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/324247016999",
+      "product_id": "P012",
+      "previous_observation_id": "Qef82ec469e5db0bab2d2",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn675105824view0】 [wordlim: 200] Crawled: 2 weeks ago; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/324247016999\",\"lineno\":null}); Total lines: 489",
+        "L127: US $16.88",
+        "L136: US $16.88",
+        "L144: -US $2.53"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/226350909113",
+      "product_id": "P014",
+      "previous_observation_id": "Qa65e91bd38ec4311e197",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn548686654view0】 [wordlim: 200] Crawled: last week; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/226350909113\",\"lineno\":null}); Total lines: 455",
+        "L40: This listing ended on Sat, Nov 14 at 11:25 PM.",
+        "L46: US $31.99 US $31.99",
+        "L97: US $31.99 or Best Offer"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/278300983300",
+      "product_id": "P015",
+      "previous_observation_id": "Q7f852e39ad1d977b7ce3",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn851688637view0】 [wordlim: 200] Crawled: last week; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/278300983300\",\"lineno\":null}); Total lines: 315",
+        "L40: This listing was ended by the seller on Tue, Oct 27 at 9:31 AM because the item is no longer available.",
+        "L46: US $9.16 US $9.16",
+        "L106: US $9.16"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/177942726588",
+      "product_id": "P016",
+      "previous_observation_id": "Qfef4cfc24e010d4a8cd0",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn285306630view0】 [wordlim: 200] Crawled: 2 weeks ago; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/177942726588\",\"lineno\":null}); Total lines: 378",
+        "L91: US $8.49",
+        "L93: Was US $9.99 (15% off)What does this price mean?",
+        "L104: US $9.99"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/305310618997",
+      "product_id": "P017",
+      "previous_observation_id": "Qbc1539c1ced8e7e2d854",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn612804389view0】 [wordlim: 200] Crawled: last week; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/305310618997\",\"lineno\":null}); Total lines: 370",
+        "L91: US $4.45/ea or Best Offer"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/860011210423",
+      "product_id": "P018",
+      "previous_observation_id": "Q3a0b0df52a301c543659",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn365567493view0】 [wordlim: 200] Crawled: last week; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/860011210423\",\"lineno\":null}); Total lines: 406",
+        "L88: US $13.29 or Best Offer",
+        "L90: Was US $13.99 (5% off)What does this price mean?",
+        "L101: US $13.99"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/225795183015",
+      "product_id": "P019",
+      "previous_observation_id": "Qd518154bd46749abd6cd",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn382921327view0】 [wordlim: 200] Crawled: 2 weeks ago; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/225795183015\",\"lineno\":null}); Total lines: 351",
+        "L143: US $15.39"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/187040956896",
+      "product_id": "P020",
+      "previous_observation_id": "Qe3cfb35b0b9a1a3b583f",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn884850129view0】 [wordlim: 200] Crawled: last week; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/187040956896\",\"lineno\":null}); Total lines: 402",
+        "L109: US $4.95/ea"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/318270269608",
+      "product_id": "P022",
+      "previous_observation_id": "Qd1bba4fec0e41f6c20ee",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn340383661view0】 [wordlim: 200] Crawled: last week; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/318270269608\",\"lineno\":null}); Total lines: 401",
+        "L83: US $4.99/ea"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/820113595604",
+      "product_id": "P023",
+      "previous_observation_id": "Qb02566c68f6961193c57",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn926468016view0】 [wordlim: 200] Crawled: 2 weeks ago; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/820113595604\",\"lineno\":null}); Total lines: 319",
+        "L120: US $8.20 or Best Offer"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/144796426978",
+      "product_id": "P025",
+      "previous_observation_id": "Q296df4ff68c0c92411b4",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn152800892view0】 [wordlim: 200] Crawled: 2 weeks ago; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/144796426978\",\"lineno\":null}); Total lines: 265",
+        "L74: US $8.40",
+        "L102: US $4.25 USPS Priority Mail®. See details for shipping"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/800665631908",
+      "product_id": "P026",
+      "previous_observation_id": "Q7c53e04b052356871bac",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn814497261view0】 [wordlim: 200] Crawled: 2 weeks ago; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/800665631908\",\"lineno\":null}); Total lines: 266",
+        "L40: This listing ended on Thu, Oct 15 at 5:49 AM.",
+        "L46: US $13.75 US $13.75",
+        "L99: US $13.75"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/395770531061",
+      "product_id": "P027",
+      "previous_observation_id": "Qf0c943782f30770dce79",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn734226270view0】 [wordlim: 200] Crawled: 2 weeks ago; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/395770531061\",\"lineno\":null}); Total lines: 423",
+        "L71: US $0.99/ea",
+        "L115: US $6.47 USPS Ground Advantage®. See details for shipping"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/336503545088",
+      "product_id": "P028",
+      "previous_observation_id": "Q42c5eb90d5e6cc2a93e9",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn683913554view0】 [wordlim: 200] Crawled: 2 weeks ago; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/336503545088\",\"lineno\":null}); Total lines: 299",
+        "L89: US $18.99"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/366672141185",
+      "product_id": "P029",
+      "previous_observation_id": "Q1dcf510d489da92ae18c",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn419597733view0】 [wordlim: 200] Crawled: 2 weeks ago; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/366672141185\",\"lineno\":null}); Total lines: 231",
+        "L40: This listing was ended by the seller on Fri, Oct 23 at 3:24 AM because there was an error in the listing.",
+        "L46: US $9.86 US $9.86",
+        "L102: US $9.86"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/136967343256",
+      "product_id": "P030",
+      "previous_observation_id": "Q1026f28372ca22aa7e3d",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn458955596view0】 [wordlim: 200] Crawled: last week; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/136967343256\",\"lineno\":null}); Total lines: 365",
+        "L85: US $10.52/ea or Best Offer"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/363842777996",
+      "product_id": "P031",
+      "previous_observation_id": "Q974b9af3f3e1f2594eab",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn924090887view0】 [wordlim: 200] Crawled: 2 weeks ago; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/363842777996\",\"lineno\":null}); Total lines: 405",
+        "L75: US $10.23/ea",
+        "L77: Was US $12.33 What does this price mean?",
+        "L81: Save US $2.10 (17% off)"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/156822426481",
+      "product_id": "P032",
+      "previous_observation_id": "Q982ec7ad0b1bccc1be01",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn757298356view0】 [wordlim: 200] Crawled: 2 weeks ago; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/156822426481\",\"lineno\":null}); Total lines: 335",
+        "L91: US $15.00/ea",
+        "L125: US $4.99 Expedited Shipping. See details for shipping"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/188025922638",
+      "product_id": "P033",
+      "previous_observation_id": "Q67280191448724a68b5d",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn829739048view0】 [wordlim: 200] Crawled: 2 weeks ago; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/188025922638\",\"lineno\":null}); Total lines: 374",
+        "L66: US $12.99/ea or Best Offer"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/315328178341",
+      "product_id": "P034",
+      "previous_observation_id": "Q1acfdb7813daf8e9b094",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn817807368view0】 [wordlim: 200] Crawled: 3 weeks ago; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/315328178341\",\"lineno\":null}); Total lines: 467",
+        "L87: US $8.99/ea or Best Offer"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/188967054073",
+      "product_id": "P035",
+      "previous_observation_id": "Q0e0c685c1f6ca4f5dfb9",
+      "status": "Changed historical display; ended listing, excluded",
+      "evidence": [
+        "【turn437130890view0】 [wordlim: 200] Crawled: 6 days ago; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/188967054073\",\"lineno\":null}); Total lines: 449",
+        "L40: This listing was ended by the seller on Fri, Dec 11 at 9:03 PM because the item is no longer available.",
+        "L46: US $17.99 US $17.99",
+        "L133: US $17.99"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/356144771999",
+      "product_id": "P036",
+      "previous_observation_id": "Q34e7cb5e1f139d4247fc",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn419849703view0】 [wordlim: 200] Crawled: 2 weeks ago; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/356144771999\",\"lineno\":null}); Total lines: 400",
+        "L82: US $3.98/ea"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/174073336171",
+      "product_id": "P037",
+      "previous_observation_id": "Qcb74c11a8c2ba9e3620c",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn638955512view0】 [wordlim: 200] Crawled: last week; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/174073336171\",\"lineno\":null}); Total lines: 294",
+        "L82: US $4.99 or Best Offer",
+        "L106: US $5.95 delivery in 2–4 days"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/377503711421",
+      "product_id": "P039",
+      "previous_observation_id": "Qb40b5221969158a48bb8",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn851320491view0】 [wordlim: 200] Crawled: last week; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/377503711421\",\"lineno\":null}); Total lines: 196",
+        "L46: US $5.00 US $5.00",
+        "L86: US $5.00",
+        "L113: US $13.67 USPS Priority Mail®. See details for shipping"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/372710326195",
+      "product_id": "P040",
+      "previous_observation_id": "Qf540d036d02d69d5b2f7",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn112822558view0】 [wordlim: 200] Crawled: 2 weeks ago; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/372710326195\",\"lineno\":null}); Total lines: 331",
+        "L74: US $12.99"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/407239250499",
+      "product_id": "P005",
+      "previous_observation_id": "Q3771ac9168324124a0d5",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn368600457view0】 [wordlim: 200] Crawled: 2 weeks ago; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/407239250499\",\"lineno\":null}); Total lines: 280",
+        "L40: This listing was ended by the seller on Wed, Oct 14 at 1:28 AM because there was an error in the listing.",
+        "L46: US $14.47 US $14.47",
+        "L118: US $14.47"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/317673391716",
+      "product_id": "P007",
+      "previous_observation_id": "Q9cee3f1d8c8068534594",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn693455955view0】 [wordlim: 200] Crawled: last week; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/317673391716\",\"lineno\":null}); Total lines: 477",
+        "L97: US $12.59",
+        "L99: Was US $13.99 (10% off)What does this price mean?",
+        "L110: US $13.99"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/297648681229",
+      "product_id": "P001",
+      "previous_observation_id": "Qd2503b89f70d18ec3bf6",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn734173571view0】 [wordlim: 200] Crawled: 3 weeks ago; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/297648681229\",\"lineno\":null}); Total lines: 413",
+        "L143: US $11.29/ea",
+        "L145: Was US $12.69 What does this price mean?",
+        "L149: Save US $1.40 (11% off)"
+      ]
+    },
+    {
+      "source_url": "https://1688inter.com/p/816410912498",
+      "previous_observation_id": "O028",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn402383446view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://1688inter.com/p/816410912498\",\"lineno\":null}); Total lines: 83",
+        "L20: Price: from $0.02 / Piece",
+        "L22: Minimum order: 100 Piece"
+      ]
+    },
+    {
+      "source_url": "https://1688inter.com/p/1076847824072",
+      "previous_observation_id": "Q1baab92ebd089100911a",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn865869522view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://1688inter.com/p/1076847824072\",\"lineno\":null}); Total lines: 95",
+        "L20: Price: from $0.36 / piece",
+        "L22: Minimum order: 1 piece"
+      ]
+    },
+    {
+      "source_url": "https://1688inter.com/p/780279076406",
+      "previous_observation_id": "Q0a381909b3fb38d3ad07",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn319972630view0】 [wordlim: 200] Crawled: yesterday; Content type: text/html; Source: open({\"ref_id\":\"https://1688inter.com/p/780279076406\",\"lineno\":null}); Total lines: 95",
+        "L20: Price: from $0.76 – $1.08 / Piece",
+        "L22: Minimum order: 1 Piece"
+      ]
+    },
+    {
+      "source_url": "https://1688inter.com/p/634901058457",
+      "previous_observation_id": "O029",
+      "status": "Inaccessible",
+      "evidence": [
+        "【turn863238265view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://1688inter.com/p/634901058457\",\"lineno\":null}); ",
+        "URL https://1688inter.com/p/634901058457 is not accessible via this tool."
+      ]
+    },
+    {
+      "source_url": "https://www.temu.com/pet-grooming-system-bath-brush-random--massage-brush-cat-and-dog-bath-brush-with-built-in-storage-gentle-pet-brush-built-in-shampoo-dispenser-massage-bath-brush-multi-functional-massage-comb-and-cleaning-tool-ergonomic-handle-g-607304296568236.html",
+      "previous_observation_id": "O019",
+      "status": "No readable content",
+      "evidence": [
+        "【turn323396847view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.temu.com/pet-grooming-system-bath-brush-random--massage-brush-cat-and-dog-bath-brush-with-built-in-storage-gentle-pet-brush-built-in-shampoo-dispenser-massage-bath-brush-multi-functional-massage-comb-and-cleaning-tool-ergonomic-handle-g-607304296568236.html\",\"lineno\":null}); Total lines: 0",
+        "This page has no readable lines."
+      ]
+    },
+    {
+      "source_url": "https://shopee.sg/-SG-ready-stock-Needle-Threader-%28Set-of-3%29-i.265521599.27873685603?extraParams=%7B%22display_model_id%22%3A176922964585%2C%22model_selection_logic%22%3A3%7D",
+      "previous_observation_id": "Qb72945e6a36d852cb48a",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn127825314view0】 [wordlim: 200] Crawled: yesterday; Content type: text/html; Source: open({\"ref_id\":\"https://shopee.sg/-SG-ready-stock-Needle-Threader-%28Set-of-3%29-i.265521599.27873685603?extraParams=%7B%22display_model_id%22%3A176922964585%2C%22model_selection_logic%22%3A3%7D\",\"lineno\":null}); Redirected to URL: https://shopee.sg/-SG-ready-stock-Needle-Threader-(Set-of-3)-i.265521599.27873685603?extraParams=%7B%22display_model_id%22:176922964585,%22model_selection_logic%22:3%7D; Total lines: 63",
+        "L12: $4.50"
+      ]
+    },
+    {
+      "source_url": "https://shopee.sg/20-Pcs-plastic-CLIPS-%28for-ID-Name-Tag-Holder-Badge-Strap-Lanyard%29-colours-randomly-picked-%28card-holder-NOT-included%29-i.287560520.23114448321",
+      "previous_observation_id": "Qc708df7f80a6fad539c6",
+      "status": "Unchanged cached price; no new observation",
+      "evidence": [
+        "【turn766905800view0】 [wordlim: 200] Crawled: yesterday; Content type: text/html; Source: open({\"ref_id\":\"https://shopee.sg/20-Pcs-plastic-CLIPS-%28for-ID-Name-Tag-Holder-Badge-Strap-Lanyard%29-colours-randomly-picked-%28card-holder-NOT-included%29-i.287560520.23114448321\",\"lineno\":null}); Redirected to URL: https://shopee.sg/20-Pcs-plastic-CLIPS-(for-ID-Name-Tag-Holder-Badge-Strap-Lanyard)-colours-randomly-picked-(card-holder-NOT-included)-i.287560520.23114448321; Total lines: 64",
+        "L10: $5.90"
+      ]
+    },
+    {
+      "source_url": "https://shopee.sg/Fleas-Comb-Pet-Hair-Comb-Cat-Dog-Stainless-Steel-Comfort-Flea-Removal-Hair-Grooming-Massage-Brush-Pet-Needle-Comb-i.368320991.27900001460?extraParams=%7B%22display_model_id%22%3A118358330229%2C%22model_selection_logic%22%3A3%7D",
+      "previous_observation_id": "Q91f6ace60fe5835a01c4",
+      "status": "Changed unmapped variant range",
+      "evidence": [
+        "【turn397368349view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://shopee.sg/Fleas-Comb-Pet-Hair-Comb-Cat-Dog-Stainless-Steel-Comfort-Flea-Removal-Hair-Grooming-Massage-Brush-Pet-Needle-Comb-i.368320991.27900001460?extraParams=%7B%22display_model_id%22%3A118358330229%2C%22model_selection_logic%22%3A3%7D\",\"lineno\":null}); Redirected to URL: https://shopee.sg/Fleas-Comb-Pet-Hair-Comb-Cat-Dog-Stainless-Steel-Comfort-Flea-Removal-Hair-Grooming-Massage-Brush-Pet-Needle-Comb-i.368320991.27900001460?extraParams=%7B%22display_model_id%22:118358330229,%22model_selection_logic%22:3%7D; Total lines: 85",
+        "L33: $3.09-$4.15"
+      ]
+    },
+    {
+      "source_url": "https://detail.1688.com/offer/695024363167.html",
+      "previous_observation_id": null,
+      "status": "Inaccessible",
+      "evidence": [
+        "【turn873534946view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://detail.1688.com/offer/695024363167.html\",\"lineno\":null}); ",
+        "URL https://detail.1688.com/offer/695024363167.html is not accessible via this tool."
+      ]
+    },
+    {
+      "source_url": "https://detail.1688.com/offer/960685941.html",
+      "previous_observation_id": null,
+      "status": "Inaccessible",
+      "evidence": [
+        "【turn370678011view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://detail.1688.com/offer/960685941.html\",\"lineno\":null}); ",
+        "URL https://detail.1688.com/offer/960685941.html is not accessible via this tool."
+      ]
+    },
+    {
+      "source_url": "https://detail.1688.com/offer/683283412411.html",
+      "previous_observation_id": null,
+      "status": "Inaccessible",
+      "evidence": [
+        "【turn908468676view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://detail.1688.com/offer/683283412411.html\",\"lineno\":null}); ",
+        "URL https://detail.1688.com/offer/683283412411.html is not accessible via this tool."
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/840225821412",
+      "previous_observation_id": null,
+      "status": "New unverified reference",
+      "evidence": [
+        "【turn558878973view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/840225821412\",\"lineno\":null}); Total lines: 330",
+        "L92: US $14.99 or Best Offer",
+        "L94: Was US $15.78 (5% off)What does this price mean?",
+        "L105: US $15.78"
+      ]
+    },
+    {
+      "source_url": "https://www.ebay.com/itm/183232466835",
+      "previous_observation_id": null,
+      "status": "New unverified reference",
+      "evidence": [
+        "【turn829817712view0】 [wordlim: 200] Crawled: 2 months ago; Content type: text/html; Source: open({\"ref_id\":\"https://www.ebay.com/itm/183232466835\",\"lineno\":null}); Total lines: 311",
+        "L53: US $3.25",
+        "L87: US $16.79 (approx NZD29.95) eBay International Shipping. See details for shipping"
+      ]
+    }
+  ],
+  "observations_added": [
+    {
+      "id": "Q8122498d0336e127b537",
+      "source_url": "https://www.ebay.com/itm/188967054073",
+      "price": 17.99,
+      "price_high": null,
+      "currency": "USD",
+      "lead_usable": false
+    },
+    {
+      "id": "Q1dce992553055b106e6d",
+      "source_url": "https://shopee.sg/Fleas-Comb-Pet-Hair-Comb-Cat-Dog-Stainless-Steel-Comfort-Flea-Removal-Hair-Grooming-Massage-Brush-Pet-Needle-Comb-i.368320991.27900001460?extraParams=%7B%22display_model_id%22%3A118358330229%2C%22model_selection_logic%22%3A3%7D",
+      "price": 3.09,
+      "price_high": 4.15,
+      "currency": "SGD",
+      "lead_usable": false
+    },
+    {
+      "id": "Qebfea80d06a80b72a7f7",
+      "source_url": "https://www.ebay.com/itm/840225821412",
+      "price": 14.99,
+      "price_high": null,
+      "currency": "USD",
+      "lead_usable": false
+    },
+    {
+      "id": "Q544760f061ad8fdb5223",
+      "source_url": "https://www.ebay.com/itm/183232466835",
+      "price": 3.25,
+      "price_high": null,
+      "currency": "USD",
+      "lead_usable": false
+    }
+  ],
+  "summary": {
+    "searches": 240,
+    "additional_verification_queries": 3,
+    "detail_urls_attempted": 51,
+    "new_observations": 4,
+    "unchanged_cached_quotes_deduplicated": 42,
+    "original_observations_preserved": 115
+  }
+}
