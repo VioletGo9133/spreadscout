@@ -3539,6 +3539,15 @@
         "weekly_collection_completed": false,
         "last_collection_status": "not_configured"
       }
+    },
+    {
+      "run_at": "2026-12-20T11:53:04.963059-05:00",
+      "status": "not_configured",
+      "observations_added": 0,
+      "products_in_scope": 40,
+      "products_attempted": 0,
+      "attempts": [],
+      "errors": []
     }
   ]
 }
