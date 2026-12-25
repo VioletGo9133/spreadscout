@@ -1,4 +1,4 @@
-# SpreadScout Daily Brief — 2026-12-24
+# SpreadScout Daily Brief — 2026-12-25
 
 **0 qualified opportunities · 40 product families · 119 stored observations**
 
