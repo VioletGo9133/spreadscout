@@ -1,5 +1,5 @@
 ﻿product_id,product,platform,observations,latest_retrieval,status
-P001,Sewing clips,eBay,7,2026-11-29,Unverified observations available
+P001,Sewing clips,eBay,8,2026-12-27,Unverified observations available
 P001,Sewing clips,Amazon,0,,No usable observations
 P001,Sewing clips,Temu,3,2026-11-27,Unverified observations available
 P001,Sewing clips,Shopee,0,,No usable observations
@@ -47,7 +47,7 @@ P008,Adhesive cable clips,Temu,0,,No usable observations
 P008,Adhesive cable clips,Shopee,0,,No usable observations
 P008,Adhesive cable clips,AliExpress,0,,No usable observations
 P008,Adhesive cable clips,1688,0,,No usable observations
-P009,Cable management sleeve,eBay,2,2026-12-06,Unverified observations available
+P009,Cable management sleeve,eBay,3,2026-12-27,Unverified observations available
 P009,Cable management sleeve,Amazon,0,,No usable observations
 P009,Cable management sleeve,Temu,0,,No usable observations
 P009,Cable management sleeve,Shopee,0,,No usable observations
@@ -71,7 +71,7 @@ P012,Silicone chair leg covers,Temu,0,,No usable observations
 P012,Silicone chair leg covers,Shopee,0,,No usable observations
 P012,Silicone chair leg covers,AliExpress,0,,No usable observations
 P012,Silicone chair leg covers,1688,0,,No usable observations
-P013,Magnetic curtain tiebacks,eBay,3,2026-11-29,Unverified observations available
+P013,Magnetic curtain tiebacks,eBay,4,2026-12-27,Unverified observations available
 P013,Magnetic curtain tiebacks,Amazon,0,,No usable observations
 P013,Magnetic curtain tiebacks,Temu,1,2026-11-27,Unverified observations available
 P013,Magnetic curtain tiebacks,Shopee,0,,No usable observations
@@ -215,7 +215,7 @@ P036,Small zipper bags,Temu,0,,No usable observations
 P036,Small zipper bags,Shopee,1,2026-11-29,Unverified observations available
 P036,Small zipper bags,AliExpress,0,,No usable observations
 P036,Small zipper bags,1688,0,,No usable observations
-P037,Organza gift bags,eBay,2,2026-12-06,Unverified observations available
+P037,Organza gift bags,eBay,3,2026-12-27,Unverified observations available
 P037,Organza gift bags,Amazon,0,,No usable observations
 P037,Organza gift bags,Temu,0,,No usable observations
 P037,Organza gift bags,Shopee,0,,No usable observations
@@ -227,7 +227,7 @@ P038,Binder clips,Temu,0,,No usable observations
 P038,Binder clips,Shopee,1,2026-11-29,Unverified observations available
 P038,Binder clips,AliExpress,0,,No usable observations
 P038,Binder clips,1688,0,,No usable observations
-P039,Blank label stickers,eBay,2,2026-12-06,Unverified observations available
+P039,Blank label stickers,eBay,3,2026-12-27,Unverified observations available
 P039,Blank label stickers,Amazon,0,,No usable observations
 P039,Blank label stickers,Temu,0,,No usable observations
 P039,Blank label stickers,Shopee,0,,No usable observations

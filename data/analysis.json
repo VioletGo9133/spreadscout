@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "pairs": [
     {
       "product_id": "P001",
@@ -136,10 +136,10 @@
     },
     {
       "product_id": "P001",
-      "retail_id": "Qd2503b89f70d18ec3bf6",
+      "retail_id": "Qcfb9958f5c67973cb8ca",
       "supply_id": "O028",
       "retail_platform": "eBay",
-      "research_multiple": 11.29,
+      "research_multiple": null,
       "verified_multiple": null,
       "contribution_usd_per_pack": null,
       "contribution_margin": null,
@@ -154,6 +154,7 @@
         "review_evidence_missing",
         "review_stale",
         "market_not_confirmed",
+        "ineligible_source_record",
         "retail_not_in_stock",
         "supply_not_in_stock",
         "retail_quote_stale_or_unknown",
