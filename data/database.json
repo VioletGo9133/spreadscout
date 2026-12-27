@@ -3711,6 +3711,15 @@
         "last_collection_status": "not_configured"
       },
       "note": "All 119 previous observations and IDs preserved. Cached duplicates not appended; no quote dates reset. Watchlist families are not exact SKUs or exhaustive marketplace coverage."
+    },
+    {
+      "run_at": "2026-12-27T12:48:50.739406-05:00",
+      "status": "not_configured",
+      "observations_added": 0,
+      "products_in_scope": 40,
+      "products_attempted": 0,
+      "attempts": [],
+      "errors": []
     }
   ]
 }
